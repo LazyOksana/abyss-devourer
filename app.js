@@ -98,12 +98,37 @@ function loadSavedOwnedRoster() {
   }
 }
 
-function saveOwnedRoster() {
+let ownedSyncTimer = null;
+function syncOwnedRosterToSupabase(immediate = false) {
+  const arr = Array.from(state.ownedHeroIds);
+  const mySeat = state.players.find(p => isMySeat(p) && (p.playerCode || '').trim());
+  if (!mySeat) return;
+  mySeat.ownedIds = arr;
+
+  const doSync = () => {
+    scheduleRoomSync(true);
+    SupabaseSync.upsertPlayerProfile({
+      playerCode: mySeat.playerCode.trim(),
+      nickname: mySeat.nickname,
+      ownedIds: arr
+    });
+  };
+
+  if (ownedSyncTimer) clearTimeout(ownedSyncTimer);
+  if (immediate) {
+    doSync();
+  } else {
+    ownedSyncTimer = setTimeout(doSync, 800);
+  }
+}
+
+function saveOwnedRoster(immediateCloud = false) {
   try {
     localStorage.setItem(STORAGE_OWNED_ROSTER_KEY, JSON.stringify(Array.from(state.ownedHeroIds)));
   } catch (e) {
     // 忽略沙盒或無痕模式 localStorage 限制
   }
+  syncOwnedRosterToSupabase(immediateCloud);
 }
 
 
@@ -1190,6 +1215,7 @@ function openRosterModal() {
 
 function closeRosterModal() {
   document.getElementById('rosterModal').classList.remove('open');
+  saveOwnedRoster(true);
   renderAll();
 }
 
