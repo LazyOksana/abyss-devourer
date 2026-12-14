@@ -1520,7 +1520,7 @@ function updateSyncStatusPill(mode, roomCode) {
   } else {
     pill.classList.remove('live-online');
     pill.classList.add('live-local');
-    pill.textContent = `🟡 本機離線同步（點擊設定 Supabase）`;
+    pill.textContent = `🟡 本機離線同步`;
   }
 }
 
@@ -1906,7 +1906,7 @@ function initApp() {
     scheduleRoomSync(false);
   });
 
-  document.getElementById('newRoomBtn').addEventListener('click', () => {
+  document.getElementById('newRoomBtn')?.addEventListener('click', () => {
     const newCode = SupabaseSync.generateRoomCode();
     state.players.forEach((p, idx) => {
       p.claimedBy = idx === 0 ? SupabaseSync.clientId : '';
@@ -1943,16 +1943,16 @@ function initApp() {
     }
   });
 
-  document.getElementById('copyRoomUrlBtn').addEventListener('click', () => {
+  document.getElementById('copyRoomUrlBtn')?.addEventListener('click', () => {
     const url = `${window.location.origin}${window.location.pathname}?room=${state.roomCode}`;
     copyText(url, `🔗 已複製房間網址（?room=${state.roomCode}）！`);
   });
 
-  document.getElementById('copyDiscordBtn').addEventListener('click', copyDiscordInvite);
+  document.getElementById('copyDiscordBtn')?.addEventListener('click', copyDiscordInvite);
   document.getElementById('resetTeamBtn').addEventListener('click', resetTeam);
 
   // 匯入 Modal 事件
-  document.getElementById('openImportBtn').addEventListener('click', () => {
+  document.getElementById('openImportBtn')?.addEventListener('click', () => {
     document.getElementById('importModal').classList.add('open');
   });
   document.getElementById('closeImportBtn').addEventListener('click', () => {
@@ -2310,8 +2310,8 @@ function initApp() {
   });
 
   // Supabase 設定 Modal 事件
-  document.getElementById('syncStatusPill').addEventListener('click', openSupabaseModal);
-  document.getElementById('openSupabaseBtn').addEventListener('click', openSupabaseModal);
+  // syncStatusPill read-only
+  document.getElementById('openSupabaseBtn')?.addEventListener('click', openSupabaseModal);
   document.getElementById('closeSupabaseBtn').addEventListener('click', closeSupabaseModal);
   document.getElementById('supabaseModal').addEventListener('click', e => {
     if (e.target.id === 'supabaseModal') closeSupabaseModal();

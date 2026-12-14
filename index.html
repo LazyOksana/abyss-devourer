@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="style.css?v=20261214a" />
 </head>
 <body>
   <header class="app-header">
@@ -21,7 +21,7 @@
       </div>
       <div class="header-badges">
         <button type="button" class="btn btn-xs portal-home-btn" id="portalHomeBtn" title="返回公會戰術工具首頁">🏠 工具首頁</button>
-        <button type="button" class="pill live-local pill-btn" id="syncStatusPill" title="點擊設定 Supabase Realtime 即時同步">🟡 本機離線同步（點擊設定 Supabase）</button>
+        <span class="pill live-local" id="syncStatusPill">🟡 本機離線同步</span>
         <span class="pill" id="heroCountPill">圖鑑：1,056 位</span>
         <span class="pill" id="ownedCountPill">我的角色池：0 位</span>
         <span class="pill" id="roomCodePill">房間碼：----</span>
@@ -83,13 +83,7 @@
       </div>
 
       <div class="lobby-actions">
-        <button class="btn btn-primary" id="autoJoinSeatBtn" type="button">🙋 加入隊伍（自動入座）</button>
-        <button class="btn btn-primary" id="copyDiscordBtn" type="button">📋 複製 Discord 揪團文案</button>
-        <button class="btn" id="copyRoomUrlBtn" type="button">🔗 複製房間網址</button>
-        <button class="btn" id="newRoomBtn" type="button">🎲 建立新房間</button>
-        <button class="btn" id="openRosterBtn" type="button">🗂️ 編輯我的角色池</button>
-        <button class="btn" id="openImportBtn" type="button">📥 匯入我的角色 CSV / JSON</button>
-        <button class="btn" id="openSupabaseBtn" type="button">⚙️ Supabase 即時設定</button>
+        <button class="btn btn-primary" id="openRosterBtn" type="button">🗂️ 編輯我的角色池</button>
       </div>
 
       <div class="players-stack" id="playersStack">
@@ -496,8 +490,8 @@ create policy "Allow public read/write abyss_pick_logs"
   <div class="toast" id="toast"></div>
 
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-  <script src="heroes_data.js"></script>
-  <script src="supabase_sync.js"></script>
-  <script src="app.js"></script>
+  <script src="heroes_data.js?v=20261214a"></script>
+  <script src="supabase_sync.js?v=20261214a"></script>
+  <script src="app.js?v=20261214a"></script>
 </body>
 </html>
