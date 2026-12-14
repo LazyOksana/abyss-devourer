@@ -229,6 +229,15 @@ function getHeroById(id) {
 }
 
 let toastTimer = null;
+function escapeHtml(str) {
+  return String(str || '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
 function showToast(msg) {
   const el = document.getElementById('toast');
   if (!el) return;
@@ -1036,8 +1045,1000 @@ function openRosterModal() {
   document.getElementById('rosterSearchInput').focus();
 }
 
+
 function closeRosterModal() {
   document.getElementById('rosterModal').classList.remove('open');
+  renderAll();
+}
+
+function renderRosterEditorGrid() {
+  const allTotal = getAllHeroes().length;
+  document.getElementById('rosterModalCountPill').textContent = `已擁有：${state.ownedHeroIds.size} / ${allTotal}`;
+  const filtered = getFilteredRosterHeroes();
+  const grid = document.getElementById('rosterEditorGrid');
+  if (filtered.length === 0) {
+    grid.innerHTML = `<div style="grid-column:1/-1; text-align:center; padding:32px; color:var(--text-muted);">找不到符合篩選條件的英雄。</div>`;
+    return;
+  }
+
+  grid.innerHTML = filtered.slice(0, 180).map(h => {
+    const aff = AFFINITY_META[h.affinity] || AFFINITY_META.void;
+    const rar = RARITY_META[h.rarity] || RARITY_META.legendary;
+    const isOwned = state.ownedHeroIds.has(h.id);
+    return `
+      <button type="button" class="roster-card ${isOwned ? 'is-owned' : ''}" data-toggle-owned="${h.id}">
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:6px; margin-bottom:4px;">
+          <strong style="font-size:0.88rem;">${isOwned ? '✅ ' : ''}${escapeHtml(h.nameZh)} <span style="font-size:0.68rem; color:${rar.color};">[${rar.nameZh}]</span></strong>
+          <span class="aff-badge aff-${h.affinity}">${aff.nameZh}</span>
+        </div>
+        <div style="font-size:0.74rem; color:var(--text-secondary); margin-bottom:6px;">${escapeHtml(h.nameEn)}${h.faction ? ` · ${escapeHtml(h.faction)}` : ''}</div>
+        <div style="display:flex; flex-wrap:wrap; gap:4px;">
+          <span class="tag ${isOwned ? 'owned-tag' : ''}">${isOwned ? '已擁有' : '點擊加入'}</span>
+          ${h.aura ? `<span class="tag ${h.aura.scope !== 'all_battles' ? 'aura-invalid' : ''}">${h.aura.labelZh}</span>` : ''}
+        </div>
+      </button>
+    `;
+  }).join('');
+}
+
+function openLockedModal(playerIdx) {
+  state.lockedModalPlayerIdx = playerIdx;
+  const player = state.players[playerIdx];
+  document.getElementById('lockedModalTitle').textContent = `🔒 管理「${player.nickname || `玩家 ${player.seat}`}」第 ${getRotationInfo().cycleIndex} 輪已鎖定角色`;
+  document.getElementById('lockedSearchInput').value = '';
+  document.getElementById('lockedRarityFilter').value = 'all';
+  document.getElementById('lockedAffinityFilter').value = 'all';
+  document.getElementById('lockedStatusFilter').value = 'all';
+  document.getElementById('lockShareBox').style.display = 'none';
+  document.getElementById('lockShareInput').value = '';
+  const onlyOwnedEl = document.getElementById('lockedOnlyOwnedToggle');
+  if (onlyOwnedEl) onlyOwnedEl.checked = false;
+  renderLockedEditorGrid();
+  document.getElementById('lockedModal').classList.add('open');
+  document.getElementById('lockedSearchInput').focus();
+}
+
+function closeLockedModal() {
+  document.getElementById('lockedModal').classList.remove('open');
+  state.lockedModalPlayerIdx = null;
+  renderAll();
+}
+
+function renderLockedEditorGrid() {
+  if (state.lockedModalPlayerIdx === null) return;
+  const player = state.players[state.lockedModalPlayerIdx];
+  const lockedSet = new Set(player.lockedIds || []);
+  document.getElementById('lockedModalCountPill').textContent = `已鎖定：${lockedSet.size} 位`;
+
+  const q = document.getElementById('lockedSearchInput').value.trim().toLowerCase();
+  const rarFilter = document.getElementById('lockedRarityFilter').value;
+  const affFilter = document.getElementById('lockedAffinityFilter').value;
+  const statusFilter = document.getElementById('lockedStatusFilter').value;
+  const onlyOwned = Boolean(document.getElementById('lockedOnlyOwnedToggle')?.checked);
+
+  const filtered = getAllHeroes().filter(h => {
+    const isLocked = lockedSet.has(h.id);
+    if (statusFilter === 'locked' && !isLocked) return false;
+    if (statusFilter === 'unlocked' && isLocked) return false;
+    if (onlyOwned && !state.ownedHeroIds.has(h.id)) return false;
+    if (rarFilter !== 'all' && h.rarity !== rarFilter) return false;
+    if (affFilter !== 'all' && h.affinity !== affFilter) return false;
+    if (q) {
+      const hay = `${h.nameZh} ${h.nameEn} ${h.faction || ''} ${h.role || ''} ${(h.tags || []).join(' ')}`.toLowerCase();
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  });
+
+  const grid = document.getElementById('lockedEditorGrid');
+  if (filtered.length === 0) {
+    grid.innerHTML = `<div style="grid-column:1/-1; text-align:center; padding:32px; color:var(--text-muted);">找不到符合條件的英雄。</div>`;
+    return;
+  }
+
+  grid.innerHTML = filtered.slice(0, 180).map(h => {
+    const aff = AFFINITY_META[h.affinity] || AFFINITY_META.void;
+    const rar = RARITY_META[h.rarity] || RARITY_META.legendary;
+    const isLocked = lockedSet.has(h.id);
+    return `
+      <button type="button" class="roster-card ${isLocked ? 'is-locked' : ''}" data-toggle-locked="${h.id}">
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:6px; margin-bottom:4px;">
+          <strong style="font-size:0.88rem;">${isLocked ? '🔒 ' : ''}${escapeHtml(h.nameZh)} <span style="font-size:0.68rem; color:${rar.color};">[${rar.nameZh}]</span></strong>
+          <span class="aff-badge aff-${h.affinity}">${aff.nameZh}</span>
+        </div>
+        <div style="font-size:0.74rem; color:var(--text-secondary); margin-bottom:6px;">${escapeHtml(h.nameEn)}${h.faction ? ` · ${escapeHtml(h.faction)}` : ''}</div>
+        <div style="display:flex; flex-wrap:wrap; gap:4px;">
+          <span class="tag ${isLocked ? 'lock-tag' : ''}">${isLocked ? '本輪已鎖定' : '點擊標記已用'}</span>
+          ${h.aura ? `<span class="tag ${h.aura.scope !== 'all_battles' ? 'aura-invalid' : ''}">${h.aura.labelZh}</span>` : ''}
+        </div>
+      </button>
+    `;
+  }).join('');
+}
+
+const RECOMMEND_PRESETS = [
+  '🟣 補虛空親和',
+  '🔴 補力量親和',
+  '🔵 補魔法親和',
+  '🟢 補精神親和',
+  '✨ 需要復活角',
+  '🛡️ 護盾 / 減傷保護',
+  '🧹 驅散 / 免疫 (Block Debuffs)',
+  '⚔️ 破防 / 降攻',
+  '⚡ 拉條 / 加速輔助',
+  '🔥 HP 灼燒 / 毒傷',
+  '🎯 多段攻擊破盾手',
+  '💨 建議改帶速度靈氣',
+  '🛡️ 建議改帶防禦靈氣',
+  '🎯 建議改帶命中靈氣'
+];
+
+function openRecommendModal(playerIdx) {
+  state.recommendPlayerIdx = playerIdx;
+  const player = state.players[playerIdx];
+  document.getElementById('recommendModalTitle').textContent = `💬 推薦給「${player.nickname || `玩家 ${player.seat}`}」的角色或技能標籤`;
+  document.getElementById('recommendHeroSearch').value = '';
+  renderRecommendPresets();
+  renderRecommendHeroResults();
+  document.getElementById('recommendModal').classList.add('open');
+  document.getElementById('recommendHeroSearch').focus();
+}
+
+function closeRecommendModal() {
+  document.getElementById('recommendModal').classList.remove('open');
+  state.recommendPlayerIdx = null;
+}
+
+function addRecommendationToTarget(label) {
+  if (state.recommendPlayerIdx === null) return;
+  const player = state.players[state.recommendPlayerIdx];
+  if (!Array.isArray(player.recommendations)) player.recommendations = [];
+  if (!player.recommendations.includes(label)) {
+    player.recommendations.push(label);
+  }
+  renderPlayers();
+  scheduleRoomSync(true);
+  showToast(`💬 已推薦「${label}」給 ${player.nickname || `玩家 ${player.seat}`}`);
+}
+
+function renderRecommendPresets() {
+  const wrap = document.getElementById('recommendPresetsWrap');
+  wrap.innerHTML = RECOMMEND_PRESETS.map(tag => `
+    <button type="button" class="rec-preset-btn" data-rec-preset="${escapeHtml(tag)}">＋ ${escapeHtml(tag)}</button>
+  `).join('');
+}
+
+function renderRecommendHeroResults() {
+  if (state.recommendPlayerIdx === null) return;
+  const player = state.players[state.recommendPlayerIdx];
+  const lockedSet = new Set(player.lockedIds || []);
+  const q = document.getElementById('recommendHeroSearch').value.trim().toLowerCase();
+
+  const list = getAllHeroes().filter(h => {
+    if (!q) return ['duchess', 'lady_mikage', 'arbiter', 'mithrala', 'gnut', 'ninja', 'thor', 'krateion', 'brogni', 'geomancer', 'demytha', 'cardiel'].includes(h.id);
+    const hay = `${h.nameZh} ${h.nameEn} ${h.faction || ''} ${h.role || ''} ${(h.tags || []).join(' ')}`.toLowerCase();
+    return hay.includes(q);
+  }).slice(0, 24);
+
+  const container = document.getElementById('recommendHeroResults');
+  if (list.length === 0) {
+    container.innerHTML = '<div style="grid-column:1/-1; color:var(--text-muted); font-size:0.8rem; padding:12px 0;">找不到符合的英雄</div>';
+    return;
+  }
+
+  container.innerHTML = list.map(h => {
+    const isLocked = lockedSet.has(h.id);
+    const aff = AFFINITY_META[h.affinity] || AFFINITY_META.void;
+    return `
+      <button type="button" class="sim-slot-btn" data-rec-hero="${h.id}" style="${isLocked ? 'opacity:0.55;' : ''}">
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:4px;">
+          <strong style="font-size:0.8rem;">${escapeHtml(h.nameZh)}</strong>
+          <span class="aff-badge aff-${h.affinity}" style="padding:1px 5px; font-size:0.65rem;">${aff.badge}</span>
+        </div>
+        <div style="font-size:0.7rem; color:${isLocked ? '#fbbf24' : 'var(--text-secondary)'}; margin-top:2px;">
+          ${isLocked ? '🔒 對方本輪已鎖定' : escapeHtml(h.nameEn)}
+        </div>
+      </button>
+    `;
+  }).join('');
+}
+
+function copyDiscordInvite() {
+  const diff = ABYSS_DIFFICULTIES[state.difficulty] || ABYSS_DIFFICULTIES.brutal;
+  const filledSeats = state.players.filter(p => p.slots[0] || p.slots[1] || (p.nickname && p.nickname !== '房主玩家')).length;
+  const seatedCount = Math.max(1, filledSeats);
+  const missingCount = Math.max(0, 3 - seatedCount);
+  const timeText = state.plannedTime.trim() || '人齊即開';
+
+  const rosterLines = state.players.map(p => {
+    const h1 = getHeroById(p.slots[0])?.nameZh || '待定';
+    const h2 = getHeroById(p.slots[1])?.nameZh || '待定';
+    const aura = resolvePlayerAura(p);
+    const auraStr = aura.type ? `｜靈氣: ${AURA_TYPE_META[aura.type]?.shortZh || aura.type}` : '';
+    return `• P${p.seat} (${p.nickname || '空位'}): ${h1} + ${h2}${auraStr}`;
+  }).join('\n');
+
+  const url = `${window.location.origin}${window.location.pathname}?room=${state.roomCode}`;
+  const msg = [
+    `👁️ **【深淵吞噬者】揪團協調（房間碼：${state.roomCode}）**`,
+    `📌 難度：**${diff.nameZh}**｜缺額：**${missingCount > 0 ? `缺 ${missingCount} 人` : '已滿 3 人'}**｜時間：${timeText}`,
+    `🎯 建議門檻：SPD ${diff.recSpd} / ACC ${diff.recAcc} / RES ${diff.recRes}`,
+    rosterLines,
+    `🔗 協調連結：${url}`
+  ].join('\n');
+
+  copyText(msg, '✅ 已複製 Discord 揪團文案到剪貼簿！');
+}
+
+function loadSampleLineup() {
+  state.players[0].nickname = '房主_小明';
+  state.players[0].slots = ['duchess', 'ninja'];
+  state.players[0].auraOverride = 'auto';
+
+  state.players[1].nickname = '公會_阿華';
+  state.players[1].slots = ['lady_mikage', 'thor'];
+  state.players[1].auraOverride = 'auto';
+
+  state.players[2].nickname = '戰友_凱文';
+  state.players[2].slots = ['gnut', 'krateion'];
+  state.players[2].auraOverride = 'auto';
+
+  if ((state.players[1].lockedIds || []).length === 0) {
+    state.players[1].lockedIds = ['arbiter', 'brogni'].filter(id => Boolean(getHeroById(id)));
+    savePlayerLockedPool(state.players[1]);
+  }
+  if ((state.players[2].lockedIds || []).length === 0) {
+    state.players[2].lockedIds = ['mithrala', 'geomancer'].filter(id => Boolean(getHeroById(id)));
+    savePlayerLockedPool(state.players[2]);
+  }
+
+  renderAll();
+  showToast('✨ 已載入 6 人範例陣容與隊友鎖定池示範');
+}
+
+function resetTeam() {
+  state.players.forEach(p => {
+    p.slots = [null, null];
+    p.auraOverride = 'auto';
+  });
+  renderAll();
+  showToast('已清空 6 格出戰陣容');
+}
+
+let syncTimer = null;
+
+function serializeRoomState() {
+  return {
+    difficulty: state.difficulty,
+    plannedTime: state.plannedTime,
+    players: state.players.map(p => ({
+      seat: p.seat,
+      nickname: p.nickname || '',
+      playerCode: p.playerCode || '',
+      slots: [p.slots[0] || null, p.slots[1] || null],
+      auraOverride: p.auraOverride || 'auto',
+      lockedIds: Array.isArray(p.lockedIds) ? p.lockedIds : [],
+      recommendations: Array.isArray(p.recommendations) ? p.recommendations : []
+    }))
+  };
+}
+
+function applyRemoteRoomState(remote) {
+  if (!remote || typeof remote !== 'object') return;
+  if (remote.difficulty && ABYSS_DIFFICULTIES[remote.difficulty]) {
+    state.difficulty = remote.difficulty;
+  }
+  if (typeof remote.plannedTime === 'string') {
+    state.plannedTime = remote.plannedTime;
+  }
+  if (Array.isArray(remote.players)) {
+    remote.players.forEach((rp, idx) => {
+      if (!state.players[idx] || !rp) return;
+      state.players[idx].nickname = rp.nickname || '';
+      state.players[idx].playerCode = rp.playerCode || '';
+      state.players[idx].slots = Array.isArray(rp.slots) ? [rp.slots[0] || null, rp.slots[1] || null] : [null, null];
+      state.players[idx].auraOverride = rp.auraOverride || 'auto';
+      state.players[idx].lockedIds = Array.isArray(rp.lockedIds) ? rp.lockedIds : [];
+      state.players[idx].recommendations = Array.isArray(rp.recommendations) ? rp.recommendations : [];
+    });
+  }
+  renderAll(true);
+}
+
+function scheduleRoomSync(immediate = false) {
+  if (SupabaseSync._isApplyingRemote) return;
+  if (syncTimer) clearTimeout(syncTimer);
+  if (immediate) {
+    SupabaseSync.pushRoomState(serializeRoomState());
+    return;
+  }
+  syncTimer = setTimeout(() => {
+    SupabaseSync.pushRoomState(serializeRoomState());
+  }, 150);
+}
+
+function updateSyncStatusPill(mode, roomCode) {
+  const pill = document.getElementById('syncStatusPill');
+  if (!pill) return;
+  if (mode === 'supabase') {
+    pill.classList.remove('live-local');
+    pill.classList.add('live-online');
+    pill.textContent = `🟢 Supabase 即時同步中（${roomCode || state.roomCode}）`;
+  } else {
+    pill.classList.remove('live-online');
+    pill.classList.add('live-local');
+    pill.textContent = `🟡 本機離線同步（點擊設定 Supabase）`;
+  }
+}
+
+function switchToRoom(rawCode, pushInitial = true) {
+  const code = String(rawCode || '').trim().toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 8) || SupabaseSync.generateRoomCode();
+  state.roomCode = code;
+  try {
+    const url = new URL(window.location.href);
+    url.searchParams.set('room', code);
+    window.history.replaceState({}, '', url.toString());
+  } catch (e) {}
+  SupabaseSync.subscribeRoom(code, applyRemoteRoomState, pushInitial ? serializeRoomState : null);
+  renderAll(true);
+}
+
+async function syncPlayerFromCode(pIdx) {
+  const player = state.players[pIdx];
+  const code = (player.playerCode || '').trim();
+  if (!code) {
+    showToast('請先輸入 Discord Bot 核發的專屬代號');
+    return;
+  }
+  const { cycleIndex } = getRotationInfo();
+  const res = await SupabaseSync.fetchPlayerProfile(code);
+
+  if (res.ok) {
+    if (res.data) {
+      const d = res.data;
+      if (d.nickname && !player.nickname) player.nickname = String(d.nickname);
+      const cycleLocks = (d.locked_by_cycle && d.locked_by_cycle[String(cycleIndex)]) || [];
+      if (Array.isArray(cycleLocks)) {
+        player.lockedIds = cycleLocks.filter(id => Boolean(getHeroById(id)));
+        savePlayerLockedPool(player);
+      }
+      if (Array.isArray(d.owned_ids) && d.owned_ids.length > 0) {
+        d.owned_ids.forEach(id => {
+          if (getHeroById(id)) state.ownedHeroIds.add(id);
+        });
+        saveOwnedRoster();
+      }
+      renderAll();
+      showToast(`🟢 已從 Supabase 同步「${code}」第 ${cycleIndex} 輪資料（鎖定 ${player.lockedIds.length} 位）`);
+    } else {
+      await SupabaseSync.upsertPlayerProfile({
+        playerCode: code,
+        nickname: player.nickname,
+        ownedIds: Array.from(state.ownedHeroIds),
+        cycleIndex,
+        lockedIds: player.lockedIds || []
+      });
+      showToast(`🟢 已在 Supabase 為「${code}」建立本輪檔案`);
+    }
+  } else {
+    loadPlayerLockedPool(player);
+    renderPlayers();
+    renderCheckup();
+    showToast('🟡 Supabase 未連線，已自動降級讀取本機離線紀錄');
+  }
+}
+
+function readLocalPickStats() {
+  try {
+    const raw = localStorage.getItem(STORAGE_PICK_STATS_KEY);
+    if (raw) {
+      const parsed = JSON.parse(raw);
+      if (parsed && typeof parsed === 'object') return parsed;
+    }
+  } catch (e) {}
+  return { byCycle: {} };
+}
+
+function recordLocalPickStats(cycleIndex, heroIds) {
+  const stats = readLocalPickStats();
+  if (!stats.byCycle) stats.byCycle = {};
+  const cKey = String(cycleIndex);
+  if (!stats.byCycle[cKey]) stats.byCycle[cKey] = {};
+  heroIds.forEach(id => {
+    stats.byCycle[cKey][id] = (stats.byCycle[cKey][id] || 0) + 1;
+  });
+  try {
+    localStorage.setItem(STORAGE_PICK_STATS_KEY, JSON.stringify(stats));
+  } catch (e) {}
+}
+
+async function commitTeamLineup() {
+  const allHeroIds = [];
+  state.players.forEach(p => p.slots.forEach(id => { if (id) allHeroIds.push(id); }));
+  if (allHeroIds.length === 0) {
+    showToast('請先為隊伍選擇至少 1 位出戰英雄');
+    return;
+  }
+
+  const dupIds = getDuplicateHeroIds();
+  if (dupIds.size > 0) {
+    showToast('🚨 陣容內有重複英雄，請先排除重複後再確認鎖定');
+    return;
+  }
+
+  const lockConflicts = [];
+  state.players.forEach(p => {
+    const lockedSet = new Set(p.lockedIds || []);
+    p.slots.forEach(id => {
+      if (id && lockedSet.has(id)) lockConflicts.push(getHeroById(id)?.nameZh || id);
+    });
+  });
+  if (lockConflicts.length > 0) {
+    showToast(`🔒 「${lockConflicts.join('、')}」本輪已鎖定，無法重複出戰`);
+    return;
+  }
+
+  const { cycleIndex } = getRotationInfo();
+  const logRows = [];
+
+  for (const p of state.players) {
+    const picked = p.slots.filter(Boolean);
+    if (picked.length === 0) continue;
+    const set = new Set(p.lockedIds || []);
+    picked.forEach(id => {
+      set.add(id);
+      logRows.push({
+        cycle_index: cycleIndex,
+        room_code: state.roomCode,
+        difficulty: state.difficulty,
+        hero_id: id,
+        player_code: p.playerCode || ''
+      });
+    });
+    p.lockedIds = Array.from(set);
+    savePlayerLockedPool(p);
+    if ((p.playerCode || '').trim()) {
+      SupabaseSync.upsertPlayerProfile({
+        playerCode: p.playerCode.trim(),
+        nickname: p.nickname,
+        cycleIndex,
+        lockedIds: p.lockedIds
+      });
+    }
+  }
+
+  recordLocalPickStats(cycleIndex, allHeroIds);
+  const cloudRes = await SupabaseSync.logCommittedPicks(logRows);
+  renderAll();
+
+  if (cloudRes.ok) {
+    showToast(`✅ 已鎖定全隊出戰陣容並寫入 Supabase 雲端紀錄（第 ${cycleIndex} 輪）！`);
+  } else {
+    showToast(`✅ 已於本機鎖定全隊 ${allHeroIds.length} 位英雄並計入排行（離線模式）`);
+  }
+}
+
+function switchMainTab(tabName) {
+  const plannerEl = document.getElementById('plannerSection');
+  const lbEl = document.getElementById('leaderboardSection');
+  document.querySelectorAll('.main-tab-btn').forEach(btn => {
+    btn.classList.toggle('active', btn.dataset.mainTab === tabName);
+  });
+  if (tabName === 'leaderboard') {
+    plannerEl.style.display = 'none';
+    lbEl.style.display = 'block';
+    renderLeaderboard();
+  } else {
+    plannerEl.style.display = '';
+    lbEl.style.display = 'none';
+  }
+}
+
+async function renderLeaderboard() {
+  const { cycleIndex } = getRotationInfo();
+  const cycleSel = document.getElementById('lbCycleSelect');
+  if (cycleSel && cycleSel.options[0]) {
+    cycleSel.options[0].textContent = `本輪（第 ${cycleIndex} 輪）`;
+  }
+  const cycleMode = cycleSel ? cycleSel.value : 'current';
+  const cycleParam = cycleMode === 'current' ? String(cycleIndex) : 'all';
+  const affFilter = document.getElementById('lbAffinityFilter')?.value || 'all';
+
+  let countsMap = {};
+  let fromCloud = false;
+  const apiRes = await SupabaseSync.fetchPopularStats(cycleParam);
+
+  if (apiRes.ok && apiRes.counts) {
+    fromCloud = true;
+    countsMap = apiRes.counts;
+  } else {
+    const localStats = readLocalPickStats();
+    const byCycle = localStats.byCycle || {};
+    if (cycleMode === 'current') {
+      countsMap = { ...(byCycle[String(cycleIndex)] || {}) };
+    } else {
+      Object.values(byCycle).forEach(cMap => {
+        Object.entries(cMap || {}).forEach(([hid, cnt]) => {
+          countsMap[hid] = (countsMap[hid] || 0) + Number(cnt || 0);
+        });
+      });
+    }
+  }
+
+  const sourcePill = document.getElementById('lbSourcePill');
+  if (sourcePill) {
+    sourcePill.className = `pill ${fromCloud ? 'live-online' : 'live-local'}`;
+    sourcePill.textContent = fromCloud ? '🟢 來源：Supabase 雲端公會統計' : '🟡 來源：本機累積統計（離線備援）';
+  }
+
+  let entries = Object.entries(countsMap)
+    .map(([heroId, count]) => ({ hero: getHeroById(heroId), heroId, count }))
+    .filter(x => x.hero && x.count > 0);
+
+  if (affFilter !== 'all') {
+    entries = entries.filter(x => x.hero.affinity === affFilter);
+  }
+  entries.sort((a, b) => b.count - a.count);
+
+  const totalPicks = entries.reduce((acc, x) => acc + x.count, 0);
+  const maxCount = entries.length > 0 ? entries[0].count : 1;
+
+  document.getElementById('lbKpis').innerHTML = `
+    <div class="lb-kpi-card">
+      <div class="stat-label">累積出戰人次</div>
+      <div class="stat-val">${totalPicks} 次</div>
+    </div>
+    <div class="lb-kpi-card">
+      <div class="stat-label">上榜英雄數</div>
+      <div class="stat-val">${entries.length} 位</div>
+    </div>
+    <div class="lb-kpi-card">
+      <div class="stat-label">本統計熱門冠軍</div>
+      <div class="stat-val" style="font-size:0.94rem; color:#fde68a;">${entries.length > 0 ? escapeHtml(entries[0].hero.nameZh) : '尚無紀錄'}</div>
+    </div>
+  `;
+
+  const listEl = document.getElementById('lbList');
+  if (entries.length === 0) {
+    listEl.innerHTML = `
+      <div style="text-align:center; padding:36px 16px; color:var(--text-secondary); border:1px dashed var(--border-subtle); border-radius:var(--radius-sm);">
+        目前尚未累積選角紀錄。<br />
+        請回到「⚔️ 組隊協調與戰前體檢」排好陣容後，點擊 <strong>「✅ 確認開打並鎖定全隊」</strong>，即可開始累積 28 天熱門選角排行榜！
+      </div>
+    `;
+    return;
+  }
+
+  listEl.innerHTML = entries.slice(0, 50).map((item, idx) => {
+    const rank = idx + 1;
+    const rankCls = rank === 1 ? 'top1' : (rank === 2 ? 'top2' : (rank === 3 ? 'top3' : ''));
+    const h = item.hero;
+    const aff = AFFINITY_META[h.affinity] || AFFINITY_META.void;
+    const rar = RARITY_META[h.rarity] || RARITY_META.legendary;
+    const pct = totalPicks > 0 ? ((item.count / totalPicks) * 100).toFixed(1) : '0.0';
+    const barW = Math.max(6, Math.round((item.count / maxCount) * 100));
+
+    return `
+      <div class="lb-row">
+        <div class="lb-rank ${rankCls}">#${rank}</div>
+        <div>
+          <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;">
+            <span class="aff-badge aff-${h.affinity}" style="padding:1px 6px; font-size:0.68rem;">${aff.badge}</span>
+            <strong style="font-size:0.92rem;">${escapeHtml(h.nameZh)}</strong>
+            <span style="font-size:0.7rem; color:${rar.color};">[${rar.nameZh}]</span>
+          </div>
+          <div style="font-size:0.75rem; color:var(--text-secondary); margin-top:2px;">
+            ${escapeHtml(h.nameEn)}${h.aura ? ` · ${escapeHtml(h.aura.labelZh)}` : ''}
+          </div>
+        </div>
+        <div class="lb-bar-wrap" title="佔比 ${pct}%">
+          <div class="lb-bar-fill" style="width:${barW}%;"></div>
+        </div>
+        <div style="text-align:right;">
+          <div style="font-weight:800; font-size:0.92rem;">${item.count} 次</div>
+          <div style="font-size:0.72rem; color:var(--text-secondary);">${pct}%</div>
+        </div>
+      </div>
+    `;
+  }).join('');
+}
+
+function openSupabaseModal() {
+  const cfg = SupabaseSync.getEffectiveConfig() || APP_CONFIG.supabase;
+  document.getElementById('sbUrlInput').value = cfg.url || '';
+  document.getElementById('sbAnonKeyInput').value = cfg.anonKey || '';
+  document.getElementById('supabaseModal').classList.add('open');
+}
+
+function closeSupabaseModal() {
+  document.getElementById('supabaseModal').classList.remove('open');
+}
+
+function renderAll(skipSync = false) {
+  const joinInput = document.getElementById('joinRoomInput');
+  if (joinInput && document.activeElement !== joinInput) {
+    joinInput.value = state.roomCode;
+  }
+  const diffSel = document.getElementById('difficultySelect');
+  if (diffSel) diffSel.value = state.difficulty;
+  const timeIn = document.getElementById('plannedTimeInput');
+  if (timeIn && document.activeElement !== timeIn) timeIn.value = state.plannedTime;
+
+  document.getElementById('roomCodePill').textContent = `房間碼：${state.roomCode}`;
+  document.getElementById('heroCountPill').textContent = `圖鑑：${getAllHeroes().length} 位`;
+  document.getElementById('ownedCountPill').textContent = `我的角色池：${state.ownedHeroIds.size} 位`;
+  renderPlayers();
+  renderCheckup();
+  renderDifficultyPanel();
+  renderEyeSkills();
+  if (!skipSync) scheduleRoomSync(true);
+}
+
+function initApp() {
+  loadSavedCustomHeroes();
+  loadSavedOwnedRoster();
+  loadAllPlayersLockedPools();
+  updateCycleBanner();
+  setInterval(updateCycleBanner, 1000);
+
+  const homeBtn = document.getElementById('portalHomeBtn');
+  if (homeBtn) {
+    homeBtn.addEventListener('click', () => {
+      const target = APP_CONFIG.portalHomeUrl || '../';
+      if (window.location.protocol.startsWith('http')) {
+        window.location.href = target;
+      } else {
+        showToast(`🏠 部署至 GitHub Pages 後，將導向工具首頁 (${target})`);
+      }
+    });
+  }
+
+  SupabaseSync.init(updateSyncStatusPill);
+  const params = new URLSearchParams(window.location.search);
+  const roomParam = params.get('room');
+  const initialRoom = roomParam ? roomParam.toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 8) : SupabaseSync.generateRoomCode();
+  state.roomCode = initialRoom;
+
+  document.getElementById('difficultySelect').addEventListener('change', e => {
+    state.difficulty = e.target.value;
+    renderDifficultyPanel();
+    scheduleRoomSync(true);
+  });
+
+  document.getElementById('plannedTimeInput').addEventListener('input', e => {
+    state.plannedTime = e.target.value;
+    scheduleRoomSync(false);
+  });
+
+  document.getElementById('newRoomBtn').addEventListener('click', () => {
+    const newCode = SupabaseSync.generateRoomCode();
+    switchToRoom(newCode, true);
+    showToast(`🎲 已建立新房間：${newCode}`);
+  });
+
+  document.getElementById('joinRoomBtn').addEventListener('click', () => {
+    const raw = document.getElementById('joinRoomInput').value;
+    if (!raw.trim()) {
+      showToast('請輸入要加入的房間代碼');
+      return;
+    }
+    switchToRoom(raw, true);
+    showToast(`🚪 已切換至房間：${state.roomCode}`);
+  });
+
+  document.getElementById('joinRoomInput').addEventListener('keydown', e => {
+    if (e.key === 'Enter') {
+      e.preventDefault();
+      document.getElementById('joinRoomBtn').click();
+    }
+  });
+
+  document.getElementById('copyRoomUrlBtn').addEventListener('click', () => {
+    const url = `${window.location.origin}${window.location.pathname}?room=${state.roomCode}`;
+    copyText(url, `🔗 已複製房間網址（?room=${state.roomCode}）！`);
+  });
+
+  document.getElementById('copyDiscordBtn').addEventListener('click', copyDiscordInvite);
+  document.getElementById('loadSampleBtn').addEventListener('click', loadSampleLineup);
+  document.getElementById('resetTeamBtn').addEventListener('click', resetTeam);
+
+  // 匯入 Modal 事件
+  document.getElementById('openImportBtn').addEventListener('click', () => {
+    document.getElementById('importModal').classList.add('open');
+  });
+  document.getElementById('closeImportBtn').addEventListener('click', () => {
+    document.getElementById('importModal').classList.remove('open');
+  });
+  document.getElementById('importModal').addEventListener('click', e => {
+    if (e.target.id === 'importModal') document.getElementById('importModal').classList.remove('open');
+  });
+  document.getElementById('importFileInput').addEventListener('change', e => {
+    const file = e.target.files && e.target.files[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = () => {
+      document.getElementById('importTextArea').value = reader.result || '';
+    };
+    reader.readAsText(file, 'utf-8');
+  });
+  document.getElementById('runImportBtn').addEventListener('click', () => {
+    const mode = document.getElementById('importModeSelect').value;
+    importOwnedRosterFromText(document.getElementById('importTextArea').value, mode);
+  });
+  document.getElementById('exportRosterBtn').addEventListener('click', exportOwnedRosterJson);
+  document.getElementById('clearImportedBtn').addEventListener('click', () => {
+    state.ownedHeroIds.clear();
+    saveOwnedRoster();
+    renderAll();
+    showToast('已清空「我的角色池」');
+  });
+
+  // 圖鑑編輯我的角色池 Modal 事件
+  document.getElementById('openRosterBtn').addEventListener('click', openRosterModal);
+  document.getElementById('closeRosterBtn').addEventListener('click', closeRosterModal);
+  document.getElementById('rosterModal').addEventListener('click', e => {
+    if (e.target.id === 'rosterModal') closeRosterModal();
+  });
+  document.getElementById('rosterSearchInput').addEventListener('input', renderRosterEditorGrid);
+  document.getElementById('rosterRarityFilter').addEventListener('change', renderRosterEditorGrid);
+  document.getElementById('rosterAffinityFilter').addEventListener('change', renderRosterEditorGrid);
+  document.getElementById('rosterStatusFilter').addEventListener('change', renderRosterEditorGrid);
+  document.getElementById('rosterEditorGrid').addEventListener('click', e => {
+    const card = e.target.closest('[data-toggle-owned]');
+    if (!card) return;
+    const id = card.dataset.toggleOwned;
+    if (state.ownedHeroIds.has(id)) {
+      state.ownedHeroIds.delete(id);
+    } else {
+      state.ownedHeroIds.add(id);
+    }
+    saveOwnedRoster();
+    renderRosterEditorGrid();
+    document.getElementById('ownedCountPill').textContent = `我的角色池：${state.ownedHeroIds.size} 位`;
+  });
+  document.getElementById('rosterSelectFilteredBtn').addEventListener('click', () => {
+    const filtered = getFilteredRosterHeroes();
+    filtered.forEach(h => state.ownedHeroIds.add(h.id));
+    saveOwnedRoster();
+    renderRosterEditorGrid();
+    document.getElementById('ownedCountPill').textContent = `我的角色池：${state.ownedHeroIds.size} 位`;
+    showToast(`✅ 已將目前篩選的 ${filtered.length} 位英雄加入我的角色池`);
+  });
+  document.getElementById('rosterDeselectFilteredBtn').addEventListener('click', () => {
+    const filtered = getFilteredRosterHeroes();
+    filtered.forEach(h => state.ownedHeroIds.delete(h.id));
+    saveOwnedRoster();
+    renderRosterEditorGrid();
+    document.getElementById('ownedCountPill').textContent = `我的角色池：${state.ownedHeroIds.size} 位`;
+    showToast(`⬜ 已從我的角色池移除 ${filtered.length} 位英雄`);
+  });
+  document.getElementById('rosterExportBtn').addEventListener('click', exportOwnedRosterJson);
+
+  // 選角器內的「只顯示我的角色池」與跳轉編輯按鈕
+  document.getElementById('onlyOwnedToggle').addEventListener('change', renderHeroPickerGrid);
+  document.getElementById('jumpToRosterBtn').addEventListener('click', () => {
+    closeHeroModal();
+    openRosterModal();
+  });
+
+  // 玩家卡片區事件
+  const playersStack = document.getElementById('playersStack');
+  playersStack.addEventListener('click', e => {
+    const clearBtn = e.target.closest('[data-action="clear-slot"]');
+    if (clearBtn) {
+      e.stopPropagation();
+      const pIdx = Number(clearBtn.dataset.player);
+      const sIdx = Number(clearBtn.dataset.slot);
+      state.players[pIdx].slots[sIdx] = null;
+      renderAll();
+      return;
+    }
+
+    const lockCurBtn = e.target.closest('[data-action="lock-current-slots"]');
+    if (lockCurBtn) {
+      e.stopPropagation();
+      const pIdx = Number(lockCurBtn.dataset.player);
+      const p = state.players[pIdx];
+      const activeIds = p.slots.filter(Boolean);
+      if (activeIds.length === 0) {
+        showToast('請先為該玩家選擇出戰英雄');
+        return;
+      }
+      const set = new Set(p.lockedIds || []);
+      activeIds.forEach(id => set.add(id));
+      p.lockedIds = Array.from(set);
+      savePlayerLockedPool(p);
+      renderAll();
+      showToast(`🔒 已將 ${p.nickname || `玩家 ${p.seat}`} 的 ${activeIds.length} 位出戰英雄鎖定至第 ${getRotationInfo().cycleIndex} 輪`);
+      return;
+    }
+
+    const openLockedBtn = e.target.closest('[data-action="open-locked-modal"]');
+    if (openLockedBtn) {
+      e.stopPropagation();
+      openLockedModal(Number(openLockedBtn.dataset.player));
+      return;
+    }
+
+    const syncBotBtn = e.target.closest('[data-action="sync-bot-code"]');
+    if (syncBotBtn) {
+      e.stopPropagation();
+      syncPlayerFromCode(Number(syncBotBtn.dataset.player));
+      return;
+    }
+
+    const openRecBtn = e.target.closest('[data-action="open-recommend"]');
+    if (openRecBtn) {
+      e.stopPropagation();
+      openRecommendModal(Number(openRecBtn.dataset.player));
+      return;
+    }
+
+    const removeRecBtn = e.target.closest('[data-action="remove-recommend"]');
+    if (removeRecBtn) {
+      e.stopPropagation();
+      const pIdx = Number(removeRecBtn.dataset.player);
+      const rIdx = Number(removeRecBtn.dataset.recIdx);
+      state.players[pIdx].recommendations.splice(rIdx, 1);
+      renderPlayers();
+      scheduleRoomSync(true);
+      return;
+    }
+
+    if (e.target.closest('[data-action="set-affinity"]')) {
+      e.stopPropagation();
+      return;
+    }
+    const slotEl = e.target.closest('[data-action="open-picker"]');
+    if (slotEl) {
+      const pIdx = Number(slotEl.dataset.player);
+      const sIdx = Number(slotEl.dataset.slot);
+      openHeroModal(pIdx, sIdx);
+    }
+  });
+
+  playersStack.addEventListener('input', e => {
+    if (e.target.classList.contains('player-nick-input')) {
+      const pIdx = Number(e.target.dataset.player);
+      state.players[pIdx].nickname = e.target.value;
+      scheduleRoomSync(false);
+    } else if (e.target.classList.contains('player-code-input')) {
+      const pIdx = Number(e.target.dataset.player);
+      state.players[pIdx].playerCode = e.target.value;
+      loadPlayerLockedPool(state.players[pIdx]);
+      renderCheckup();
+      scheduleRoomSync(false);
+    }
+  });
+
+  playersStack.addEventListener('change', e => {
+    if (e.target.dataset.action === 'set-affinity') {
+      const h = getHeroById(e.target.dataset.heroId);
+      if (h) {
+        h.affinity = e.target.value;
+        renderAll();
+      }
+      return;
+    }
+    if (e.target.classList.contains('player-aura-select')) {
+      const pIdx = Number(e.target.dataset.player);
+      state.players[pIdx].auraOverride = e.target.value;
+      renderAll();
+    }
+  });
+
+  document.getElementById('eyeTabs').addEventListener('click', e => {
+    const tab = e.target.closest('.eye-tab');
+    if (!tab) return;
+    state.activeEyeTab = tab.dataset.eye;
+    renderEyeSkills();
+  });
+
+  document.getElementById('closeModalBtn').addEventListener('click', closeHeroModal);
+  document.getElementById('heroModal').addEventListener('click', e => {
+    if (e.target.id === 'heroModal') closeHeroModal();
+  });
+  document.getElementById('heroSearchInput').addEventListener('input', renderHeroPickerGrid);
+  document.getElementById('heroRarityFilter').addEventListener('change', renderHeroPickerGrid);
+  document.getElementById('heroAffinityFilter').addEventListener('change', renderHeroPickerGrid);
+  document.getElementById('heroAuraFilter').addEventListener('change', renderHeroPickerGrid);
+  document.getElementById('addCustomHeroBtn').addEventListener('click', addCustomHero);
+
+  document.getElementById('heroPickerGrid').addEventListener('click', e => {
+    const card = e.target.closest('[data-pick-hero]');
+    if (!card || !state.modalTarget) return;
+    const heroId = card.dataset.pickHero;
+    const { playerIdx, slotIdx } = state.modalTarget;
+    state.players[playerIdx].slots[slotIdx] = heroId;
+    closeHeroModal();
+    renderAll();
+  });
+
+  // 管理本輪已鎖定角色 Modal 事件
+  document.getElementById('closeLockedBtn').addEventListener('click', closeLockedModal);
+  document.getElementById('lockedModal').addEventListener('click', e => {
+    if (e.target.id === 'lockedModal') closeLockedModal();
+  });
+  document.getElementById('lockedSearchInput').addEventListener('input', renderLockedEditorGrid);
+  document.getElementById('lockedRarityFilter').addEventListener('change', renderLockedEditorGrid);
+  document.getElementById('lockedAffinityFilter').addEventListener('change', renderLockedEditorGrid);
+  document.getElementById('lockedStatusFilter').addEventListener('change', renderLockedEditorGrid);
+  document.getElementById('lockedOnlyOwnedToggle').addEventListener('change', renderLockedEditorGrid);
+  document.getElementById('lockedEditorGrid').addEventListener('click', e => {
+    const card = e.target.closest('[data-toggle-locked]');
+    if (!card || state.lockedModalPlayerIdx === null) return;
+    const heroId = card.dataset.toggleLocked;
+    const player = state.players[state.lockedModalPlayerIdx];
+    const set = new Set(player.lockedIds || []);
+    if (set.has(heroId)) set.delete(heroId);
+    else set.add(heroId);
+    player.lockedIds = Array.from(set);
+    savePlayerLockedPool(player);
+    renderLockedEditorGrid();
+  });
+  document.getElementById('clearPlayerLockedBtn').addEventListener('click', () => {
+    if (state.lockedModalPlayerIdx === null) return;
+    const player = state.players[state.lockedModalPlayerIdx];
+    player.lockedIds = [];
+    savePlayerLockedPool(player);
+    renderLockedEditorGrid();
+    showToast('🔓 已清空該玩家本輪鎖定角色');
+  });
+  document.getElementById('copyLockShareBtn').addEventListener('click', () => {
+    if (state.lockedModalPlayerIdx === null) return;
+    const player = state.players[state.lockedModalPlayerIdx];
+    const { cycleIndex } = getRotationInfo();
+    const ident = (player.playerCode || player.nickname || `P${player.seat}`).replace(/:/g, '_');
+    const code = `ABYSS_LOCK:${cycleIndex}:${ident}:${(player.lockedIds || []).join(',')}`;
+    copyText(code, '📋 已複製本輪鎖定分享碼，可傳給隊友貼上！');
+  });
+  document.getElementById('pasteLockShareBtn').addEventListener('click', () => {
+    const box = document.getElementById('lockShareBox');
+    box.style.display = box.style.display === 'none' ? 'flex' : 'none';
+    if (box.style.display === 'flex') document.getElementById('lockShareInput').focus();
+  });
+  document.getElementById('applyLockShareBtn').addEventListener('click', () => {
+    if (state.lockedModalPlayerIdx === null) return;
+    const raw = document.getElementById('lockShareInput').value.trim();
+    if (!raw.startsWith('ABYSS_LOCK:')) {
+      showToast('格式錯誤：請貼上 ABYSS_LOCK: 開頭的鎖定分享碼');
+      return;
+    }
+    const parts = raw.split(':');
+    const idsPart = parts.slice(3).join(':');
+    const validIds = idsPart.split(',').map(s => s.trim()).filter(id => Boolean(getHeroById(id)));
+    const player = state.players[state.lockedModalPlayerIdx];
+    player.lockedIds = Array.from(new Set(validIds));
+    savePlayerLockedPool(player);
+    document.getElementById('lockShareBox').style.display = 'none';
+    renderLockedEditorGrid();
+    showToast(`✅ 已匯入 ${player.lockedIds.length} 位鎖定角色！`);
+  });
+
+  // 推薦隊友角色 / 技能標籤 Modal 事件
+  document.getElementById('closeRecommendBtn').addEventListener('click', closeRecommendModal);
+  document.getElementById('recommendModal').addEventListener('click', e => {
+    if (e.target.id === 'recommendModal') closeRecommendModal();
+  });
+  document.getElementById('recommendHeroSearch').addEventListener('input', renderRecommendHeroResults);
+  document.getElementById('recommendPresetsWrap').addEventListener('click', e => {
+    const btn = e.target.closest('[data-rec-preset]');
+    if (!btn) return;
+    addRecommendationToTarget(btn.dataset.recPreset);
+  });
+  document.getElementById('recommendHeroResults').addEventListener('click', e => {
+    const btn = e.target.closest('[data-rec-hero]');
+    if (!btn) return;
+    const h = getHeroById(btn.dataset.recHero);
+    if (!h) return;
+    const player = state.players[state.recommendPlayerIdx];
+    if ((player.lockedIds || []).includes(h.id)) {
+      showToast(`⚠️ ${player.nickname || `玩家 ${player.seat}`} 本輪已鎖定「${h.nameZh}」，建議改推薦其他角色`);
+      return;
+    }
+    addRecommendationToTarget(`建議出戰：${h.nameZh}`);
+  });
+
   // Supabase 設定 Modal 事件
   document.getElementById('syncStatusPill').addEventListener('click', openSupabaseModal);
   document.getElementById('openSupabaseBtn').addEventListener('click', openSupabaseModal);
@@ -1057,18 +2058,7 @@ function closeRosterModal() {
       return;
     }
     SupabaseSync.saveConfig({ enabled: true, url, anonKey });
-    const homeBtn = document.getElementById('portalHomeBtn');
-  if (homeBtn) {
-    homeBtn.addEventListener('click', () => {
-      const target = APP_CONFIG.portalHomeUrl || '../';
-      if (window.location.protocol.startsWith('http')) {
-        window.location.href = target;
-      } else {
-        showToast(`🏠 部署至 GitHub Pages 後，將導向工具首頁 (${target})`);
-      }
-    });
-  }
-  SupabaseSync.init(updateSyncStatusPill);
+    SupabaseSync.init(updateSyncStatusPill);
     switchToRoom(state.roomCode, true);
     closeSupabaseModal();
     if (SupabaseSync.mode === 'supabase') {
@@ -1079,24 +2069,13 @@ function closeRosterModal() {
   });
   document.getElementById('clearSupabaseBtn').addEventListener('click', () => {
     SupabaseSync.clearConfig();
-    const homeBtn = document.getElementById('portalHomeBtn');
-  if (homeBtn) {
-    homeBtn.addEventListener('click', () => {
-      const target = APP_CONFIG.portalHomeUrl || '../';
-      if (window.location.protocol.startsWith('http')) {
-        window.location.href = target;
-      } else {
-        showToast(`🏠 部署至 GitHub Pages 後，將導向工具首頁 (${target})`);
-      }
-    });
-  }
-  SupabaseSync.init(updateSyncStatusPill);
+    SupabaseSync.init(updateSyncStatusPill);
     switchToRoom(state.roomCode, false);
     closeSupabaseModal();
     showToast('🔌 已切回本機離線同步模式');
   });
 
-  // 任務 4：主分頁切換與排行榜事件
+  // 主分頁切換與排行榜事件
   document.querySelectorAll('.main-tab-btn').forEach(btn => {
     btn.addEventListener('click', () => switchMainTab(btn.dataset.mainTab));
   });
@@ -1104,6 +2083,17 @@ function closeRosterModal() {
   document.getElementById('lbCycleSelect').addEventListener('change', renderLeaderboard);
   document.getElementById('lbAffinityFilter').addEventListener('change', renderLeaderboard);
   document.getElementById('refreshLbBtn').addEventListener('click', renderLeaderboard);
+
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') {
+      closeHeroModal();
+      document.getElementById('importModal').classList.remove('open');
+      if (document.getElementById('rosterModal').classList.contains('open')) closeRosterModal();
+      if (document.getElementById('lockedModal').classList.contains('open')) closeLockedModal();
+      if (document.getElementById('recommendModal').classList.contains('open')) closeRecommendModal();
+      if (document.getElementById('supabaseModal').classList.contains('open')) closeSupabaseModal();
+    }
+  });
 
   switchToRoom(initialRoom, true);
 }
