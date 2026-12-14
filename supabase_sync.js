@@ -9,7 +9,7 @@
 const APP_CONFIG = {
   portalHomeUrl: 'http://lazyoksana.github.io/', // 預設自動返回 GitHub Pages 主頁 (https://帳號.github.io/)
   supabase: {
-    enabled: false,
+    enabled: true,
     url: 'https://jnbrxivhvttviffzgihl.supabase.co',     // 例：https://xxxxxxxxxxxx.supabase.co
     anonKey: 'sb_publishable_S-YCTDN26fVqi8s6heFvqA_fjKVVDij'  // Publishable key (sb_publishable_...) 或 anon public key
   }
