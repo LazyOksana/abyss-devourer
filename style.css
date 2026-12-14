@@ -1282,3 +1282,13 @@ body {
   opacity: 0.72;
   cursor: not-allowed;
 }
+
+.hero-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  object-fit: cover;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(15, 23, 42, 0.7);
+  flex-shrink: 0;
+}

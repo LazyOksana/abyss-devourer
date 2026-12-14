@@ -786,6 +786,24 @@ function renderEyeSkills() {
   `).join('');
 }
 
+function getHeroAvatarHtml(hero) {
+  if (!hero) return '';
+  let url = hero.avatarUrl || '';
+  let fallbackUrl = '';
+  if (!url && typeof APP_CONFIG !== 'undefined' && APP_CONFIG.avatarBaseUrl && hero.igid) {
+    url = APP_CONFIG.avatarBaseUrl.replace('{igid}', hero.igid).replace('{id}', hero.id);
+    if (hero.igid.includes('_')) {
+      const baseIgid = hero.igid.split('_')[0];
+      fallbackUrl = APP_CONFIG.avatarBaseUrl.replace('{igid}', baseIgid).replace('{id}', hero.id);
+    }
+  }
+  if (!url) return '';
+  const onErr = fallbackUrl
+    ? `if(!this.dataset.retried){this.dataset.retried='1';this.src='${escapeHtml(fallbackUrl)}';}else{this.style.display='none';}`
+    : `this.style.display='none'`;
+  return `<img class="hero-avatar" src="${escapeHtml(url)}" alt="${escapeHtml(hero.nameZh)}" loading="lazy" onerror="${onErr}" />`;
+}
+
 function getFactionKey(factionStr) {
   if (!factionStr) return '';
   const m = String(factionStr).match(/\(([^)]+)\)/);
@@ -813,6 +831,7 @@ function populateFactionFilter() {
 
 function openHeroModal(playerIdx, slotIdx) {
   state.modalTarget = { playerIdx, slotIdx };
+  populateFactionFilter();
   const player = state.players[playerIdx];
   document.getElementById('heroModalTitle').textContent = `為「${player.nickname || `玩家 ${player.seat}`}」第 ${slotIdx + 1} 格選擇英雄`;
   document.getElementById('heroSearchInput').value = '';
@@ -886,8 +905,11 @@ function renderHeroPickerGrid() {
     const warnings = h.warnings || [];
     return `
       <button type="button" class="hero-card-pick ${isPicked ? 'already-picked' : ''} ${isOwned ? 'is-owned' : ''} ${isLockedSelf ? 'is-locked-self' : ''}" data-pick-hero="${h.id}">
-        <div style="display:flex; justify-content:space-between; align-items:center; gap:6px; margin-bottom:4px;">
-          <strong style="font-size:0.9rem;">${escapeHtml(h.nameZh)} <span style="font-size:0.68rem; color:${rar.color};">[${rar.nameZh}]</span></strong>
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:4px;">
+          <div style="display:flex; align-items:center; gap:8px; min-width:0;">
+            ${getHeroAvatarHtml(h)}
+            <strong style="font-size:0.9rem;">${escapeHtml(h.nameZh)} <span style="font-size:0.68rem; color:${rar.color};">[${rar.nameZh}]</span></strong>
+          </div>
           <span class="aff-badge aff-${h.affinity}">${aff.nameZh}</span>
         </div>
         <div style="font-size:0.74rem; color:var(--text-secondary); margin-bottom:6px;">${escapeHtml(h.nameEn)} · ${escapeHtml(h.role || '英雄')}${h.faction ? ` · ${escapeHtml(h.faction)}` : ''}</div>
@@ -1154,6 +1176,7 @@ function getFilteredRosterHeroes() {
 
 function openRosterModal() {
   document.getElementById('rosterSearchInput').value = '';
+  populateFactionFilter();
   document.getElementById('rosterRarityFilter').value = 'all';
   document.getElementById('rosterAffinityFilter').value = 'all';
   const rf = document.getElementById('rosterFactionFilter');
@@ -1186,11 +1209,16 @@ function renderRosterEditorGrid() {
     const isOwned = state.ownedHeroIds.has(h.id);
     return `
       <button type="button" class="roster-card ${isOwned ? 'is-owned' : ''}" data-toggle-owned="${h.id}">
-        <div style="display:flex; justify-content:space-between; align-items:center; gap:6px; margin-bottom:4px;">
-          <strong style="font-size:0.88rem;">${isOwned ? '✅ ' : ''}${escapeHtml(h.nameZh)} <span style="font-size:0.68rem; color:${rar.color};">[${rar.nameZh}]</span></strong>
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:4px;">
+          <div style="display:flex; align-items:center; gap:8px; min-width:0;">
+            ${getHeroAvatarHtml(h)}
+            <div style="min-width:0;">
+              <strong style="font-size:0.88rem; display:block;">${isOwned ? '✅ ' : ''}${escapeHtml(h.nameZh)} <span style="font-size:0.68rem; color:${rar.color};">[${rar.nameZh}]</span></strong>
+              <div style="font-size:0.74rem; color:var(--text-secondary); white-space:nowrap; overflow:hidden; text-overflow:ellipsis;">${escapeHtml(h.nameEn)}${h.faction ? ` · ${escapeHtml(h.faction)}` : ''}</div>
+            </div>
+          </div>
           <span class="aff-badge aff-${h.affinity}">${aff.nameZh}</span>
         </div>
-        <div style="font-size:0.74rem; color:var(--text-secondary); margin-bottom:6px;">${escapeHtml(h.nameEn)}${h.faction ? ` · ${escapeHtml(h.faction)}` : ''}</div>
         <div style="display:flex; flex-wrap:wrap; gap:4px;">
           <span class="tag ${isOwned ? 'owned-tag' : ''}">${isOwned ? '已擁有' : '點擊加入'}</span>
           ${h.aura ? `<span class="tag ${h.aura.scope !== 'all_battles' ? 'aura-invalid' : ''}">${h.aura.labelZh}</span>` : ''}
@@ -1202,6 +1230,7 @@ function renderRosterEditorGrid() {
 
 function openLockedModal(playerIdx) {
   state.lockedModalPlayerIdx = playerIdx;
+  populateFactionFilter();
   const player = state.players[playerIdx];
   document.getElementById('lockedModalTitle').textContent = `🔒 管理「${player.nickname || `玩家 ${player.seat}`}」第 ${getRotationInfo().cycleIndex} 輪已鎖定角色`;
   document.getElementById('lockedSearchInput').value = '';
@@ -1267,11 +1296,16 @@ function renderLockedEditorGrid() {
     const isLocked = lockedSet.has(h.id);
     return `
       <button type="button" class="roster-card ${isLocked ? 'is-locked' : ''}" data-toggle-locked="${h.id}">
-        <div style="display:flex; justify-content:space-between; align-items:center; gap:6px; margin-bottom:4px;">
-          <strong style="font-size:0.88rem;">${isLocked ? '🔒 ' : ''}${escapeHtml(h.nameZh)} <span style="font-size:0.68rem; color:${rar.color};">[${rar.nameZh}]</span></strong>
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:4px;">
+          <div style="display:flex; align-items:center; gap:8px; min-width:0;">
+            ${getHeroAvatarHtml(h)}
+            <div style="min-width:0;">
+              <strong style="font-size:0.88rem; display:block;">${isLocked ? '🔒 ' : ''}${escapeHtml(h.nameZh)} <span style="font-size:0.68rem; color:${rar.color};">[${rar.nameZh}]</span></strong>
+              <div style="font-size:0.74rem; color:var(--text-secondary); white-space:nowrap; overflow:hidden; text-overflow:ellipsis;">${escapeHtml(h.nameEn)}${h.faction ? ` · ${escapeHtml(h.faction)}` : ''}</div>
+            </div>
+          </div>
           <span class="aff-badge aff-${h.affinity}">${aff.nameZh}</span>
         </div>
-        <div style="font-size:0.74rem; color:var(--text-secondary); margin-bottom:6px;">${escapeHtml(h.nameEn)}${h.faction ? ` · ${escapeHtml(h.faction)}` : ''}</div>
         <div style="display:flex; flex-wrap:wrap; gap:4px;">
           <span class="tag ${isLocked ? 'lock-tag' : ''}">${isLocked ? '本輪已鎖定' : '點擊標記已用'}</span>
           ${h.aura ? `<span class="tag ${h.aura.scope !== 'all_battles' ? 'aura-invalid' : ''}">${h.aura.labelZh}</span>` : ''}

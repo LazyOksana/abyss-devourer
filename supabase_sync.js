@@ -8,6 +8,7 @@
 
 const APP_CONFIG = {
   portalHomeUrl: 'https://lazyoksana.github.io/', // 預設自動返回 GitHub Pages 主頁 (https://帳號.github.io/)
+  avatarBaseUrl: './avatars/{igid}.webp', // 頭像圖庫路徑範本（支援 {igid} 自動降級 {igid} 主編號）
   supabase: {
     enabled: true,
     url: 'https://jnbrxivhvttviffzgihl.supabase.co',     // 例：https://xxxxxxxxxxxx.supabase.co
