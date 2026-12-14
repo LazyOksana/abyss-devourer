@@ -1429,32 +1429,6 @@ function copyDiscordInvite() {
   copyText(msg, '✅ 已複製 Discord 揪團文案到剪貼簿！');
 }
 
-function loadSampleLineup() {
-  state.players[0].nickname = '房主_小明';
-  state.players[0].slots = ['duchess', 'ninja'];
-  state.players[0].auraOverride = 'auto';
-
-  state.players[1].nickname = '公會_阿華';
-  state.players[1].slots = ['lady_mikage', 'thor'];
-  state.players[1].auraOverride = 'auto';
-
-  state.players[2].nickname = '戰友_凱文';
-  state.players[2].slots = ['gnut', 'krateion'];
-  state.players[2].auraOverride = 'auto';
-
-  if ((state.players[1].lockedIds || []).length === 0) {
-    state.players[1].lockedIds = ['arbiter', 'brogni'].filter(id => Boolean(getHeroById(id)));
-    savePlayerLockedPool(state.players[1]);
-  }
-  if ((state.players[2].lockedIds || []).length === 0) {
-    state.players[2].lockedIds = ['mithrala', 'geomancer'].filter(id => Boolean(getHeroById(id)));
-    savePlayerLockedPool(state.players[2]);
-  }
-
-  renderAll();
-  showToast('✨ 已載入 6 人範例陣容與隊友鎖定池示範');
-}
-
 function resetTeam() {
   state.players.forEach(p => {
     p.slots = [null, null];
@@ -1714,34 +1688,59 @@ function switchMainTab(tabName) {
   }
 }
 
+function readLocalLockedStats() {
+  const counts = {};
+  const seen = new Set();
+  state.players.forEach((p, idx) => {
+    const key = (p.playerCode || '').trim() || `seat_${idx}`;
+    if (seen.has(key)) return;
+    seen.add(key);
+    (p.lockedIds || []).forEach(hid => {
+      if (hid) counts[hid] = (counts[hid] || 0) + 1;
+    });
+  });
+  return counts;
+}
+
 async function renderLeaderboard() {
   const { cycleIndex } = getRotationInfo();
   const cycleSel = document.getElementById('lbCycleSelect');
   if (cycleSel && cycleSel.options[0]) {
     cycleSel.options[0].textContent = `本輪（第 ${cycleIndex} 輪）`;
   }
+  const lbMode = document.getElementById('lbModeSelect')?.value || 'locked';
   const cycleMode = cycleSel ? cycleSel.value : 'current';
   const cycleParam = cycleMode === 'current' ? String(cycleIndex) : 'all';
   const affFilter = document.getElementById('lbAffinityFilter')?.value || 'all';
 
   let countsMap = {};
   let fromCloud = false;
-  const apiRes = await SupabaseSync.fetchPopularStats(cycleParam);
 
-  if (apiRes.ok && apiRes.counts) {
-    fromCloud = true;
-    countsMap = apiRes.counts;
-  } else {
-    const localStats = readLocalPickStats();
-    const byCycle = localStats.byCycle || {};
-    if (cycleMode === 'current') {
-      countsMap = { ...(byCycle[String(cycleIndex)] || {}) };
+  if (lbMode === 'locked') {
+    const apiRes = await SupabaseSync.fetchLockedPoolStats(cycleParam);
+    if (apiRes.ok && apiRes.counts) {
+      fromCloud = true;
+      countsMap = apiRes.counts;
     } else {
-      Object.values(byCycle).forEach(cMap => {
-        Object.entries(cMap || {}).forEach(([hid, cnt]) => {
-          countsMap[hid] = (countsMap[hid] || 0) + Number(cnt || 0);
+      countsMap = readLocalLockedStats();
+    }
+  } else {
+    const apiRes = await SupabaseSync.fetchPopularStats(cycleParam);
+    if (apiRes.ok && apiRes.counts) {
+      fromCloud = true;
+      countsMap = apiRes.counts;
+    } else {
+      const localStats = readLocalPickStats();
+      const byCycle = localStats.byCycle || {};
+      if (cycleMode === 'current') {
+        countsMap = { ...(byCycle[String(cycleIndex)] || {}) };
+      } else {
+        Object.values(byCycle).forEach(cMap => {
+          Object.entries(cMap || {}).forEach(([hid, cnt]) => {
+            countsMap[hid] = (countsMap[hid] || 0) + Number(cnt || 0);
+          });
         });
-      });
+      }
     }
   }
 
@@ -1801,7 +1800,9 @@ async function renderLeaderboard() {
     return `
       <div class="lb-row">
         <div class="lb-rank ${rankCls}">#${rank}</div>
-        <div>
+        <div style="display:flex; align-items:center; gap:10px;">
+          ${getHeroAvatarHtml(h)}
+          <div>
           <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;">
             <span class="aff-badge aff-${h.affinity}" style="padding:1px 6px; font-size:0.68rem;">${aff.badge}</span>
             <strong style="font-size:0.92rem;">${escapeHtml(h.nameZh)}</strong>
@@ -1809,6 +1810,7 @@ async function renderLeaderboard() {
           </div>
           <div style="font-size:0.75rem; color:var(--text-secondary); margin-top:2px;">
             ${escapeHtml(h.nameEn)}${h.aura ? ` · ${escapeHtml(h.aura.labelZh)}` : ''}
+          </div>
           </div>
         </div>
         <div class="lb-bar-wrap" title="佔比 ${pct}%">
@@ -1947,7 +1949,6 @@ function initApp() {
   });
 
   document.getElementById('copyDiscordBtn').addEventListener('click', copyDiscordInvite);
-  document.getElementById('loadSampleBtn').addEventListener('click', loadSampleLineup);
   document.getElementById('resetTeamBtn').addEventListener('click', resetTeam);
 
   // 匯入 Modal 事件
@@ -2349,6 +2350,7 @@ function initApp() {
     btn.addEventListener('click', () => switchMainTab(btn.dataset.mainTab));
   });
   document.getElementById('commitLineupBtn').addEventListener('click', commitTeamLineup);
+  document.getElementById('lbModeSelect')?.addEventListener('change', renderLeaderboard);
   document.getElementById('lbCycleSelect').addEventListener('change', renderLeaderboard);
   document.getElementById('lbAffinityFilter').addEventListener('change', renderLeaderboard);
   document.getElementById('refreshLbBtn').addEventListener('click', renderLeaderboard);

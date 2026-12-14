@@ -87,7 +87,6 @@
         <button class="btn btn-primary" id="copyDiscordBtn" type="button">📋 複製 Discord 揪團文案</button>
         <button class="btn" id="copyRoomUrlBtn" type="button">🔗 複製房間網址</button>
         <button class="btn" id="newRoomBtn" type="button">🎲 建立新房間</button>
-        <button class="btn" id="loadSampleBtn" type="button">✨ 載入範例陣容</button>
         <button class="btn" id="openRosterBtn" type="button">🗂️ 編輯我的角色池</button>
         <button class="btn" id="openImportBtn" type="button">📥 匯入我的角色 CSV / JSON</button>
         <button class="btn" id="openSupabaseBtn" type="button">⚙️ Supabase 即時設定</button>
@@ -155,13 +154,20 @@
         <div>
           <h2 class="panel-title">🏆 28 天週期熱門選角排行榜</h2>
           <p style="font-size:0.78rem; color:var(--text-secondary); margin-top:3px;">
-            統計各英雄於深淵吞噬者鎖定週期內的出戰次數（優先讀取 Supabase 雲端統計，未連線時自動讀取本機累積紀錄）。
+            統計各英雄於深淵吞噬者鎖定週期內的鎖定人數或出戰次數（優先讀取 Supabase 雲端資料，未連線時讀取本機紀錄）。
           </p>
         </div>
         <span class="pill" id="lbSourcePill">🟡 本機離線紀錄</span>
       </div>
 
       <div class="lb-controls">
+        <div class="field-group" style="min-width:220px;">
+          <label class="field-label" for="lbModeSelect">統計項目</label>
+          <select class="select" id="lbModeSelect">
+            <option value="locked">🔒 玩家已鎖定統計（含手動鎖定）</option>
+            <option value="picks">⚔️ 團隊確認開打紀錄</option>
+          </select>
+        </div>
         <div class="field-group" style="min-width:180px;">
           <label class="field-label" for="lbCycleSelect">統計週期</label>
           <select class="select" id="lbCycleSelect">

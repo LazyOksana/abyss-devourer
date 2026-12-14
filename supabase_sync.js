@@ -331,5 +331,41 @@ const SupabaseSync = {
     } catch (e) {
       return { ok: false, fallback: true, error: e.message };
     }
+  },
+
+  // 讀取所有玩家鎖定池統計 (abyss_players.locked_by_cycle)
+  async fetchLockedPoolStats(cycleParam) {
+    if (this.mode !== 'supabase' || !this.client) {
+      return { ok: false, fallback: true };
+    }
+    try {
+      const { data, error } = await this.client
+        .from('abyss_players')
+        .select('locked_by_cycle');
+      if (error) throw error;
+
+      const counts = {};
+      (data || []).forEach(row => {
+        const byCycle = (row && row.locked_by_cycle) || {};
+        if (cycleParam === 'all') {
+          Object.values(byCycle).forEach(arr => {
+            if (!Array.isArray(arr)) return;
+            arr.forEach(hid => {
+              if (hid) counts[hid] = (counts[hid] || 0) + 1;
+            });
+          });
+        } else {
+          const arr = byCycle[String(cycleParam)];
+          if (Array.isArray(arr)) {
+            arr.forEach(hid => {
+              if (hid) counts[hid] = (counts[hid] || 0) + 1;
+            });
+          }
+        }
+      });
+      return { ok: true, fallback: false, counts };
+    } catch (e) {
+      return { ok: false, fallback: true, error: e.message };
+    }
   }
 };
