@@ -101,7 +101,7 @@ const ABYSS_DIFFICULTIES = {
   },
   brutal: {
     id: 'brutal',
-    nameZh: '殘酷 (Brutal)',
+    nameZh: '地獄 (Brutal)',
     bossLevel: 280,
     hp: '18,069,232 (18.07M)',
     bossAtk: '13,142',
