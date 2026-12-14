@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>《突襲：暗影傳說》深淵吞噬者三人組隊協調器 (v12.00)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-inner">
+      <div class="brand">
+        <div class="brand-icon" aria-hidden="true">👁️</div>
+        <div>
+          <div class="brand-title">深淵吞噬者 · 三人組隊與陣容協調器</div>
+          <div class="brand-sub">RAID: Shadow Legends v12.00 · Supabase 雲端同步版</div>
+        </div>
+      </div>
+      <div class="header-badges">
+        <button type="button" class="btn btn-xs portal-home-btn" id="portalHomeBtn" title="返回公會戰術工具首頁">🏠 工具首頁</button>
+        <button type="button" class="pill live-local pill-btn" id="syncStatusPill" title="點擊設定 Supabase Realtime 即時同步">🟡 本機離線同步（點擊設定 Supabase）</button>
+        <span class="pill" id="heroCountPill">圖鑑：1,056 位</span>
+        <span class="pill" id="ownedCountPill">我的角色池：0 位</span>
+        <span class="pill" id="roomCodePill">房間碼：----</span>
+      </div>
+    </div>
+  </header>
+
+  <section class="cycle-banner" aria-label="28 天週期倒數計時">
+    <div class="cycle-banner-inner">
+      <div class="cycle-info">
+        <span class="cycle-badge" id="cycleIndexBadge">第 1 輪 · 第 1 週</span>
+        <div>
+          <div class="cycle-title">深淵吞噬者 28 天角色鎖定週期（每 4 週二 18:30～21:00 UTC+8 維護重置）</div>
+          <div class="cycle-window" id="cycleWindowText">週期計算中…</div>
+        </div>
+      </div>
+      <div class="cycle-countdown-box">
+        <span class="cycle-countdown-label">距離本輪重置</span>
+        <span class="cycle-countdown-value" id="cycleCountdownText">--天 --時 --分 --秒</span>
+      </div>
+    </div>
+  </section>
+
+  <nav class="main-tabs" aria-label="功能分頁切換">
+    <button type="button" class="main-tab-btn active" data-main-tab="planner">⚔️ 組隊協調與戰前體檢</button>
+    <button type="button" class="main-tab-btn" data-main-tab="leaderboard">🏆 28 天熱門選角排行榜</button>
+  </nav>
+
+  <main class="main-container" id="plannerSection">
+    <!-- 左側欄：組隊大廳與三人 6 格選角 -->
+    <section class="panel" aria-label="組隊大廳與陣容選角">
+      <div class="panel-header">
+        <h2 class="panel-title">⚔️ 模組 A：討伐房間設定與 3 人選角順位</h2>
+        <button class="btn btn-danger-ghost" id="resetTeamBtn" type="button">清空陣容</button>
+      </div>
+
+      <div class="lobby-bar">
+        <div class="field-group">
+          <label class="field-label" for="difficultySelect">副本難度</label>
+          <select class="select" id="difficultySelect">
+            <option value="easy">簡單 (Easy)</option>
+            <option value="normal">普通 (Normal)</option>
+            <option value="hard">困難 (Hard)</option>
+            <option value="brutal" selected>殘酷 (Brutal)</option>
+            <option value="nightmare">惡夢 (Nightmare · 尚未實裝)</option>
+          </select>
+        </div>
+        <div class="field-group">
+          <label class="field-label" for="plannedTimeInput">預計開打時間（選填）</label>
+          <input class="input" id="plannedTimeInput" type="text" placeholder="例：今晚 21:30 台灣時間" />
+        </div>
+        <div class="field-group">
+          <label class="field-label" for="joinRoomInput">房間代碼（輸入代碼可切換房間）</label>
+          <div style="display:flex; gap:6px;">
+            <input class="input" id="joinRoomInput" type="text" maxlength="8" placeholder="例：AB12" style="text-transform:uppercase; font-weight:700; letter-spacing:1px;" />
+            <button class="btn" id="joinRoomBtn" type="button" style="white-space:nowrap;">🚪 加入</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="lobby-actions">
+        <button class="btn btn-primary" id="copyDiscordBtn" type="button">📋 複製 Discord 揪團文案</button>
+        <button class="btn" id="copyRoomUrlBtn" type="button">🔗 複製房間網址</button>
+        <button class="btn" id="newRoomBtn" type="button">🎲 建立新房間</button>
+        <button class="btn" id="loadSampleBtn" type="button">✨ 載入範例陣容</button>
+        <button class="btn" id="openRosterBtn" type="button">🗂️ 編輯我的角色池</button>
+        <button class="btn" id="openImportBtn" type="button">📥 匯入我的角色 CSV / JSON</button>
+        <button class="btn" id="openSupabaseBtn" type="button">⚙️ Supabase 即時設定</button>
+      </div>
+
+      <div class="players-stack" id="playersStack">
+        <!-- 由 app.js 動態渲染玩家 1~3 -->
+      </div>
+    </section>
+
+    <!-- 右側欄：戰前自動體檢報告 + 難度門檻 + 三色眼睛速查 -->
+    <aside class="right-stack">
+      <!-- 戰前自動體檢報告 -->
+      <section class="panel" aria-label="戰前自動體檢報告">
+        <div class="panel-header">
+          <h2 class="panel-title">🩺 戰前自動體檢報告（即時運算）</h2>
+          <span class="pill" id="teamScorePill">0 / 6 已選角</span>
+        </div>
+
+        <div class="affinity-radar" id="affinityRadar">
+          <!-- 親和力 4 色統計 -->
+        </div>
+
+        <div class="check-list" id="checkupList">
+          <!-- 同角重複 / 親和覆蓋 / 靈氣衝突 / 地雷機制 / 職能檢查 -->
+        </div>
+        <div style="margin-top:12px; padding-top:12px; border-top:1px solid var(--border-subtle); display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap;">
+          <span style="font-size:0.76rem; color:var(--text-secondary);">確認出戰後將鎖定本輪英雄並計入 28 天熱門選角統計</span>
+          <button class="btn btn-primary" id="commitLineupBtn" type="button">✅ 確認開打並鎖定全隊</button>
+        </div>
+      </section>
+
+      <!-- 難度數值門檻與寶箱線 -->
+      <section class="panel" aria-label="難度數值門檻與寶箱傷害線">
+        <div class="panel-header">
+          <h2 class="panel-title">📊 難度門檻與寶箱傷害線</h2>
+          <span class="pill" id="diffBadgePill">殘酷 (Brutal)</span>
+        </div>
+        <div id="difficultyPanelBody"></div>
+      </section>
+
+      <!-- 三色眼睛戰鬥技能速查 -->
+      <section class="panel" aria-label="三色眼睛戰鬥技能速查">
+        <div class="panel-header">
+          <h2 class="panel-title">👁️ 三色眼睛戰鬥技能速查</h2>
+        </div>
+        <p style="font-size:0.78rem; color:var(--text-secondary); margin-bottom:10px;">
+          戰鬥技能僅在對應屬性護盾期間發揮完整效果（對虛空盾效果減半），可依當下護盾顏色切換速查所需擊打次數。
+        </p>
+
+        <div class="eye-tabs" id="eyeTabs">
+          <button class="eye-tab active" data-eye="force" type="button">🔴 紅眼 · 力量</button>
+          <button class="eye-tab" data-eye="magic" type="button">🔵 藍眼 · 魔法</button>
+          <button class="eye-tab" data-eye="spirit" type="button">🟢 綠眼 · 精神</button>
+        </div>
+
+        <div class="eye-skill-list" id="eyeSkillList"></div>
+      </section>
+    </aside>
+  </main>
+
+  <section class="leaderboard-container" id="leaderboardSection" style="display:none;" aria-label="28 天週期熱門選角排行榜">
+    <div class="panel">
+      <div class="panel-header" style="flex-wrap:wrap; gap:10px;">
+        <div>
+          <h2 class="panel-title">🏆 28 天週期熱門選角排行榜</h2>
+          <p style="font-size:0.78rem; color:var(--text-secondary); margin-top:3px;">
+            統計各英雄於深淵吞噬者鎖定週期內的出戰次數（優先讀取 Supabase 雲端統計，未連線時自動讀取本機累積紀錄）。
+          </p>
+        </div>
+        <span class="pill" id="lbSourcePill">🟡 本機離線紀錄</span>
+      </div>
+
+      <div class="lb-controls">
+        <div class="field-group" style="min-width:180px;">
+          <label class="field-label" for="lbCycleSelect">統計週期</label>
+          <select class="select" id="lbCycleSelect">
+            <option value="current">本輪（第 1 輪）</option>
+            <option value="all">歷史累積（全部輪次）</option>
+          </select>
+        </div>
+        <div class="field-group" style="min-width:150px;">
+          <label class="field-label" for="lbAffinityFilter">親和力篩選</label>
+          <select class="select" id="lbAffinityFilter">
+            <option value="all">全部親和力</option>
+            <option value="force">🔴 力量 (Force)</option>
+            <option value="magic">🔵 魔法 (Magic)</option>
+            <option value="spirit">🟢 精神 (Spirit)</option>
+            <option value="void">🟣 虛空 (Void)</option>
+          </select>
+        </div>
+        <button class="btn" id="refreshLbBtn" type="button" style="align-self:flex-end;">🔄 重新整理排行</button>
+      </div>
+
+      <div class="lb-kpis" id="lbKpis"></div>
+      <div class="lb-list" id="lbList"></div>
+    </div>
+  </section>
+
+  <!-- 點選式英雄選擇器 Modal -->
+  <div class="modal-backdrop" id="heroModal" role="dialog" aria-modal="true" aria-labelledby="heroModalTitle">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="heroModalTitle">選擇出戰英雄</h3>
+        <button class="btn" id="closeModalBtn" type="button">✕ 關閉</button>
+      </div>
+      <div class="modal-filters">
+        <input class="input" id="heroSearchInput" type="text" placeholder="搜尋中文 / 英文名稱 / 陣營 / 暱稱..." />
+        <select class="select" id="heroRarityFilter">
+          <option value="all">全部稀有度</option>
+          <option value="mythical">神話 (Mythical)</option>
+          <option value="legendary">傳說 (Legendary)</option>
+          <option value="epic">史詩 (Epic)</option>
+          <option value="rare">稀有 (Rare)</option>
+          <option value="uncommon">罕見 (Uncommon)</option>
+          <option value="common">普通 (Common)</option>
+        </select>
+        <select class="select" id="heroAffinityFilter">
+          <option value="all">全部親和力</option>
+          <option value="force">🔴 力量 (Force)</option>
+          <option value="magic">🔵 魔法 (Magic)</option>
+          <option value="spirit">🟢 精神 (Spirit)</option>
+          <option value="void">🟣 虛空 (Void)</option>
+        </select>
+        <select class="select" id="heroAuraFilter">
+          <option value="all">全部靈氣類型</option>
+          <option value="SPD">速度 (SPD)</option>
+          <option value="ACC">命中 (ACC)</option>
+          <option value="RES">抗性 (RES)</option>
+          <option value="DEF">防禦 (DEF)</option>
+          <option value="HP">生命 (HP)</option>
+          <option value="ATK">攻擊 (ATK)</option>
+          <option value="C_RATE">暴率 (C.RATE)</option>
+        </select>
+      </div>
+            <div class="roster-picker-bar">
+        <label class="roster-filter-toggle">
+          <input type="checkbox" id="onlyOwnedToggle" />
+          <span>⭐ 只顯示我的角色池 (<span id="modalOwnedCount">0</span>)</span>
+        </label>
+        <button class="btn" id="jumpToRosterBtn" type="button" style="padding:4px 10px; font-size:0.78rem;">🗂️ 圖鑑勾選 / 編輯角色池</button>
+      </div>
+      <div class="modal-grid" id="heroPickerGrid"></div>
+      <div style="padding:10px 18px; border-top:1px solid var(--border-subtle); background:var(--bg-card); display:flex; flex-wrap:wrap; gap:8px; align-items:center;">
+        <span style="font-size:0.76rem; color:var(--text-secondary);">找不到冷門角？快速補登：</span>
+        <input class="input" id="customHeroName" type="text" placeholder="英雄名稱" style="flex:1; min-width:120px; padding:5px 8px; font-size:0.8rem;" />
+        <select class="select" id="customHeroAffinity" style="width:auto; padding:5px 8px; font-size:0.8rem;">
+          <option value="force">🔴 力量</option>
+          <option value="magic">🔵 魔法</option>
+          <option value="spirit">🟢 精神</option>
+          <option value="void">🟣 虛空</option>
+        </select>
+        <select class="select" id="customHeroRarity" style="width:auto; padding:5px 8px; font-size:0.8rem;">
+          <option value="rare">稀有</option>
+          <option value="epic">史詩</option>
+          <option value="legendary">傳說</option>
+          <option value="mythical">神話</option>
+        </select>
+        <button class="btn btn-primary" id="addCustomHeroBtn" type="button" style="padding:5px 10px; font-size:0.8rem;">＋ 加入並選用</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 匯入我的角色池 CSV / JSON Modal -->
+  <div class="modal-backdrop" id="importModal" role="dialog" aria-modal="true" aria-labelledby="importModalTitle">
+    <div class="modal-dialog" style="max-width:640px;">
+      <div class="modal-header">
+        <h3 id="importModalTitle">📥 匯入我的角色池 (CSV / JSON)</h3>
+        <button class="btn" id="closeImportBtn" type="button">✕ 關閉</button>
+      </div>
+      <div style="padding:16px 18px; display:flex; flex-direction:column; gap:12px; overflow-y:auto;">
+        <p style="font-size:0.84rem; color:var(--text-secondary);">
+          支援匯入您個人擁有的英雄清單，自動對應內建 1,056 位英雄圖鑑並儲存於瀏覽器：<br />
+          • <strong>JSON 備份檔：</strong>支援 <code>raid-spa-tools-backup.json</code>（自動讀取 <code>ids</code>）、純陣列 <code>["Ninja", "8250_f1"]</code> 或含 <code>nameEn / igid</code> 的陣列。<br />
+          • <strong>CSV / 文字清單：</strong>支援含 <code>nameEn / nameZh / igid / id</code> 欄位的 CSV，或每行一個英雄名稱。
+        </p>
+        <div class="field-group">
+          <label class="field-label" for="importModeSelect">匯入方式</label>
+          <select class="select" id="importModeSelect">
+            <option value="replace">覆蓋取代目前「我的角色池」</option>
+            <option value="merge">合併加入目前「我的角色池」</option>
+          </select>
+        </div>
+        <div class="field-group">
+          <label class="field-label" for="importFileInput">選擇本機 CSV 或 JSON 檔案</label>
+          <input class="input" id="importFileInput" type="file" accept=".csv,.json,.txt" />
+        </div>
+        <div class="field-group">
+          <label class="field-label" for="importTextArea">或直接貼上 CSV / JSON 內容</label>
+          <textarea class="input" id="importTextArea" rows="6" placeholder="範例 JSON：&#10;[&quot;Lady Mikage&quot;, &quot;Ninja&quot;, &quot;9750_f1&quot;]&#10;&#10;或貼上 raid-spa-tools-backup.json 完整內容 / CSV 清單"></textarea>
+        </div>
+        <div style="display:flex; gap:8px; justify-content:space-between; flex-wrap:wrap; align-items:center;">
+          <button class="btn" id="exportRosterBtn" type="button">📤 匯出我的角色池 JSON</button>
+          <div style="display:flex; gap:8px; flex-wrap:wrap;">
+            <button class="btn btn-danger-ghost" id="clearImportedBtn" type="button">清空我的角色池</button>
+            <button class="btn btn-primary" id="runImportBtn" type="button">✅ 解析並匯入我的角色池</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 圖鑑編輯我的角色池 Modal -->
+  <div class="modal-backdrop" id="rosterModal" role="dialog" aria-modal="true" aria-labelledby="rosterModalTitle">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+          <h3 id="rosterModalTitle">🗂️ 圖鑑編輯我的角色池</h3>
+          <span class="pill" id="rosterModalCountPill">已擁有：0 / 1,056</span>
+        </div>
+        <button class="btn" id="closeRosterBtn" type="button">✕ 完成並關閉</button>
+      </div>
+      <div class="modal-filters">
+        <input class="input" id="rosterSearchInput" type="text" placeholder="搜尋中文 / 英文名稱 / 陣營 / 暱稱..." />
+        <select class="select" id="rosterRarityFilter">
+          <option value="all">全部稀有度</option>
+          <option value="mythical">神話 (Mythical)</option>
+          <option value="legendary">傳說 (Legendary)</option>
+          <option value="epic">史詩 (Epic)</option>
+          <option value="rare">稀有 (Rare)</option>
+          <option value="uncommon">罕見 (Uncommon)</option>
+          <option value="common">普通 (Common)</option>
+        </select>
+        <select class="select" id="rosterAffinityFilter">
+          <option value="all">全部親和力</option>
+          <option value="force">🔴 力量 (Force)</option>
+          <option value="magic">🔵 魔法 (Magic)</option>
+          <option value="spirit">🟢 精神 (Spirit)</option>
+          <option value="void">🟣 虛空 (Void)</option>
+        </select>
+        <select class="select" id="rosterStatusFilter">
+          <option value="all">全部圖鑑</option>
+          <option value="owned">✅ 僅看已擁有</option>
+          <option value="unowned">⬜ 僅看未擁有</option>
+        </select>
+      </div>
+      <div class="roster-toolbar">
+        <span style="font-size:0.78rem; color:var(--text-secondary);">點擊下方英雄卡片即可切換「已擁有 / 未擁有」，變更會自動儲存。</span>
+        <div style="display:flex; gap:6px; flex-wrap:wrap;">
+          <button class="btn" id="rosterSelectFilteredBtn" type="button" style="padding:4px 10px; font-size:0.78rem;">✅ 全選篩選結果</button>
+          <button class="btn" id="rosterDeselectFilteredBtn" type="button" style="padding:4px 10px; font-size:0.78rem;">⬜ 取消篩選結果</button>
+          <button class="btn" id="rosterExportBtn" type="button" style="padding:4px 10px; font-size:0.78rem;">📤 匯出 JSON</button>
+        </div>
+      </div>
+      <div class="modal-grid" id="rosterEditorGrid"></div>
+    </div>
+  </div>
+
+  <!-- 管理本輪已鎖定角色 Modal -->
+  <div class="modal-backdrop" id="lockedModal" role="dialog" aria-modal="true" aria-labelledby="lockedModalTitle">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+          <h3 id="lockedModalTitle">🔒 管理本輪已鎖定角色</h3>
+          <span class="pill" id="lockedModalCountPill">已鎖定：0 位</span>
+        </div>
+        <button class="btn" id="closeLockedBtn" type="button">✕ 完成並關閉</button>
+      </div>
+      <div class="modal-filters">
+        <input class="input" id="lockedSearchInput" type="text" placeholder="搜尋中文 / 英文名稱 / 陣營 / 暱稱..." />
+        <select class="select" id="lockedRarityFilter">
+          <option value="all">全部稀有度</option>
+          <option value="mythical">神話 (Mythical)</option>
+          <option value="legendary">傳說 (Legendary)</option>
+          <option value="epic">史詩 (Epic)</option>
+          <option value="rare">稀有 (Rare)</option>
+          <option value="uncommon">罕見 (Uncommon)</option>
+          <option value="common">普通 (Common)</option>
+        </select>
+        <select class="select" id="lockedAffinityFilter">
+          <option value="all">全部親和力</option>
+          <option value="force">🔴 力量 (Force)</option>
+          <option value="magic">🔵 魔法 (Magic)</option>
+          <option value="spirit">🟢 精神 (Spirit)</option>
+          <option value="void">🟣 虛空 (Void)</option>
+        </select>
+        <select class="select" id="lockedStatusFilter">
+          <option value="all">全部顯示</option>
+          <option value="locked">🔒 僅看已鎖定</option>
+          <option value="unlocked">🟢 僅看可用（未鎖定）</option>
+        </select>
+      </div>
+      <div class="roster-toolbar">
+        <label class="roster-filter-toggle">
+          <input type="checkbox" id="lockedOnlyOwnedToggle" />
+          <span>⭐ 僅從「我的角色池」挑選</span>
+        </label>
+        <div style="display:flex; gap:6px; flex-wrap:wrap;">
+          <button class="btn" id="copyLockShareBtn" type="button" style="padding:4px 10px; font-size:0.78rem;">📋 複製鎖定分享碼</button>
+          <button class="btn" id="pasteLockShareBtn" type="button" style="padding:4px 10px; font-size:0.78rem;">📥 貼上鎖定分享碼</button>
+          <button class="btn btn-danger-ghost" id="clearPlayerLockedBtn" type="button" style="padding:4px 10px; font-size:0.78rem;">🔓 清空本輪鎖定</button>
+        </div>
+      </div>
+      <div id="lockShareBox" style="display:none; padding:10px 18px; border-bottom:1px solid var(--border-subtle); background:rgba(245,158,11,0.06); gap:8px; align-items:center; flex-wrap:wrap;">
+        <input class="input" id="lockShareInput" type="text" placeholder="貼上隊友的鎖定分享碼（格式：ABYSS_LOCK:...）" style="flex:1; min-width:220px;" />
+        <button class="btn btn-primary" id="applyLockShareBtn" type="button" style="padding:6px 12px;">✅ 套用至該玩家</button>
+      </div>
+      <div class="modal-grid" id="lockedEditorGrid"></div>
+    </div>
+  </div>
+
+  <!-- 推薦隊友角色 / 技能標籤 Modal -->
+  <div class="modal-backdrop" id="recommendModal" role="dialog" aria-modal="true" aria-labelledby="recommendModalTitle">
+    <div class="modal-dialog" style="max-width:600px;">
+      <div class="modal-header">
+        <h3 id="recommendModalTitle">💬 推薦隊友選擇角色或技能標籤</h3>
+        <button class="btn" id="closeRecommendBtn" type="button">✕ 關閉</button>
+      </div>
+      <div style="padding:16px 18px; display:flex; flex-direction:column; gap:14px; overflow-y:auto;">
+        <div>
+          <div class="field-label" style="margin-bottom:6px;">⚡ 快速點選技能 / 屬性 / 靈氣需求標籤（點擊即可加入推薦）</div>
+          <div class="rec-presets-wrap" id="recommendPresetsWrap"></div>
+        </div>
+        <div style="border-top:1px solid var(--border-subtle); padding-top:12px;">
+          <div class="field-label" style="margin-bottom:6px;">🎯 或指定推薦特定英雄（自動標註對方是否已鎖定）</div>
+          <input class="input" id="recommendHeroSearch" type="text" placeholder="搜尋想推薦給隊友的英雄中/英文名稱或暱稱..." style="margin-bottom:8px;" />
+          <div id="recommendHeroResults" class="rec-hero-results"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Supabase Realtime 設定 Modal -->
+  <div class="modal-backdrop" id="supabaseModal" role="dialog" aria-modal="true" aria-labelledby="supabaseModalTitle">
+    <div class="modal-dialog" style="max-width:640px;">
+      <div class="modal-header">
+        <h3 id="supabaseModalTitle">⚙️ Supabase Realtime 即時同步設定</h3>
+        <button class="btn" id="closeSupabaseBtn" type="button">✕ 關閉</button>
+      </div>
+      <div style="padding:16px 18px; display:flex; flex-direction:column; gap:12px; overflow-y:auto;">
+        <p style="font-size:0.84rem; color:var(--text-secondary);">
+          設定完成後，三位玩家進入相同 <code>?room=XXXX</code> 網址即可透過 Supabase Postgres + Realtime 即時同步選角、靈氣、鎖定池與推薦標籤。<br />
+          未設定時預設啟用<strong>本機多分頁同步（BroadcastChannel）</strong>方便單機測試。
+        </p>
+        <div class="field-group">
+          <label class="field-label" for="sbUrlInput">Project URL（必填，例：https://xxxxxxxxxxxx.supabase.co）</label>
+          <input class="input" id="sbUrlInput" type="url" placeholder="https://xxxxxxxxxxxx.supabase.co" />
+        </div>
+        <div class="field-group">
+          <label class="field-label" for="sbAnonKeyInput">anon / publishable key（必填，例：eyJhbGciOi... 或 sb_publishable_...）</label>
+          <textarea class="input" id="sbAnonKeyInput" rows="3" placeholder="貼上 Supabase Project Settings → API 中的 anon public key"></textarea>
+        </div>
+        <details style="font-size:0.78rem; color:var(--text-secondary); background:rgba(255,255,255,0.03); padding:10px 12px; border-radius:6px; border:1px solid var(--border-subtle);">
+          <summary style="cursor:pointer; font-weight:600; color:var(--text-primary);">📖 初次設定：點此複製 Supabase 建表與 Realtime SQL（貼到 SQL Editor 執行即可）</summary>
+          <pre id="sbSqlSnippet" style="margin-top:8px; white-space:pre-wrap; font-size:0.74rem; color:#6ee7b7;">-- 1. 三人即時同步房間表
+create table if not exists public.abyss_rooms (
+  room_code text primary key,
+  payload jsonb not null default '{}'::jsonb,
+  updated_at timestamptz not null default now()
+);
+alter table public.abyss_rooms enable row level security;
+create policy "Allow public read/write abyss_rooms"
+  on public.abyss_rooms for all using (true) with check (true);
+alter publication supabase_realtime add table public.abyss_rooms;
+
+-- 2. 專屬代號角色池與 28 天鎖定紀錄（Bot 與網頁共用）
+create table if not exists public.abyss_players (
+  player_code text primary key,
+  nickname text default '',
+  owned_ids jsonb not null default '[]'::jsonb,
+  locked_by_cycle jsonb not null default '{}'::jsonb,
+  updated_at timestamptz not null default now()
+);
+alter table public.abyss_players enable row level security;
+create policy "Allow public read/write abyss_players"
+  on public.abyss_players for all using (true) with check (true);
+
+-- 3. 28 天週期熱門選角統計表
+create table if not exists public.abyss_pick_logs (
+  id bigserial primary key,
+  cycle_index int not null,
+  room_code text default '',
+  difficulty text default '',
+  hero_id text not null,
+  player_code text default '',
+  created_at timestamptz not null default now()
+);
+alter table public.abyss_pick_logs enable row level security;
+create policy "Allow public read/write abyss_pick_logs"
+  on public.abyss_pick_logs for all using (true) with check (true);</pre>
+          <button class="btn btn-xs" id="copySbSqlBtn" type="button" style="margin-top:6px;">📋 複製建表 SQL</button>
+        </details>
+        <div style="display:flex; justify-content:space-between; gap:8px; flex-wrap:wrap;">
+          <button class="btn btn-danger-ghost" id="clearSupabaseBtn" type="button">🔌 切回本機離線模式</button>
+          <button class="btn btn-primary" id="saveSupabaseBtn" type="button">🚀 儲存並立即連線</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="heroes_data.js"></script>
+  <script src="supabase_sync.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
