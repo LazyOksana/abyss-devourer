@@ -9,8 +9,11 @@ const STORAGE_PICK_STATS_KEY = 'abyss_devourer_pick_stats_v1';
 const CYCLE_BASE_MS = Date.parse('2026-12-08T18:30:00+08:00');
 const CYCLE_DURATION_MS = 28 * 24 * 60 * 60 * 1000;
 
+const STORAGE_MY_CODE_KEY = 'abyss_devourer_my_code_v1';
+
 const state = {
   roomCode: 'AB12',
+  myPlayerCode: '',
   difficulty: 'brutal',
   plannedTime: '',
   activeEyeTab: 'force',
@@ -316,8 +319,53 @@ function getDuplicateHeroIds() {
   return new Set(Object.keys(counts).filter(id => counts[id] > 1));
 }
 
+function isMySeat(player) {
+  if (!player) return false;
+  if (player.claimedBy && player.claimedBy === SupabaseSync.clientId) return true;
+  if (state.myPlayerCode && player.playerCode && player.playerCode.trim().toUpperCase() === state.myPlayerCode.trim().toUpperCase()) {
+    return true;
+  }
+  return false;
+}
+
 function isSeatLockedForMe(player) {
-  return Boolean(player && player.claimedBy && player.claimedBy !== SupabaseSync.clientId);
+  if (!player) return false;
+  if (isMySeat(player)) return false;
+  return Boolean(player.claimedBy);
+}
+
+function getMyClaimedSeatIdx() {
+  return state.players.findIndex(p => isMySeat(p));
+}
+
+function autoJoinNextSeat() {
+  const existingIdx = getMyClaimedSeatIdx();
+  if (existingIdx !== -1) {
+    showToast(`✅ 你目前已經在「玩家 ${state.players[existingIdx].seat}」座位中`);
+    return;
+  }
+  const order = [1, 2, 0];
+  let targetIdx = order.find(idx => {
+    const p = state.players[idx];
+    return !p.claimedBy && !p.playerCode && !p.slots[0] && !p.slots[1];
+  });
+  if (targetIdx === undefined) {
+    targetIdx = order.find(idx => !state.players[idx].claimedBy);
+  }
+  if (targetIdx === undefined) {
+    showToast('⚠️ 目前 3 個座位都已被認領額滿了');
+    return;
+  }
+  const p = state.players[targetIdx];
+  p.claimedBy = SupabaseSync.clientId;
+  if (state.myPlayerCode && !p.playerCode) {
+    p.playerCode = state.myPlayerCode;
+  }
+  renderAll();
+  if (p.playerCode) {
+    syncPlayerFromCode(targetIdx);
+  }
+  showToast(`✅ 已自動加入「玩家 ${p.seat}」座位並鎖定為本人！`);
 }
 
 function getTargetOwnedSet(player) {
@@ -330,11 +378,12 @@ function getTargetOwnedSet(player) {
 function renderPlayers() {
   const container = document.getElementById('playersStack');
   const dupIds = getDuplicateHeroIds();
+  const myClaimedIdx = getMyClaimedSeatIdx();
 
   container.innerHTML = state.players.map((player, pIdx) => {
     const resolvedAura = resolvePlayerAura(player);
     const lockedForMe = isSeatLockedForMe(player);
-    const claimedByMe = Boolean(player.claimedBy && player.claimedBy === SupabaseSync.clientId);
+    const claimedByMe = isMySeat(player);
     const auraSelectHtml = `
       <select class="select player-aura-select" data-player="${pIdx}" aria-label="玩家 ${player.seat} 隊長靈氣設定" ${lockedForMe ? 'disabled' : ''}>
         <option value="auto" ${player.auraOverride === 'auto' ? 'selected' : ''}>自動偵測英雄靈氣</option>
@@ -411,17 +460,18 @@ function renderPlayers() {
               ? `<button class="btn btn-xs btn-claimed-me" type="button" data-action="release-seat" data-player="${pIdx}" title="目前已鎖定為你的座位，點此釋放">✅ 本人已鎖定（釋放）</button>`
               : (lockedForMe
                   ? `<span class="seat-locked-pill" title="已由其他玩家認領，僅限本人編輯與選角">🔒 隊友已認領</span>`
-                  : `<button class="btn btn-xs" type="button" data-action="claim-seat" data-player="${pIdx}" title="認領並鎖定此座位，避免其他人誤改你的選角">🪑 認領此座位</button>`)}
+                  : (myClaimedIdx !== -1
+                      ? `<span style="font-size:0.72rem; color:var(--text-muted);">（你已認領玩家 ${state.players[myClaimedIdx].seat}）</span>`
+                      : `<button class="btn btn-xs" type="button" data-action="claim-seat" data-player="${pIdx}" title="認領並鎖定此座位，避免其他人誤改你的選角">🪑 認領此座位</button>`))}
             ${(Array.isArray(player.ownedIds) && player.ownedIds.length > 0)
               ? `<span class="tag owned-tag" title="已綁定專屬角色池">📦 專屬池 ${player.ownedIds.length} 位</span>`
               : ''}
           </div>
           <div class="player-inputs">
-            <input class="input player-nick-input" data-player="${pIdx}" type="text" value="${escapeHtml(player.nickname)}" placeholder="遊戲暱稱" ${lockedForMe ? 'disabled' : ''} />
-            <div style="display:flex; gap:4px; align-items:center;">
-              <input class="input player-code-input" data-player="${pIdx}" type="text" value="${escapeHtml(player.playerCode)}" placeholder="Discord 專屬代號" style="width:155px;" ${lockedForMe ? 'disabled' : ''} />
-              <button class="btn btn-xs" type="button" data-action="sync-bot-code" data-player="${pIdx}" title="從 Supabase / 本機載入此代號的角色與鎖定池" ${lockedForMe ? 'disabled' : ''}>🔄 同步</button>
-            </div>
+            <input class="input player-nick-input" data-player="${pIdx}" type="text" value="${escapeHtml(player.nickname)}" placeholder="DC / 遊戲暱稱" ${lockedForMe ? 'disabled' : ''} />
+            ${player.playerCode
+              ? `<span class="tag owned-tag" title="已由 Discord 自動綁定身分與 Supabase 資料庫">🔗 已綁定 DC 身分</span>`
+              : ''}
           </div>
         </div>
         <div class="slots-row">${slotsHtml}</div>
@@ -1378,7 +1428,23 @@ function applyRemoteRoomState(remote) {
       state.players[idx].recommendations = Array.isArray(rp.recommendations) ? rp.recommendations : [];
     });
   }
+  let autoSyncIdx = -1;
+  if (state.myPlayerCode) {
+    const mIdx = state.players.findIndex(p => p.playerCode && p.playerCode.trim().toUpperCase() === state.myPlayerCode.trim().toUpperCase());
+    if (mIdx !== -1) {
+      if (state.players[mIdx].claimedBy !== SupabaseSync.clientId) {
+        state.players[mIdx].claimedBy = SupabaseSync.clientId;
+        setTimeout(() => scheduleRoomSync(true), 80);
+      }
+      if (!state.players[mIdx].ownedIds || state.players[mIdx].ownedIds.length === 0) {
+        autoSyncIdx = mIdx;
+      }
+    }
+  }
   renderAll(true);
+  if (autoSyncIdx !== -1) {
+    syncPlayerFromCode(autoSyncIdx);
+  }
 }
 
 function scheduleRoomSync(immediate = false) {
@@ -1732,9 +1798,23 @@ function initApp() {
 
   SupabaseSync.init(updateSyncStatusPill);
   const params = new URLSearchParams(window.location.search);
+  const meParam = params.get('me') || params.get('code');
+  if (meParam) {
+    state.myPlayerCode = meParam.trim();
+    try { localStorage.setItem(STORAGE_MY_CODE_KEY, state.myPlayerCode); } catch (e) {}
+  } else {
+    try {
+      const savedCode = localStorage.getItem(STORAGE_MY_CODE_KEY);
+      if (savedCode) state.myPlayerCode = savedCode.trim();
+    } catch (e) {}
+  }
   const roomParam = params.get('room');
   const initialRoom = roomParam ? roomParam.toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 8) : SupabaseSync.generateRoomCode();
   state.roomCode = initialRoom;
+  if (!roomParam) {
+    state.players[0].claimedBy = SupabaseSync.clientId;
+    if (state.myPlayerCode) state.players[0].playerCode = state.myPlayerCode;
+  }
 
   document.getElementById('difficultySelect').addEventListener('change', e => {
     state.difficulty = e.target.value;
@@ -1749,9 +1829,23 @@ function initApp() {
 
   document.getElementById('newRoomBtn').addEventListener('click', () => {
     const newCode = SupabaseSync.generateRoomCode();
+    state.players.forEach((p, idx) => {
+      p.claimedBy = idx === 0 ? SupabaseSync.clientId : '';
+      p.slots = [null, null];
+      p.recommendations = [];
+      if (idx > 0) {
+        p.nickname = '';
+        p.playerCode = '';
+        p.ownedIds = [];
+        p.lockedIds = [];
+      }
+    });
     switchToRoom(newCode, true);
-    showToast(`🎲 已建立新房間：${newCode}`);
+    showToast(`🎲 已建立新房間：${newCode}（已自動鎖定你為 P1 房主）`);
   });
+
+  const autoJoinBtn = document.getElementById('autoJoinSeatBtn');
+  if (autoJoinBtn) autoJoinBtn.addEventListener('click', autoJoinNextSeat);
 
   document.getElementById('joinRoomBtn').addEventListener('click', () => {
     const raw = document.getElementById('joinRoomInput').value;
@@ -1865,8 +1959,19 @@ function initApp() {
     if (claimBtn) {
       e.stopPropagation();
       const pIdx = Number(claimBtn.dataset.player);
+      const existingIdx = getMyClaimedSeatIdx();
+      if (existingIdx !== -1 && existingIdx !== pIdx) {
+        showToast(`⚠️ 你已經認領「玩家 ${state.players[existingIdx].seat}」，請先釋放原座位再更換`);
+        return;
+      }
       state.players[pIdx].claimedBy = SupabaseSync.clientId;
+      if (state.myPlayerCode && !state.players[pIdx].playerCode) {
+        state.players[pIdx].playerCode = state.myPlayerCode;
+      }
       renderAll();
+      if (state.players[pIdx].playerCode) {
+        syncPlayerFromCode(pIdx);
+      }
       showToast(`✅ 已認領並鎖定「玩家 ${state.players[pIdx].seat}」座位，現在只有你能編輯此格！`);
       return;
     }
@@ -1972,6 +2077,10 @@ function initApp() {
     } else if (e.target.classList.contains('player-code-input')) {
       const pIdx = Number(e.target.dataset.player);
       state.players[pIdx].playerCode = e.target.value;
+      if (isMySeat(state.players[pIdx]) || pIdx === 0) {
+        state.myPlayerCode = e.target.value.trim();
+        try { localStorage.setItem(STORAGE_MY_CODE_KEY, state.myPlayerCode); } catch (err) {}
+      }
       loadPlayerLockedPool(state.players[pIdx]);
       renderCheckup();
       scheduleRoomSync(false);
