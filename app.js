@@ -793,8 +793,6 @@ function getFactionKey(factionStr) {
 }
 
 function populateFactionFilter() {
-  const sel = document.getElementById('heroFactionFilter');
-  if (!sel) return;
   const map = new Map();
   getAllHeroes().forEach(h => {
     if (!h.faction) return;
@@ -805,8 +803,12 @@ function populateFactionFilter() {
     }
   });
   const entries = Array.from(map.entries()).sort((a, b) => a[1].localeCompare(b[1], 'zh-Hant'));
-  sel.innerHTML = '<option value="all">全部陣營</option>' +
+  const optsHtml = '<option value="all">全部陣營</option>' +
     entries.map(([key, label]) => `<option value="${escapeHtml(key)}">${escapeHtml(label)}</option>`).join('');
+  ['heroFactionFilter', 'rosterFactionFilter', 'lockedFactionFilter'].forEach(id => {
+    const sel = document.getElementById(id);
+    if (sel) sel.innerHTML = optsHtml;
+  });
 }
 
 function openHeroModal(playerIdx, slotIdx) {
@@ -1131,6 +1133,8 @@ function getFilteredRosterHeroes() {
   const q = document.getElementById('rosterSearchInput').value.trim().toLowerCase();
   const rarFilter = document.getElementById('rosterRarityFilter').value;
   const affFilter = document.getElementById('rosterAffinityFilter').value;
+  const rfEl = document.getElementById('rosterFactionFilter');
+  const facFilter = rfEl ? rfEl.value : 'all';
   const statusFilter = document.getElementById('rosterStatusFilter').value;
 
   return getAllHeroes().filter(h => {
@@ -1139,6 +1143,7 @@ function getFilteredRosterHeroes() {
     if (statusFilter === 'unowned' && owned) return false;
     if (rarFilter !== 'all' && h.rarity !== rarFilter) return false;
     if (affFilter !== 'all' && h.affinity !== affFilter) return false;
+    if (facFilter !== 'all' && getFactionKey(h.faction) !== facFilter) return false;
     if (q) {
       const hay = `${h.nameZh} ${h.nameEn} ${h.faction || ''} ${h.role || ''} ${(h.tags || []).join(' ')}`.toLowerCase();
       if (!hay.includes(q)) return false;
@@ -1151,6 +1156,8 @@ function openRosterModal() {
   document.getElementById('rosterSearchInput').value = '';
   document.getElementById('rosterRarityFilter').value = 'all';
   document.getElementById('rosterAffinityFilter').value = 'all';
+  const rf = document.getElementById('rosterFactionFilter');
+  if (rf) rf.value = 'all';
   document.getElementById('rosterStatusFilter').value = 'all';
   renderRosterEditorGrid();
   document.getElementById('rosterModal').classList.add('open');
@@ -1200,6 +1207,8 @@ function openLockedModal(playerIdx) {
   document.getElementById('lockedSearchInput').value = '';
   document.getElementById('lockedRarityFilter').value = 'all';
   document.getElementById('lockedAffinityFilter').value = 'all';
+  const lf = document.getElementById('lockedFactionFilter');
+  if (lf) lf.value = 'all';
   document.getElementById('lockedStatusFilter').value = 'all';
   document.getElementById('lockShareBox').style.display = 'none';
   document.getElementById('lockShareInput').value = '';
@@ -1225,6 +1234,8 @@ function renderLockedEditorGrid() {
   const q = document.getElementById('lockedSearchInput').value.trim().toLowerCase();
   const rarFilter = document.getElementById('lockedRarityFilter').value;
   const affFilter = document.getElementById('lockedAffinityFilter').value;
+  const lfEl = document.getElementById('lockedFactionFilter');
+  const facFilter = lfEl ? lfEl.value : 'all';
   const statusFilter = document.getElementById('lockedStatusFilter').value;
   const onlyOwned = Boolean(document.getElementById('lockedOnlyOwnedToggle')?.checked);
 
@@ -1232,9 +1243,11 @@ function renderLockedEditorGrid() {
     const isLocked = lockedSet.has(h.id);
     if (statusFilter === 'locked' && !isLocked) return false;
     if (statusFilter === 'unlocked' && isLocked) return false;
-    if (onlyOwned && !state.ownedHeroIds.has(h.id)) return false;
+    const targetOwned = getTargetOwnedSet(player);
+    if (onlyOwned && !targetOwned.has(h.id)) return false;
     if (rarFilter !== 'all' && h.rarity !== rarFilter) return false;
     if (affFilter !== 'all' && h.affinity !== affFilter) return false;
+    if (facFilter !== 'all' && getFactionKey(h.faction) !== facFilter) return false;
     if (q) {
       const hay = `${h.nameZh} ${h.nameEn} ${h.faction || ''} ${h.role || ''} ${(h.tags || []).join(' ')}`.toLowerCase();
       if (!hay.includes(q)) return false;
@@ -1943,6 +1956,8 @@ function initApp() {
   document.getElementById('rosterSearchInput').addEventListener('input', renderRosterEditorGrid);
   document.getElementById('rosterRarityFilter').addEventListener('change', renderRosterEditorGrid);
   document.getElementById('rosterAffinityFilter').addEventListener('change', renderRosterEditorGrid);
+  const rfBind = document.getElementById('rosterFactionFilter');
+  if (rfBind) rfBind.addEventListener('change', renderRosterEditorGrid);
   document.getElementById('rosterStatusFilter').addEventListener('change', renderRosterEditorGrid);
   document.getElementById('rosterEditorGrid').addEventListener('click', e => {
     const card = e.target.closest('[data-toggle-owned]');
@@ -2180,6 +2195,8 @@ function initApp() {
   document.getElementById('lockedSearchInput').addEventListener('input', renderLockedEditorGrid);
   document.getElementById('lockedRarityFilter').addEventListener('change', renderLockedEditorGrid);
   document.getElementById('lockedAffinityFilter').addEventListener('change', renderLockedEditorGrid);
+  const lfBind = document.getElementById('lockedFactionFilter');
+  if (lfBind) lfBind.addEventListener('change', renderLockedEditorGrid);
   document.getElementById('lockedStatusFilter').addEventListener('change', renderLockedEditorGrid);
   document.getElementById('lockedOnlyOwnedToggle').addEventListener('change', renderLockedEditorGrid);
   document.getElementById('lockedEditorGrid').addEventListener('click', e => {
