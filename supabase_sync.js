@@ -7,7 +7,7 @@
 // ============================================================================
 
 const APP_CONFIG = {
-  portalHomeUrl: 'http://lazyoksana.github.io/', // 預設自動返回 GitHub Pages 主頁 (https://帳號.github.io/)
+  portalHomeUrl: 'https://lazyoksana.github.io/', // 預設自動返回 GitHub Pages 主頁 (https://帳號.github.io/)
   supabase: {
     enabled: true,
     url: 'https://jnbrxivhvttviffzgihl.supabase.co',     // 例：https://xxxxxxxxxxxx.supabase.co
@@ -19,7 +19,19 @@ const STORAGE_SB_CONFIG_KEY = 'abyss_devourer_sb_config_v1';
 
 const SupabaseSync = {
   mode: 'local', // 'local' | 'supabase'
-  clientId: 'cli_' + Math.random().toString(36).slice(2, 10),
+  clientId: (() => {
+    try {
+      const k = 'abyss_devourer_client_id_v1';
+      let id = localStorage.getItem(k);
+      if (!id) {
+        id = 'cli_' + Math.random().toString(36).slice(2, 10);
+        localStorage.setItem(k, id);
+      }
+      return id;
+    } catch (e) {
+      return 'cli_' + Math.random().toString(36).slice(2, 10);
+    }
+  })(),
   client: null,
   channel: null,
   currentRoomCode: null,

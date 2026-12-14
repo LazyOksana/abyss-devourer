@@ -1261,3 +1261,24 @@ body {
   background: rgba(139, 92, 246, 0.28);
   border-color: var(--accent-abyss);
 }
+
+.btn-claimed-me {
+  background: rgba(16, 185, 129, 0.16);
+  border-color: rgba(16, 185, 129, 0.45);
+  color: #6ee7b7;
+}
+.seat-locked-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.72rem;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: rgba(245, 158, 11, 0.12);
+  border: 1px solid rgba(245, 158, 11, 0.35);
+  color: #fde68a;
+}
+.hero-slot.slot-locked {
+  opacity: 0.72;
+  cursor: not-allowed;
+}

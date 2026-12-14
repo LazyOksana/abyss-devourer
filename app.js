@@ -28,6 +28,8 @@ const state = {
       playerCode: '',
       slots: [null, null],
       auraOverride: 'auto',
+      claimedBy: '',
+      ownedIds: [],
       lockedIds: [],
       recommendations: []
     },
@@ -38,6 +40,8 @@ const state = {
       playerCode: '',
       slots: [null, null],
       auraOverride: 'auto',
+      claimedBy: '',
+      ownedIds: [],
       lockedIds: [],
       recommendations: []
     },
@@ -48,6 +52,8 @@ const state = {
       playerCode: '',
       slots: [null, null],
       auraOverride: 'auto',
+      claimedBy: '',
+      ownedIds: [],
       lockedIds: [],
       recommendations: []
     }
@@ -310,14 +316,27 @@ function getDuplicateHeroIds() {
   return new Set(Object.keys(counts).filter(id => counts[id] > 1));
 }
 
+function isSeatLockedForMe(player) {
+  return Boolean(player && player.claimedBy && player.claimedBy !== SupabaseSync.clientId);
+}
+
+function getTargetOwnedSet(player) {
+  if (player && Array.isArray(player.ownedIds) && player.ownedIds.length > 0) {
+    return new Set(player.ownedIds);
+  }
+  return state.ownedHeroIds;
+}
+
 function renderPlayers() {
   const container = document.getElementById('playersStack');
   const dupIds = getDuplicateHeroIds();
 
   container.innerHTML = state.players.map((player, pIdx) => {
     const resolvedAura = resolvePlayerAura(player);
+    const lockedForMe = isSeatLockedForMe(player);
+    const claimedByMe = Boolean(player.claimedBy && player.claimedBy === SupabaseSync.clientId);
     const auraSelectHtml = `
-      <select class="select player-aura-select" data-player="${pIdx}" aria-label="玩家 ${player.seat} 隊長靈氣設定">
+      <select class="select player-aura-select" data-player="${pIdx}" aria-label="玩家 ${player.seat} 隊長靈氣設定" ${lockedForMe ? 'disabled' : ''}>
         <option value="auto" ${player.auraOverride === 'auto' ? 'selected' : ''}>自動偵測英雄靈氣</option>
         <option value="SPD" ${player.auraOverride === 'SPD' ? 'selected' : ''}>指定：速度 (SPD)</option>
         <option value="DEF" ${player.auraOverride === 'DEF' ? 'selected' : ''}>指定：防禦 (DEF)</option>
@@ -334,8 +353,8 @@ function renderPlayers() {
       const hero = getHeroById(heroId);
       if (!hero) {
         return `
-          <div class="hero-slot" data-action="open-picker" data-player="${pIdx}" data-slot="${sIdx}" tabindex="0" role="button" aria-label="為玩家 ${player.seat} 選擇第 ${sIdx + 1} 隻英雄">
-            <div class="slot-empty-text">＋ 點擊選擇第 ${sIdx + 1} 位英雄${sIdx === 0 ? '（隊長位）' : ''}</div>
+          <div class="hero-slot ${lockedForMe ? 'slot-locked' : ''}" data-action="open-picker" data-player="${pIdx}" data-slot="${sIdx}" tabindex="0" role="button" aria-label="為玩家 ${player.seat} 選擇第 ${sIdx + 1} 隻英雄">
+            <div class="slot-empty-text">${lockedForMe ? '🔒 隊友已認領此座位' : `＋ 點擊選擇第 ${sIdx + 1} 位英雄${sIdx === 0 ? '（隊長位）' : ''}`}</div>
           </div>
         `;
       }
@@ -348,7 +367,7 @@ function renderPlayers() {
       const hasInvalidAura = hero.aura && hero.aura.scope !== 'all_battles';
 
       return `
-        <div class="hero-slot filled ${isDup || isSelfLocked ? 'has-duplicate' : ''}" data-action="open-picker" data-player="${pIdx}" data-slot="${sIdx}" tabindex="0" role="button">
+        <div class="hero-slot filled ${isDup || isSelfLocked ? 'has-duplicate' : ''} ${lockedForMe ? 'slot-locked' : ''}" data-action="open-picker" data-player="${pIdx}" data-slot="${sIdx}" tabindex="0" role="button">
           <div class="slot-top">
             <div>
               <div class="slot-hero-name">
@@ -358,7 +377,7 @@ function renderPlayers() {
               </div>
               <div class="slot-hero-en">${escapeHtml(hero.nameEn)} · ${escapeHtml(hero.role || '英雄')}</div>
             </div>
-            <button class="slot-clear-btn" type="button" data-action="clear-slot" data-player="${pIdx}" data-slot="${sIdx}" title="移除此英雄" aria-label="移除 ${escapeHtml(hero.nameZh)}">✕</button>
+            ${lockedForMe ? '' : `<button class="slot-clear-btn" type="button" data-action="clear-slot" data-player="${pIdx}" data-slot="${sIdx}" title="移除此英雄" aria-label="移除 ${escapeHtml(hero.nameZh)}">✕</button>`}
           </div>
           <div class="slot-tags">
             ${hero.affinity === 'unknown' ? `
@@ -388,12 +407,20 @@ function renderPlayers() {
             <span class="seat-status-badge ${(player.slots[0] || player.slots[1] || player.playerCode || (player.nickname && player.nickname !== '房主玩家')) ? 'occupied' : 'empty'}">
               ${(player.slots[0] || player.slots[1] || player.playerCode || (player.nickname && player.nickname !== '房主玩家')) ? '🟢 已入座' : '⚪ 待入座'}
             </span>
+            ${claimedByMe
+              ? `<button class="btn btn-xs btn-claimed-me" type="button" data-action="release-seat" data-player="${pIdx}" title="目前已鎖定為你的座位，點此釋放">✅ 本人已鎖定（釋放）</button>`
+              : (lockedForMe
+                  ? `<span class="seat-locked-pill" title="已由其他玩家認領，僅限本人編輯與選角">🔒 隊友已認領</span>`
+                  : `<button class="btn btn-xs" type="button" data-action="claim-seat" data-player="${pIdx}" title="認領並鎖定此座位，避免其他人誤改你的選角">🪑 認領此座位</button>`)}
+            ${(Array.isArray(player.ownedIds) && player.ownedIds.length > 0)
+              ? `<span class="tag owned-tag" title="已綁定專屬角色池">📦 專屬池 ${player.ownedIds.length} 位</span>`
+              : ''}
           </div>
           <div class="player-inputs">
-            <input class="input player-nick-input" data-player="${pIdx}" type="text" value="${escapeHtml(player.nickname)}" placeholder="遊戲暱稱" />
+            <input class="input player-nick-input" data-player="${pIdx}" type="text" value="${escapeHtml(player.nickname)}" placeholder="遊戲暱稱" ${lockedForMe ? 'disabled' : ''} />
             <div style="display:flex; gap:4px; align-items:center;">
-              <input class="input player-code-input" data-player="${pIdx}" type="text" value="${escapeHtml(player.playerCode)}" placeholder="Discord 專屬代號" style="width:155px;" />
-              <button class="btn btn-xs" type="button" data-action="sync-bot-code" data-player="${pIdx}" title="從 Supabase / 本機載入此代號的角色與鎖定池">🔄 同步</button>
+              <input class="input player-code-input" data-player="${pIdx}" type="text" value="${escapeHtml(player.playerCode)}" placeholder="Discord 專屬代號" style="width:155px;" ${lockedForMe ? 'disabled' : ''} />
+              <button class="btn btn-xs" type="button" data-action="sync-bot-code" data-player="${pIdx}" title="從 Supabase / 本機載入此代號的角色與鎖定池" ${lockedForMe ? 'disabled' : ''}>🔄 同步</button>
             </div>
           </div>
         </div>
@@ -410,8 +437,8 @@ function renderPlayers() {
               🔒 第 ${getRotationInfo().cycleIndex} 輪已鎖定：<strong style="color:#fde68a;">${(player.lockedIds || []).length} 位</strong>
             </span>
             <div class="player-locked-actions">
-              <button class="btn btn-xs" type="button" data-action="lock-current-slots" data-player="${pIdx}" title="將目前出戰的 2 格英雄標記為本輪已鎖定">📌 鎖定目前出戰</button>
-              <button class="btn btn-xs" type="button" data-action="open-locked-modal" data-player="${pIdx}">🔒 編輯鎖定池</button>
+              <button class="btn btn-xs" type="button" data-action="lock-current-slots" data-player="${pIdx}" title="將目前出戰的 2 格英雄標記為本輪已鎖定" ${lockedForMe ? 'disabled' : ''}>📌 鎖定目前出戰</button>
+              <button class="btn btn-xs" type="button" data-action="open-locked-modal" data-player="${pIdx}" ${lockedForMe ? 'disabled' : ''}>🔒 編輯鎖定池</button>
             </div>
           </div>
           <div class="locked-chips-wrap">
@@ -716,11 +743,13 @@ function openHeroModal(playerIdx, slotIdx) {
   document.getElementById('heroAffinityFilter').value = 'all';
   document.getElementById('heroAuraFilter').value = 'all';
   document.getElementById('customHeroName').value = '';
+  const targetOwnedSet = getTargetOwnedSet(player);
   const ownedCountEl = document.getElementById('modalOwnedCount');
-  if (ownedCountEl) ownedCountEl.textContent = String(state.ownedHeroIds.size);
+  if (ownedCountEl) ownedCountEl.textContent = String(targetOwnedSet.size);
   const onlyOwnedEl = document.getElementById('onlyOwnedToggle');
   if (onlyOwnedEl) {
-    onlyOwnedEl.checked = state.onlyOwnedInPicker && state.ownedHeroIds.size > 0;
+    onlyOwnedEl.checked = targetOwnedSet.size > 0;
+    state.onlyOwnedInPicker = onlyOwnedEl.checked;
   }
   renderHeroPickerGrid();
   document.getElementById('heroModal').classList.add('open');
@@ -741,11 +770,14 @@ function renderHeroPickerGrid() {
   const onlyOwned = Boolean(onlyOwnedEl && onlyOwnedEl.checked);
   state.onlyOwnedInPicker = onlyOwned;
 
+  const targetPlayer = state.modalTarget ? state.players[state.modalTarget.playerIdx] : null;
+  const targetOwnedSet = getTargetOwnedSet(targetPlayer);
+
   const pickedIds = new Set();
   state.players.forEach(p => p.slots.forEach(id => { if (id) pickedIds.add(id); }));
 
   const filtered = getAllHeroes().filter(h => {
-    if (onlyOwned && !state.ownedHeroIds.has(h.id)) return false;
+    if (onlyOwned && !targetOwnedSet.has(h.id)) return false;
     if (rarFilter !== 'all' && h.rarity !== rarFilter) return false;
     if (affFilter !== 'all' && h.affinity !== affFilter) return false;
     if (auraFilter !== 'all' && (!h.aura || h.aura.type !== auraFilter)) return false;
@@ -766,7 +798,7 @@ function renderHeroPickerGrid() {
     const aff = AFFINITY_META[h.affinity] || AFFINITY_META.void;
     const rar = RARITY_META[h.rarity] || RARITY_META.legendary;
     const isPicked = pickedIds.has(h.id);
-    const isOwned = state.ownedHeroIds.has(h.id);
+    const isOwned = targetOwnedSet.has(h.id);
     const targetLockedSet = state.modalTarget ? new Set(state.players[state.modalTarget.playerIdx].lockedIds || []) : new Set();
     const isLockedSelf = targetLockedSet.has(h.id);
     const warnings = h.warnings || [];
@@ -1316,6 +1348,8 @@ function serializeRoomState() {
       nickname: p.nickname || '',
       playerCode: p.playerCode || '',
       slots: [p.slots[0] || null, p.slots[1] || null],
+      claimedBy: p.claimedBy || '',
+      ownedIds: Array.isArray(p.ownedIds) ? p.ownedIds : [],
       auraOverride: p.auraOverride || 'auto',
       lockedIds: Array.isArray(p.lockedIds) ? p.lockedIds : [],
       recommendations: Array.isArray(p.recommendations) ? p.recommendations : []
@@ -1337,6 +1371,8 @@ function applyRemoteRoomState(remote) {
       state.players[idx].nickname = rp.nickname || '';
       state.players[idx].playerCode = rp.playerCode || '';
       state.players[idx].slots = Array.isArray(rp.slots) ? [rp.slots[0] || null, rp.slots[1] || null] : [null, null];
+      state.players[idx].claimedBy = rp.claimedBy || '';
+      state.players[idx].ownedIds = Array.isArray(rp.ownedIds) ? rp.ownedIds : [];
       state.players[idx].auraOverride = rp.auraOverride || 'auto';
       state.players[idx].lockedIds = Array.isArray(rp.lockedIds) ? rp.lockedIds : [];
       state.players[idx].recommendations = Array.isArray(rp.recommendations) ? rp.recommendations : [];
@@ -1403,10 +1439,11 @@ async function syncPlayerFromCode(pIdx) {
         savePlayerLockedPool(player);
       }
       if (Array.isArray(d.owned_ids) && d.owned_ids.length > 0) {
-        d.owned_ids.forEach(id => {
-          if (getHeroById(id)) state.ownedHeroIds.add(id);
-        });
-        saveOwnedRoster();
+        player.ownedIds = Array.from(new Set(d.owned_ids.filter(id => Boolean(getHeroById(id)))));
+        if (!player.claimedBy || player.claimedBy === SupabaseSync.clientId) {
+          player.ownedIds.forEach(id => state.ownedHeroIds.add(id));
+          saveOwnedRoster();
+        }
       }
       renderAll();
       showToast(`🟢 已從 Supabase 同步「${code}」第 ${cycleIndex} 輪資料（鎖定 ${player.lockedIds.length} 位）`);
@@ -1824,10 +1861,36 @@ function initApp() {
   // 玩家卡片區事件
   const playersStack = document.getElementById('playersStack');
   playersStack.addEventListener('click', e => {
+    const claimBtn = e.target.closest('[data-action="claim-seat"]');
+    if (claimBtn) {
+      e.stopPropagation();
+      const pIdx = Number(claimBtn.dataset.player);
+      state.players[pIdx].claimedBy = SupabaseSync.clientId;
+      renderAll();
+      showToast(`✅ 已認領並鎖定「玩家 ${state.players[pIdx].seat}」座位，現在只有你能編輯此格！`);
+      return;
+    }
+
+    const releaseBtn = e.target.closest('[data-action="release-seat"]');
+    if (releaseBtn) {
+      e.stopPropagation();
+      const pIdx = Number(releaseBtn.dataset.player);
+      if (state.players[pIdx].claimedBy === SupabaseSync.clientId) {
+        state.players[pIdx].claimedBy = '';
+        renderAll();
+        showToast(`🔓 已釋放「玩家 ${state.players[pIdx].seat}」座位`);
+      }
+      return;
+    }
+
     const clearBtn = e.target.closest('[data-action="clear-slot"]');
     if (clearBtn) {
       e.stopPropagation();
       const pIdx = Number(clearBtn.dataset.player);
+      if (isSeatLockedForMe(state.players[pIdx])) {
+        showToast('🔒 此座位已由其他玩家認領，無法清空');
+        return;
+      }
       const sIdx = Number(clearBtn.dataset.slot);
       state.players[pIdx].slots[sIdx] = null;
       renderAll();
@@ -1892,6 +1955,10 @@ function initApp() {
     const slotEl = e.target.closest('[data-action="open-picker"]');
     if (slotEl) {
       const pIdx = Number(slotEl.dataset.player);
+      if (isSeatLockedForMe(state.players[pIdx])) {
+        showToast('🔒 此座位已由隊友認領鎖定，無法代選（可點「推薦角色」給予建議）');
+        return;
+      }
       const sIdx = Number(slotEl.dataset.slot);
       openHeroModal(pIdx, sIdx);
     }
