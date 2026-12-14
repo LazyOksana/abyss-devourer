@@ -328,10 +328,12 @@ function isMySeat(player) {
   return false;
 }
 
+function canEditSeat(player) {
+  return isMySeat(player);
+}
+
 function isSeatLockedForMe(player) {
-  if (!player) return false;
-  if (isMySeat(player)) return false;
-  return Boolean(player.claimedBy);
+  return !canEditSeat(player);
 }
 
 function getMyClaimedSeatIdx() {
@@ -403,7 +405,7 @@ function renderPlayers() {
       if (!hero) {
         return `
           <div class="hero-slot ${lockedForMe ? 'slot-locked' : ''}" data-action="open-picker" data-player="${pIdx}" data-slot="${sIdx}" tabindex="0" role="button" aria-label="為玩家 ${player.seat} 選擇第 ${sIdx + 1} 隻英雄">
-            <div class="slot-empty-text">${lockedForMe ? '🔒 隊友已認領此座位' : `＋ 點擊選擇第 ${sIdx + 1} 位英雄${sIdx === 0 ? '（隊長位）' : ''}`}</div>
+            <div class="slot-empty-text">${lockedForMe ? (player.claimedBy ? '🔒 隊友已認領此座位' : '🔒 請先認領此座位再選角') : `＋ 點擊選擇第 ${sIdx + 1} 位英雄${sIdx === 0 ? '（隊長位）' : ''}`}</div>
           </div>
         `;
       }
@@ -430,8 +432,8 @@ function renderPlayers() {
           </div>
           <div class="slot-tags">
             ${hero.affinity === 'unknown' ? `
-              <select class="slot-aff-select" data-action="set-affinity" data-hero-id="${hero.id}" aria-label="設定 ${escapeHtml(hero.nameZh)} 親和力">
-                <option value="unknown" selected>選擇親和力…</option>
+              <select class="slot-aff-select" data-action="set-affinity" data-hero-id="${hero.id}" aria-label="設定 ${escapeHtml(hero.nameZh)} 屬性">
+                <option value="unknown" selected>選擇屬性…</option>
                 <option value="force">🔴 力量</option>
                 <option value="magic">🔵 魔法</option>
                 <option value="spirit">🟢 精神</option>
@@ -565,8 +567,8 @@ function renderCheckup() {
   if (unknownAffHeroes.length > 0) {
     checks.push({
       level: 'warn',
-      title: `🏷️ 尚有 ${unknownAffHeroes.length} 位英雄未標註親和力`,
-      desc: `${unknownAffHeroes.join('、')} 來自全圖鑑對照表，請直接在左側英雄槽位下拉選單標註其親和力，以確保覆蓋率計算準確。`
+      title: `🏷️ 尚有 ${unknownAffHeroes.length} 位英雄未標註屬性`,
+      desc: `${unknownAffHeroes.join('、')} 來自全圖鑑對照表，請直接在左側英雄槽位下拉選單標註其屬性，以確保覆蓋率計算準確。`
     });
   }
 
@@ -617,19 +619,19 @@ function renderCheckup() {
   if (totalPicked === 0) {
     checks.push({
       level: 'warn',
-      title: '⚠️ 親和力覆蓋尚未配置',
-      desc: 'BOSS 護盾會隨機切換為力量 / 魔法 / 精神 / 虛空，建議 6 隻英雄盡量涵蓋四種親和力。'
+      title: '⚠️ 屬性覆蓋尚未配置',
+      desc: 'BOSS 護盾會隨機切換為力量 / 魔法 / 精神 / 虛空，建議 6 隻英雄盡量涵蓋四種屬性。'
     });
   } else if (missingAffs.length > 0) {
     checks.push({
       level: 'warn',
-      title: `⚠️ 缺少親和力：${missingAffs.join('、')}`,
-      desc: '未涵蓋該親和力時，遇到對應護盾將承受 50% 減傷、治療反傷與減益反轉懲罰，且每次開盾會額外強化護盾厚度。'
+      title: `⚠️ 缺少屬性：${missingAffs.join('、')}`,
+      desc: '未涵蓋該屬性時，遇到對應護盾將承受 50% 減傷、治療反傷與減益反轉懲罰，且每次開盾會額外強化護盾厚度。'
     });
   } else {
     checks.push({
       level: 'ok',
-      title: '✅ 四色親和力全覆蓋',
+      title: '✅ 四色屬性全覆蓋',
       desc: '隊伍已同時具備力量、魔法、精神與虛空英雄，可從容應對任何顏色的親和護盾。'
     });
   }
@@ -694,7 +696,7 @@ function renderCheckup() {
     checks.push({
       level: 'warn',
       title: `⚠️ 治療反傷地雷提醒：${healWarnHeroes.join('、')}`,
-      desc: '非匹配親和力英雄在 BOSS 護盾期間「受到治療會轉化為傷害」！請務必手動控制補血與持續治療技能，切勿自動掛機。'
+      desc: '非匹配屬性英雄在 BOSS 護盾期間「受到治療會轉化為傷害」！請務必手動控制補血與持續治療技能，切勿自動掛機。'
     });
   }
 
@@ -710,7 +712,7 @@ function renderCheckup() {
     checks.push({
       level: 'warn',
       title: `⚠️ 聯合攻擊注意隊友 A1：${allyAtkHeroes.join('、')}`,
-      desc: '護盾期間若與非匹配親和力隊友聯合攻擊本體，隊友 A1 附帶的減益會反轉成 BOSS 增益；護盾期間請改點觸手眼睛！'
+      desc: '護盾期間若與非匹配屬性隊友聯合攻擊本體，隊友 A1 附帶的減益會反轉成 BOSS 增益；護盾期間請改點觸手眼睛！'
     });
   }
 
@@ -784,6 +786,29 @@ function renderEyeSkills() {
   `).join('');
 }
 
+function getFactionKey(factionStr) {
+  if (!factionStr) return '';
+  const m = String(factionStr).match(/\(([^)]+)\)/);
+  return m ? m[1].trim() : String(factionStr).trim();
+}
+
+function populateFactionFilter() {
+  const sel = document.getElementById('heroFactionFilter');
+  if (!sel) return;
+  const map = new Map();
+  getAllHeroes().forEach(h => {
+    if (!h.faction) return;
+    const key = getFactionKey(h.faction);
+    if (!key) return;
+    if (!map.has(key) || String(h.faction).includes('旗幟領主') || String(h.faction).includes('神聖秩序')) {
+      map.set(key, h.faction);
+    }
+  });
+  const entries = Array.from(map.entries()).sort((a, b) => a[1].localeCompare(b[1], 'zh-Hant'));
+  sel.innerHTML = '<option value="all">全部陣營</option>' +
+    entries.map(([key, label]) => `<option value="${escapeHtml(key)}">${escapeHtml(label)}</option>`).join('');
+}
+
 function openHeroModal(playerIdx, slotIdx) {
   state.modalTarget = { playerIdx, slotIdx };
   const player = state.players[playerIdx];
@@ -791,6 +816,8 @@ function openHeroModal(playerIdx, slotIdx) {
   document.getElementById('heroSearchInput').value = '';
   document.getElementById('heroRarityFilter').value = 'all';
   document.getElementById('heroAffinityFilter').value = 'all';
+  const facSel = document.getElementById('heroFactionFilter');
+  if (facSel) facSel.value = 'all';
   document.getElementById('heroAuraFilter').value = 'all';
   document.getElementById('customHeroName').value = '';
   const targetOwnedSet = getTargetOwnedSet(player);
@@ -815,6 +842,8 @@ function renderHeroPickerGrid() {
   const q = document.getElementById('heroSearchInput').value.trim().toLowerCase();
   const rarFilter = document.getElementById('heroRarityFilter').value;
   const affFilter = document.getElementById('heroAffinityFilter').value;
+  const facEl = document.getElementById('heroFactionFilter');
+  const facFilter = facEl ? facEl.value : 'all';
   const auraFilter = document.getElementById('heroAuraFilter').value;
   const onlyOwnedEl = document.getElementById('onlyOwnedToggle');
   const onlyOwned = Boolean(onlyOwnedEl && onlyOwnedEl.checked);
@@ -830,6 +859,7 @@ function renderHeroPickerGrid() {
     if (onlyOwned && !targetOwnedSet.has(h.id)) return false;
     if (rarFilter !== 'all' && h.rarity !== rarFilter) return false;
     if (affFilter !== 'all' && h.affinity !== affFilter) return false;
+    if (facFilter !== 'all' && getFactionKey(h.faction) !== facFilter) return false;
     if (auraFilter !== 'all' && (!h.aura || h.aura.type !== auraFilter)) return false;
     if (q) {
       const hay = `${h.nameZh} ${h.nameEn} ${h.faction || ''} ${h.role || ''} ${(h.tags || []).join(' ')}`.toLowerCase();
@@ -2007,6 +2037,10 @@ function initApp() {
       e.stopPropagation();
       const pIdx = Number(lockCurBtn.dataset.player);
       const p = state.players[pIdx];
+      if (!canEditSeat(p)) {
+        showToast('🔒 僅限固定在此座位的本人才能鎖定角色');
+        return;
+      }
       const activeIds = p.slots.filter(Boolean);
       if (activeIds.length === 0) {
         showToast('請先為該玩家選擇出戰英雄');
@@ -2024,7 +2058,12 @@ function initApp() {
     const openLockedBtn = e.target.closest('[data-action="open-locked-modal"]');
     if (openLockedBtn) {
       e.stopPropagation();
-      openLockedModal(Number(openLockedBtn.dataset.player));
+      const pIdx = Number(openLockedBtn.dataset.player);
+      if (!canEditSeat(state.players[pIdx])) {
+        showToast('🔒 僅限固定在此座位的本人才能編輯鎖定池');
+        return;
+      }
+      openLockedModal(pIdx);
       return;
     }
 
@@ -2061,7 +2100,7 @@ function initApp() {
     if (slotEl) {
       const pIdx = Number(slotEl.dataset.player);
       if (isSeatLockedForMe(state.players[pIdx])) {
-        showToast('🔒 此座位已由隊友認領鎖定，無法代選（可點「推薦角色」給予建議）');
+        showToast(state.players[pIdx].claimedBy ? '🔒 此座位已由隊友認領鎖定，無法代選（可點「推薦角色」給予建議）' : '🔒 請先認領此座位（或點上方「加入隊伍」），固定位置後才能選角！');
         return;
       }
       const sIdx = Number(slotEl.dataset.slot);
@@ -2116,7 +2155,10 @@ function initApp() {
   });
   document.getElementById('heroSearchInput').addEventListener('input', renderHeroPickerGrid);
   document.getElementById('heroRarityFilter').addEventListener('change', renderHeroPickerGrid);
+  populateFactionFilter();
   document.getElementById('heroAffinityFilter').addEventListener('change', renderHeroPickerGrid);
+  const heroFacEl = document.getElementById('heroFactionFilter');
+  if (heroFacEl) heroFacEl.addEventListener('change', renderHeroPickerGrid);
   document.getElementById('heroAuraFilter').addEventListener('change', renderHeroPickerGrid);
   document.getElementById('addCustomHeroBtn').addEventListener('click', addCustomHero);
 

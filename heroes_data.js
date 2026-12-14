@@ -1511,7 +1511,7 @@ const HEROES_DB = [
     "tags": [
       "弗羅尼"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "矮人 (Dwarves)"
   },
   {
@@ -1532,7 +1532,7 @@ const HEROES_DB = [
     "tags": [
       "阿非杜斯"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "黑暗精靈 (Dark Elves)"
   },
   {
@@ -1553,7 +1553,7 @@ const HEROES_DB = [
     "tags": [
       "吉茲馬克"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "食人魔部落 (Ogryn Tribes)"
   },
   {
@@ -1574,7 +1574,7 @@ const HEROES_DB = [
     "tags": [
       "納伊茲"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "森林守望者 (Sylvan Watchers)"
   },
   {
@@ -1595,7 +1595,7 @@ const HEROES_DB = [
     "tags": [
       "科米杜斯"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "惡魔之子 (Demonspawn)"
   },
   {
@@ -1616,7 +1616,7 @@ const HEROES_DB = [
     "tags": [
       "內爾"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "森林守望者 (Sylvan Watchers)"
   },
   {
@@ -1637,7 +1637,7 @@ const HEROES_DB = [
     "tags": [
       "喬安"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -1658,7 +1658,7 @@ const HEROES_DB = [
     "tags": [
       "阿恩"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -1679,7 +1679,7 @@ const HEROES_DB = [
     "tags": [
       "米娜"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -1698,7 +1698,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -1714,7 +1714,7 @@ const HEROES_DB = [
     "tags": [
       "阿拉茲"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -1735,7 +1735,7 @@ const HEROES_DB = [
     "tags": [
       "加琉斯"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "皮行者 (Skinwalkers)"
   },
   {
@@ -1756,7 +1756,7 @@ const HEROES_DB = [
     "tags": [
       "阿什納"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "半獸人 (Orcs)"
   },
   {
@@ -1777,7 +1777,7 @@ const HEROES_DB = [
     "tags": [
       "狄奧多西婭"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -1798,7 +1798,7 @@ const HEROES_DB = [
     "tags": [
       "波拉拉"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -1819,7 +1819,7 @@ const HEROES_DB = [
     "tags": [
       "庫羅莎"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "惡魔之子 (Demonspawn)"
   },
   {
@@ -1840,7 +1840,7 @@ const HEROES_DB = [
     "tags": [
       "阿拉喬亞"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "黑暗精靈 (Dark Elves)"
   },
   {
@@ -1861,7 +1861,7 @@ const HEROES_DB = [
     "tags": [
       "辛達"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "矮人 (Dwarves)"
   },
   {
@@ -1882,7 +1882,7 @@ const HEROES_DB = [
     "tags": [
       "加羅爾"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "半獸人 (Orcs)"
   },
   {
@@ -1903,7 +1903,7 @@ const HEROES_DB = [
     "tags": [
       "梅佐梅爾"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "皮行者 (Skinwalkers)"
   },
   {
@@ -1924,7 +1924,7 @@ const HEROES_DB = [
     "tags": [
       "卡內基"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "惡魔之子 (Demonspawn)"
   },
   {
@@ -1940,7 +1940,7 @@ const HEROES_DB = [
     "tags": [
       "安德羅克"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -1954,7 +1954,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -1975,7 +1975,7 @@ const HEROES_DB = [
     "tags": [
       "菲約拉德"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "矮人 (Dwarves)"
   },
   {
@@ -1996,7 +1996,7 @@ const HEROES_DB = [
     "tags": [
       "安娜克西亞"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "蜥蜴人 (Lizardmen)"
   },
   {
@@ -2017,7 +2017,7 @@ const HEROES_DB = [
     "tags": [
       "薩布蕾爾"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "高等精靈 (High Elves)"
   },
   {
@@ -2038,7 +2038,7 @@ const HEROES_DB = [
     "tags": [
       "海因里克"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -2057,7 +2057,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "黑暗精靈 (Dark Elves)"
   },
   {
@@ -2076,7 +2076,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -2095,7 +2095,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "食人魔部落 (Ogryn Tribes)"
   },
   {
@@ -2114,7 +2114,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "蜥蜴人 (Lizardmen)"
   },
   {
@@ -2133,7 +2133,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "惡魔之子 (Demonspawn)"
   },
   {
@@ -2152,7 +2152,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "皮行者 (Skinwalkers)"
   },
   {
@@ -2173,7 +2173,7 @@ const HEROES_DB = [
     "tags": [
       "羅切得"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -2192,7 +2192,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "高等精靈 (High Elves)"
   },
   {
@@ -2211,7 +2211,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -2230,7 +2230,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "食人魔部落 (Ogryn Tribes)"
   },
   {
@@ -2249,7 +2249,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -2268,7 +2268,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "食人魔部落 (Ogryn Tribes)"
   },
   {
@@ -2287,7 +2287,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "皮行者 (Skinwalkers)"
   },
   {
@@ -2308,7 +2308,7 @@ const HEROES_DB = [
     "tags": [
       "哈肯"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "皮行者 (Skinwalkers)"
   },
   {
@@ -2327,7 +2327,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -2346,7 +2346,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "惡魔之子 (Demonspawn)"
   },
   {
@@ -2367,7 +2367,7 @@ const HEROES_DB = [
     "tags": [
       "古洛哈"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "半獸人 (Orcs)"
   },
   {
@@ -2383,7 +2383,7 @@ const HEROES_DB = [
     "tags": [
       "來娜奇"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "黑暗精靈 (Dark Elves)"
   },
   {
@@ -2399,7 +2399,7 @@ const HEROES_DB = [
     "tags": [
       "克雷拉"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "半獸人 (Orcs)"
   },
   {
@@ -2413,7 +2413,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "黑暗精靈 (Dark Elves)"
   },
   {
@@ -2432,7 +2432,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "半獸人 (Orcs)"
   },
   {
@@ -2448,7 +2448,7 @@ const HEROES_DB = [
     "tags": [
       "特蘭達"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "矮人 (Dwarves)"
   },
   {
@@ -2469,7 +2469,7 @@ const HEROES_DB = [
     "tags": [
       "科維斯"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -2488,7 +2488,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -2507,7 +2507,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -2521,7 +2521,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -2542,7 +2542,7 @@ const HEROES_DB = [
     "tags": [
       "納爾瑪"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -2561,7 +2561,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -2580,7 +2580,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "高等精靈 (High Elves)"
   },
   {
@@ -2601,7 +2601,7 @@ const HEROES_DB = [
     "tags": [
       "諾克特"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "黑暗精靈 (Dark Elves)"
   },
   {
@@ -2620,7 +2620,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "蜥蜴人 (Lizardmen)"
   },
   {
@@ -2634,7 +2634,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -2648,7 +2648,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "惡魔之子 (Demonspawn)"
   },
   {
@@ -2667,7 +2667,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "影族 (Shadowkin)"
   },
   {
@@ -2686,7 +2686,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "矮人 (Dwarves)"
   },
   {
@@ -2705,7 +2705,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "影族 (Shadowkin)"
   },
   {
@@ -2724,7 +2724,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "蜥蜴人 (Lizardmen)"
   },
   {
@@ -2740,7 +2740,7 @@ const HEROES_DB = [
     "tags": [
       "達納格"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "半獸人 (Orcs)"
   },
   {
@@ -2761,7 +2761,7 @@ const HEROES_DB = [
     "tags": [
       "西格蒙德"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -2782,7 +2782,7 @@ const HEROES_DB = [
     "tags": [
       "亞歷山大"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "高等精靈 (High Elves)"
   },
   {
@@ -2798,7 +2798,7 @@ const HEROES_DB = [
     "tags": [
       "歐巴丁"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -2812,7 +2812,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -2833,7 +2833,7 @@ const HEROES_DB = [
     "tags": [
       "蓋烏斯"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -2847,7 +2847,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "黑暗精靈 (Dark Elves)"
   },
   {
@@ -2861,7 +2861,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "惡魔之子 (Demonspawn)"
   },
   {
@@ -2875,7 +2875,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -2889,7 +2889,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -2908,7 +2908,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -2924,7 +2924,7 @@ const HEROES_DB = [
     "tags": [
       "戈弗雷"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "矮人 (Dwarves)"
   },
   {
@@ -2943,7 +2943,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -2962,7 +2962,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "影族 (Shadowkin)"
   },
   {
@@ -2981,7 +2981,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -2995,7 +2995,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "森林守望者 (Sylvan Watchers)"
   },
   {
@@ -3014,7 +3014,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "森林守望者 (Sylvan Watchers)"
   },
   {
@@ -3033,7 +3033,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "皮行者 (Skinwalkers)"
   },
   {
@@ -3047,7 +3047,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "半獸人 (Orcs)"
   },
   {
@@ -3068,7 +3068,7 @@ const HEROES_DB = [
     "tags": [
       "伊斯林"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "高等精靈 (High Elves)"
   },
   {
@@ -3089,7 +3089,7 @@ const HEROES_DB = [
     "tags": [
       "班布斯"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "皮行者 (Skinwalkers)"
   },
   {
@@ -3108,7 +3108,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "影族 (Shadowkin)"
   },
   {
@@ -3124,7 +3124,7 @@ const HEROES_DB = [
     "tags": [
       "安科拉"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -3145,7 +3145,7 @@ const HEROES_DB = [
     "tags": [
       "法伊娜"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "高等精靈 (High Elves)"
   },
   {
@@ -3161,7 +3161,7 @@ const HEROES_DB = [
     "tags": [
       "奧索里安"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "高等精靈 (High Elves)"
   },
   {
@@ -3177,7 +3177,7 @@ const HEROES_DB = [
     "tags": [
       "吉婭斯"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -3198,7 +3198,7 @@ const HEROES_DB = [
     "tags": [
       "維祖格"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "食人魔部落 (Ogryn Tribes)"
   },
   {
@@ -3214,7 +3214,7 @@ const HEROES_DB = [
     "tags": [
       "斯科里德"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "惡魔之子 (Demonspawn)"
   },
   {
@@ -3235,7 +3235,7 @@ const HEROES_DB = [
     "tags": [
       "考爾特"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "森林守望者 (Sylvan Watchers)"
   },
   {
@@ -3256,7 +3256,7 @@ const HEROES_DB = [
     "tags": [
       "漢塞爾"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -3275,7 +3275,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -3296,7 +3296,7 @@ const HEROES_DB = [
     "tags": [
       "愛麗絲"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -3317,7 +3317,7 @@ const HEROES_DB = [
     "tags": [
       "哲也"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "影族 (Shadowkin)"
   },
   {
@@ -3338,7 +3338,7 @@ const HEROES_DB = [
     "tags": [
       "克林"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "蜥蜴人 (Lizardmen)"
   },
   {
@@ -3359,7 +3359,7 @@ const HEROES_DB = [
     "tags": [
       "奧斯格倫"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "矮人 (Dwarves)"
   },
   {
@@ -3375,7 +3375,7 @@ const HEROES_DB = [
     "tags": [
       "阿莫可"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "蜥蜴人 (Lizardmen)"
   },
   {
@@ -3396,7 +3396,7 @@ const HEROES_DB = [
     "tags": [
       "克羅卡德"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "半獸人 (Orcs)"
   },
   {
@@ -3417,7 +3417,7 @@ const HEROES_DB = [
     "tags": [
       "艾波"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -3438,7 +3438,7 @@ const HEROES_DB = [
     "tags": [
       "唐尼"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "蜥蜴人 (Lizardmen)"
   },
   {
@@ -3459,7 +3459,7 @@ const HEROES_DB = [
     "tags": [
       "希洛科"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "蜥蜴人 (Lizardmen)"
   },
   {
@@ -3473,7 +3473,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "黑暗精靈 (Dark Elves)"
   },
   {
@@ -3492,7 +3492,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "阿爾戈人 (Argonites)"
   },
   {
@@ -3513,7 +3513,7 @@ const HEROES_DB = [
     "tags": [
       "維斯特爾"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "森林守望者 (Sylvan Watchers)"
   },
   {
@@ -3534,7 +3534,7 @@ const HEROES_DB = [
     "tags": [
       "帕拉斯"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "阿爾戈人 (Argonites)"
   },
   {
@@ -3555,7 +3555,7 @@ const HEROES_DB = [
     "tags": [
       "瑪瓦拉"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "黑暗精靈 (Dark Elves)"
   },
   {
@@ -3576,7 +3576,7 @@ const HEROES_DB = [
     "tags": [
       "菲莫"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "阿爾戈人 (Argonites)"
   },
   {
@@ -3597,7 +3597,7 @@ const HEROES_DB = [
     "tags": [
       "貝爾德"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "森林守望者 (Sylvan Watchers)"
   },
   {
@@ -3613,7 +3613,7 @@ const HEROES_DB = [
     "tags": [
       "格魯薩"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "食人魔部落 (Ogryn Tribes)"
   },
   {
@@ -3629,7 +3629,7 @@ const HEROES_DB = [
     "tags": [
       "瓦拉林"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -3650,7 +3650,7 @@ const HEROES_DB = [
     "tags": [
       "薩爾蓋茲"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "惡魔之子 (Demonspawn)"
   },
   {
@@ -3671,7 +3671,7 @@ const HEROES_DB = [
     "tags": [
       "卡米爾"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "食人魔部落 (Ogryn Tribes)"
   },
   {
@@ -3685,7 +3685,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "皮行者 (Skinwalkers)"
   },
   {
@@ -3704,7 +3704,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -3725,7 +3725,7 @@ const HEROES_DB = [
     "tags": [
       "瑟拉莉亞"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "矮人 (Dwarves)"
   },
   {
@@ -3746,7 +3746,7 @@ const HEROES_DB = [
     "tags": [
       "泰拉"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "皮行者 (Skinwalkers)"
   },
   {
@@ -3767,7 +3767,7 @@ const HEROES_DB = [
     "tags": [
       "奧瑞尼克斯"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "黑暗精靈 (Dark Elves)"
   },
   {
@@ -3788,7 +3788,7 @@ const HEROES_DB = [
     "tags": [
       "沃特"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -3802,7 +3802,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -3821,7 +3821,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -3840,7 +3840,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "蜥蜴人 (Lizardmen)"
   },
   {
@@ -3859,7 +3859,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "皮行者 (Skinwalkers)"
   },
   {
@@ -3878,7 +3878,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -3897,7 +3897,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -3911,7 +3911,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -3930,7 +3930,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "高等精靈 (High Elves)"
   },
   {
@@ -3949,7 +3949,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -3968,7 +3968,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "半獸人 (Orcs)"
   },
   {
@@ -3987,7 +3987,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "高等精靈 (High Elves)"
   },
   {
@@ -4008,7 +4008,7 @@ const HEROES_DB = [
     "tags": [
       "坎特拉"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -4027,7 +4027,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "惡魔之子 (Demonspawn)"
   },
   {
@@ -4046,7 +4046,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "黑暗精靈 (Dark Elves)"
   },
   {
@@ -4060,7 +4060,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "高等精靈 (High Elves)"
   },
   {
@@ -4079,7 +4079,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -4093,7 +4093,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "黑暗精靈 (Dark Elves)"
   },
   {
@@ -4114,7 +4114,7 @@ const HEROES_DB = [
     "tags": [
       "烏哥"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "皮行者 (Skinwalkers)"
   },
   {
@@ -4133,7 +4133,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "惡魔之子 (Demonspawn)"
   },
   {
@@ -4152,7 +4152,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "矮人 (Dwarves)"
   },
   {
@@ -4171,7 +4171,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -4192,7 +4192,7 @@ const HEROES_DB = [
     "tags": [
       "斯塔圖思"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -4206,7 +4206,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "皮行者 (Skinwalkers)"
   },
   {
@@ -4225,7 +4225,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "食人魔部落 (Ogryn Tribes)"
   },
   {
@@ -4244,7 +4244,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -4263,7 +4263,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "影族 (Shadowkin)"
   },
   {
@@ -4277,7 +4277,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "半獸人 (Orcs)"
   },
   {
@@ -4291,7 +4291,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "蜥蜴人 (Lizardmen)"
   },
   {
@@ -4305,7 +4305,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "半獸人 (Orcs)"
   },
   {
@@ -4326,7 +4326,7 @@ const HEROES_DB = [
     "tags": [
       "西西亞"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "惡魔之子 (Demonspawn)"
   },
   {
@@ -4347,7 +4347,7 @@ const HEROES_DB = [
     "tags": [
       "耀志"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "影族 (Shadowkin)"
   },
   {
@@ -4366,7 +4366,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -4380,7 +4380,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "影族 (Shadowkin)"
   },
   {
@@ -4401,7 +4401,7 @@ const HEROES_DB = [
     "tags": [
       "維舒爾"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -4420,7 +4420,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -4441,7 +4441,7 @@ const HEROES_DB = [
     "tags": [
       "瓦薩爾"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "惡魔之子 (Demonspawn)"
   },
   {
@@ -4462,7 +4462,7 @@ const HEROES_DB = [
     "tags": [
       "薇瑟"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "惡魔之子 (Demonspawn)"
   },
   {
@@ -4483,7 +4483,7 @@ const HEROES_DB = [
     "tags": [
       "古爾達"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "食人魔部落 (Ogryn Tribes)"
   },
   {
@@ -4504,7 +4504,7 @@ const HEROES_DB = [
     "tags": [
       "葛莉絲"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -4525,7 +4525,7 @@ const HEROES_DB = [
     "tags": [
       "博拉加"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "矮人 (Dwarves)"
   },
   {
@@ -4539,7 +4539,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "矮人 (Dwarves)"
   },
   {
@@ -4555,7 +4555,7 @@ const HEROES_DB = [
     "tags": [
       "納里"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "矮人 (Dwarves)"
   },
   {
@@ -4576,7 +4576,7 @@ const HEROES_DB = [
     "tags": [
       "克羅麥克斯"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "黑暗精靈 (Dark Elves)"
   },
   {
@@ -4595,7 +4595,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -4614,7 +4614,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "高等精靈 (High Elves)"
   },
   {
@@ -4630,7 +4630,7 @@ const HEROES_DB = [
     "tags": [
       "魯亞克"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "森林守望者 (Sylvan Watchers)"
   },
   {
@@ -4651,7 +4651,7 @@ const HEROES_DB = [
     "tags": [
       "格尼沙克"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "皮行者 (Skinwalkers)"
   },
   {
@@ -4672,7 +4672,7 @@ const HEROES_DB = [
     "tags": [
       "科魯加爾"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "食人魔部落 (Ogryn Tribes)"
   },
   {
@@ -4688,7 +4688,7 @@ const HEROES_DB = [
     "tags": [
       "希爾莎"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "森林守望者 (Sylvan Watchers)"
   },
   {
@@ -4709,7 +4709,7 @@ const HEROES_DB = [
     "tags": [
       "阿爾斯格"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -4723,7 +4723,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "影族 (Shadowkin)"
   },
   {
@@ -4744,7 +4744,7 @@ const HEROES_DB = [
     "tags": [
       "蒂米特"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -4765,7 +4765,7 @@ const HEROES_DB = [
     "tags": [
       "西娜"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -4786,7 +4786,7 @@ const HEROES_DB = [
     "tags": [
       "格溫多林"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "皮行者 (Skinwalkers)"
   },
   {
@@ -4807,7 +4807,7 @@ const HEROES_DB = [
     "tags": [
       "莫德"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -4829,7 +4829,7 @@ const HEROES_DB = [
       "奧斯特麗德",
       "夢歌"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "森林守望者 (Sylvan Watchers)"
   },
   {
@@ -4850,7 +4850,7 @@ const HEROES_DB = [
     "tags": [
       "艾德琳"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -4871,7 +4871,7 @@ const HEROES_DB = [
     "tags": [
       "格雷戈"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -4893,7 +4893,7 @@ const HEROES_DB = [
       "威克斯韋爾",
       "老頭"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -4914,7 +4914,7 @@ const HEROES_DB = [
     "tags": [
       "葛萊卡德"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "森林守望者 (Sylvan Watchers)"
   },
   {
@@ -4928,7 +4928,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "高等精靈 (High Elves)"
   },
   {
@@ -4944,7 +4944,7 @@ const HEROES_DB = [
     "tags": [
       "馬蒂亞斯"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -4960,7 +4960,7 @@ const HEROES_DB = [
     "tags": [
       "沙耶克"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "半獸人 (Orcs)"
   },
   {
@@ -4981,7 +4981,7 @@ const HEROES_DB = [
     "tags": [
       "博林特"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "皮行者 (Skinwalkers)"
   },
   {
@@ -5002,7 +5002,7 @@ const HEROES_DB = [
     "tags": [
       "芙蕾雅"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -5023,7 +5023,7 @@ const HEROES_DB = [
     "tags": [
       "阿拉加茲"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "半獸人 (Orcs)"
   },
   {
@@ -5039,7 +5039,7 @@ const HEROES_DB = [
     "tags": [
       "扎古納"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "半獸人 (Orcs)"
   },
   {
@@ -5060,7 +5060,7 @@ const HEROES_DB = [
     "tags": [
       "耶羅波安"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "食人魔部落 (Ogryn Tribes)"
   },
   {
@@ -5081,7 +5081,7 @@ const HEROES_DB = [
     "tags": [
       "武爾卡諾斯"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "惡魔之子 (Demonspawn)"
   },
   {
@@ -5102,7 +5102,7 @@ const HEROES_DB = [
     "tags": [
       "格蕾特"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -5118,7 +5118,7 @@ const HEROES_DB = [
     "tags": [
       "克拉克林"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "食人魔部落 (Ogryn Tribes)"
   },
   {
@@ -5139,7 +5139,7 @@ const HEROES_DB = [
     "tags": [
       "齊克利克"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "黑暗精靈 (Dark Elves)"
   },
   {
@@ -5160,7 +5160,7 @@ const HEROES_DB = [
     "tags": [
       "克勒斯"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -5181,7 +5181,7 @@ const HEROES_DB = [
     "tags": [
       "帽客"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -5200,7 +5200,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -5221,7 +5221,7 @@ const HEROES_DB = [
     "tags": [
       "愛斯梅"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -5242,7 +5242,7 @@ const HEROES_DB = [
     "tags": [
       "莫多"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "食人魔部落 (Ogryn Tribes)"
   },
   {
@@ -5263,7 +5263,7 @@ const HEROES_DB = [
     "tags": [
       "扎哈里斯"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -5279,7 +5279,7 @@ const HEROES_DB = [
     "tags": [
       "塔斯克爾"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "食人魔部落 (Ogryn Tribes)"
   },
   {
@@ -5300,7 +5300,7 @@ const HEROES_DB = [
     "tags": [
       "普雷瓦"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "惡魔之子 (Demonspawn)"
   },
   {
@@ -5321,7 +5321,7 @@ const HEROES_DB = [
     "tags": [
       "萊米尼西"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "森林守望者 (Sylvan Watchers)"
   },
   {
@@ -5342,7 +5342,7 @@ const HEROES_DB = [
     "tags": [
       "索林"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "矮人 (Dwarves)"
   },
   {
@@ -5363,7 +5363,7 @@ const HEROES_DB = [
     "tags": [
       "拉夫"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -5382,7 +5382,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "蜥蜴人 (Lizardmen)"
   },
   {
@@ -5403,7 +5403,7 @@ const HEROES_DB = [
     "tags": [
       "瑪利亞"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -5424,7 +5424,7 @@ const HEROES_DB = [
     "tags": [
       "維納莉西亞"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -5445,7 +5445,7 @@ const HEROES_DB = [
     "tags": [
       "雪政"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "影族 (Shadowkin)"
   },
   {
@@ -5467,7 +5467,7 @@ const HEROES_DB = [
       "希爾維",
       "冰女矮"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "矮人 (Dwarves)"
   },
   {
@@ -5488,7 +5488,7 @@ const HEROES_DB = [
     "tags": [
       "巴辛姆"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖教團 (Sacred Order)"
   },
   {
@@ -5504,7 +5504,7 @@ const HEROES_DB = [
     "tags": [
       "愛德華"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -5525,7 +5525,7 @@ const HEROES_DB = [
     "tags": [
       "諾杜婭"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "黑暗精靈 (Dark Elves)"
   },
   {
@@ -5546,7 +5546,7 @@ const HEROES_DB = [
     "tags": [
       "凱伯倫"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "阿爾戈人 (Argonites)"
   },
   {
@@ -5567,7 +5567,7 @@ const HEROES_DB = [
     "tags": [
       "克諾森"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "阿爾戈人 (Argonites)"
   },
   {
@@ -5588,7 +5588,7 @@ const HEROES_DB = [
     "tags": [
       "科斯克"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "蜥蜴人 (Lizardmen)"
   },
   {
@@ -5604,7 +5604,7 @@ const HEROES_DB = [
     "tags": [
       "正弘"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "影族 (Shadowkin)"
   },
   {
@@ -5620,7 +5620,7 @@ const HEROES_DB = [
     "tags": [
       "瓦爾科斯"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "黑暗精靈 (Dark Elves)"
   },
   {
@@ -5641,7 +5641,7 @@ const HEROES_DB = [
     "tags": [
       "哈吉巴"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "黑暗精靈 (Dark Elves)"
   },
   {
@@ -5662,7 +5662,7 @@ const HEROES_DB = [
     "tags": [
       "賽米奧斯"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "阿爾戈人 (Argonites)"
   },
   {
@@ -5681,7 +5681,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -5700,7 +5700,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "黑暗精靈 (Dark Elves)"
   },
   {
@@ -5721,7 +5721,7 @@ const HEROES_DB = [
     "tags": [
       "盧加納"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -5740,7 +5740,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -5759,7 +5759,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -5778,7 +5778,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -5799,7 +5799,7 @@ const HEROES_DB = [
     "tags": [
       "伊娃"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "黑暗精靈 (Dark Elves)"
   },
   {
@@ -5818,7 +5818,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "惡魔之子 (Demonspawn)"
   },
   {
@@ -5837,7 +5837,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "惡魔之子 (Demonspawn)"
   },
   {
@@ -5856,7 +5856,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "高等精靈 (High Elves)"
   },
   {
@@ -5875,7 +5875,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -5889,7 +5889,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -5908,7 +5908,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "黑暗精靈 (Dark Elves)"
   },
   {
@@ -5929,7 +5929,7 @@ const HEROES_DB = [
     "tags": [
       "理奇托夫"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -5948,7 +5948,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "高等精靈 (High Elves)"
   },
   {
@@ -5967,7 +5967,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -5986,7 +5986,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "食人魔部落 (Ogryn Tribes)"
   },
   {
@@ -6005,7 +6005,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "皮行者 (Skinwalkers)"
   },
   {
@@ -6024,7 +6024,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -6045,7 +6045,7 @@ const HEROES_DB = [
     "tags": [
       "諾達爾"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "半獸人 (Orcs)"
   },
   {
@@ -6064,7 +6064,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "高等精靈 (High Elves)"
   },
   {
@@ -6078,7 +6078,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "矮人 (Dwarves)"
   },
   {
@@ -6097,7 +6097,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -6116,7 +6116,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "食人魔部落 (Ogryn Tribes)"
   },
   {
@@ -6137,7 +6137,7 @@ const HEROES_DB = [
     "tags": [
       "參孫"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "皮行者 (Skinwalkers)"
   },
   {
@@ -6156,7 +6156,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "蜥蜴人 (Lizardmen)"
   },
   {
@@ -6177,7 +6177,7 @@ const HEROES_DB = [
     "tags": [
       "薩馬爾"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "矮人 (Dwarves)"
   },
   {
@@ -6196,7 +6196,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "半獸人 (Orcs)"
   },
   {
@@ -6210,7 +6210,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "影族 (Shadowkin)"
   },
   {
@@ -6231,7 +6231,7 @@ const HEROES_DB = [
     "tags": [
       "魯爾"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "黑暗精靈 (Dark Elves)"
   },
   {
@@ -6247,7 +6247,7 @@ const HEROES_DB = [
     "tags": [
       "瓦爾"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "半獸人 (Orcs)"
   },
   {
@@ -6261,7 +6261,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "皮行者 (Skinwalkers)"
   },
   {
@@ -6280,7 +6280,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "影族 (Shadowkin)"
   },
   {
@@ -6299,7 +6299,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -6320,7 +6320,7 @@ const HEROES_DB = [
     "tags": [
       "羅瑞克"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -6339,7 +6339,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -6358,7 +6358,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -6372,7 +6372,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "影族 (Shadowkin)"
   },
   {
@@ -6393,7 +6393,7 @@ const HEROES_DB = [
     "tags": [
       "塔圖拉"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "高等精靈 (High Elves)"
   },
   {
@@ -6414,7 +6414,7 @@ const HEROES_DB = [
     "tags": [
       "空戶"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "影族 (Shadowkin)"
   },
   {
@@ -6433,7 +6433,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "蜥蜴人 (Lizardmen)"
   },
   {
@@ -6454,7 +6454,7 @@ const HEROES_DB = [
     "tags": [
       "比瓦爾德"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -6468,7 +6468,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "皮行者 (Skinwalkers)"
   },
   {
@@ -6484,7 +6484,7 @@ const HEROES_DB = [
     "tags": [
       "琪拉"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "矮人 (Dwarves)"
   },
   {
@@ -6505,7 +6505,7 @@ const HEROES_DB = [
     "tags": [
       "德倫"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -6521,7 +6521,7 @@ const HEROES_DB = [
     "tags": [
       "羅莉婭卡"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "皮行者 (Skinwalkers)"
   },
   {
@@ -6542,7 +6542,7 @@ const HEROES_DB = [
     "tags": [
       "烏爾坦"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "黑暗精靈 (Dark Elves)"
   },
   {
@@ -6558,7 +6558,7 @@ const HEROES_DB = [
     "tags": [
       "傑特尼"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -6579,7 +6579,7 @@ const HEROES_DB = [
     "tags": [
       "孫悟空"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "皮行者 (Skinwalkers)"
   },
   {
@@ -6598,7 +6598,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "森林守望者 (Sylvan Watchers)"
   },
   {
@@ -6614,7 +6614,7 @@ const HEROES_DB = [
     "tags": [
       "紮格"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "半獸人 (Orcs)"
   },
   {
@@ -6635,7 +6635,7 @@ const HEROES_DB = [
     "tags": [
       "卡婭"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -6651,7 +6651,7 @@ const HEROES_DB = [
     "tags": [
       "克羅克瑪"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "蜥蜴人 (Lizardmen)"
   },
   {
@@ -6672,7 +6672,7 @@ const HEROES_DB = [
     "tags": [
       "烏吉爾"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "食人魔部落 (Ogryn Tribes)"
   },
   {
@@ -6688,7 +6688,7 @@ const HEROES_DB = [
     "tags": [
       "布札爾"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "食人魔部落 (Ogryn Tribes)"
   },
   {
@@ -6707,7 +6707,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -6726,7 +6726,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -6747,7 +6747,7 @@ const HEROES_DB = [
     "tags": [
       "阿塞林"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -6763,7 +6763,7 @@ const HEROES_DB = [
     "tags": [
       "帕德萊格"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "森林守望者 (Sylvan Watchers)"
   },
   {
@@ -6784,7 +6784,7 @@ const HEROES_DB = [
     "tags": [
       "法爾蒙德"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -6805,7 +6805,7 @@ const HEROES_DB = [
     "tags": [
       "泰奧克斯"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "蜥蜴人 (Lizardmen)"
   },
   {
@@ -6826,7 +6826,7 @@ const HEROES_DB = [
     "tags": [
       "洛基"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -6845,7 +6845,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -6866,7 +6866,7 @@ const HEROES_DB = [
     "tags": [
       "赫拉克利特"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -6887,7 +6887,7 @@ const HEROES_DB = [
     "tags": [
       "斯托克"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "食人魔部落 (Ogryn Tribes)"
   },
   {
@@ -6908,7 +6908,7 @@ const HEROES_DB = [
     "tags": [
       "普利斯瑪"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "高等精靈 (High Elves)"
   },
   {
@@ -6929,7 +6929,7 @@ const HEROES_DB = [
     "tags": [
       "貝爾茲"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "半獸人 (Orcs)"
   },
   {
@@ -6950,7 +6950,7 @@ const HEROES_DB = [
     "tags": [
       "柴郡"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "惡魔之子 (Demonspawn)"
   },
   {
@@ -6971,7 +6971,7 @@ const HEROES_DB = [
     "tags": [
       "黑牙"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "矮人 (Dwarves)"
   },
   {
@@ -6992,7 +6992,7 @@ const HEROES_DB = [
     "tags": [
       "嵐"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "影族 (Shadowkin)"
   },
   {
@@ -7013,7 +7013,7 @@ const HEROES_DB = [
     "tags": [
       "法比安"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -7034,7 +7034,7 @@ const HEROES_DB = [
     "tags": [
       "卡爾多"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "森林守望者 (Sylvan Watchers)"
   },
   {
@@ -7055,7 +7055,7 @@ const HEROES_DB = [
     "tags": [
       "阿托爾"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -7076,7 +7076,7 @@ const HEROES_DB = [
     "tags": [
       "萊桑提爾"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "高等精靈 (High Elves)"
   },
   {
@@ -7097,7 +7097,7 @@ const HEROES_DB = [
     "tags": [
       "石山"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "影族 (Shadowkin)"
   },
   {
@@ -7118,7 +7118,7 @@ const HEROES_DB = [
     "tags": [
       "烏佐爾"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "矮人 (Dwarves)"
   },
   {
@@ -7139,7 +7139,7 @@ const HEROES_DB = [
     "tags": [
       "格拉科斯"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "惡魔之子 (Demonspawn)"
   },
   {
@@ -7160,7 +7160,7 @@ const HEROES_DB = [
     "tags": [
       "巴拉爾"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "森林守望者 (Sylvan Watchers)"
   },
   {
@@ -7181,7 +7181,7 @@ const HEROES_DB = [
     "tags": [
       "米奇"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -7202,7 +7202,7 @@ const HEROES_DB = [
     "tags": [
       "格拉尼特"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "矮人 (Dwarves)"
   },
   {
@@ -7223,7 +7223,7 @@ const HEROES_DB = [
     "tags": [
       "克羅茲"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "食人魔部落 (Ogryn Tribes)"
   },
   {
@@ -7244,7 +7244,7 @@ const HEROES_DB = [
     "tags": [
       "埃齊歐"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -7265,7 +7265,7 @@ const HEROES_DB = [
     "tags": [
       "佩洛普斯"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "阿爾戈人 (Argonites)"
   },
   {
@@ -7286,7 +7286,7 @@ const HEROES_DB = [
     "tags": [
       "佩拉古斯"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "阿爾戈人 (Argonites)"
   },
   {
@@ -7307,7 +7307,7 @@ const HEROES_DB = [
     "tags": [
       "西達克斯"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "黑暗精靈 (Dark Elves)"
   },
   {
@@ -7328,7 +7328,7 @@ const HEROES_DB = [
     "tags": [
       "弗蘭"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "森林守望者 (Sylvan Watchers)"
   },
   {
@@ -7349,7 +7349,7 @@ const HEROES_DB = [
     "tags": [
       "塔蓮娜"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "高等精靈 (High Elves)"
   },
   {
@@ -7365,7 +7365,7 @@ const HEROES_DB = [
     "tags": [
       "艾莉亞"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "阿爾戈人 (Argonites)"
   },
   {
@@ -7386,7 +7386,7 @@ const HEROES_DB = [
     "tags": [
       "霍古克"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "半獸人 (Orcs)"
   },
   {
@@ -7407,7 +7407,7 @@ const HEROES_DB = [
     "tags": [
       "桃樂絲"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -7426,7 +7426,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -7442,7 +7442,7 @@ const HEROES_DB = [
     "tags": [
       "歐文"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "森林守望者 (Sylvan Watchers)"
   },
   {
@@ -7458,7 +7458,7 @@ const HEROES_DB = [
     "tags": [
       "柯南"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -7479,7 +7479,7 @@ const HEROES_DB = [
     "tags": [
       "斯科札"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "蜥蜴人 (Lizardmen)"
   },
   {
@@ -7498,7 +7498,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "黑暗精靈 (Dark Elves)"
   },
   {
@@ -7517,7 +7517,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -7536,7 +7536,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -7555,7 +7555,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "半獸人 (Orcs)"
   },
   {
@@ -7574,7 +7574,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "高等精靈 (High Elves)"
   },
   {
@@ -7593,7 +7593,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "半獸人 (Orcs)"
   },
   {
@@ -7612,7 +7612,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -7631,7 +7631,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -7652,7 +7652,7 @@ const HEROES_DB = [
     "tags": [
       "古爾戈"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "食人魔部落 (Ogryn Tribes)"
   },
   {
@@ -7671,7 +7671,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "惡魔之子 (Demonspawn)"
   },
   {
@@ -7692,7 +7692,7 @@ const HEROES_DB = [
     "tags": [
       "聖誕老公公"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -7711,7 +7711,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "惡魔之子 (Demonspawn)"
   },
   {
@@ -7730,7 +7730,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -7749,7 +7749,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "高等精靈 (High Elves)"
   },
   {
@@ -7768,7 +7768,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -7789,7 +7789,7 @@ const HEROES_DB = [
     "tags": [
       "拉卡"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "半獸人 (Orcs)"
   },
   {
@@ -7808,7 +7808,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -7827,7 +7827,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "矮人 (Dwarves)"
   },
   {
@@ -7846,7 +7846,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "皮行者 (Skinwalkers)"
   },
   {
@@ -7865,7 +7865,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -7884,7 +7884,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -7905,7 +7905,7 @@ const HEROES_DB = [
     "tags": [
       "烏羅斯特"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -7926,7 +7926,7 @@ const HEROES_DB = [
     "tags": [
       "維喜思"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "黑暗精靈 (Dark Elves)"
   },
   {
@@ -7947,7 +7947,7 @@ const HEROES_DB = [
     "tags": [
       "烏爾蘇加"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -7961,7 +7961,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -7982,7 +7982,7 @@ const HEROES_DB = [
     "tags": [
       "雅卡爾"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -8003,7 +8003,7 @@ const HEROES_DB = [
     "tags": [
       "里鶴"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "影族 (Shadowkin)"
   },
   {
@@ -8024,7 +8024,7 @@ const HEROES_DB = [
     "tags": [
       "拉曼圖"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "蜥蜴人 (Lizardmen)"
   },
   {
@@ -8038,7 +8038,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "皮行者 (Skinwalkers)"
   },
   {
@@ -8057,7 +8057,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -8078,7 +8078,7 @@ const HEROES_DB = [
     "tags": [
       "雷歐瑞斯"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "皮行者 (Skinwalkers)"
   },
   {
@@ -8099,7 +8099,7 @@ const HEROES_DB = [
     "tags": [
       "弗拉德"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -8120,7 +8120,7 @@ const HEROES_DB = [
     "tags": [
       "康斯坦丁"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -8139,7 +8139,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "蜥蜴人 (Lizardmen)"
   },
   {
@@ -8153,7 +8153,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "影族 (Shadowkin)"
   },
   {
@@ -8172,7 +8172,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "影族 (Shadowkin)"
   },
   {
@@ -8193,7 +8193,7 @@ const HEROES_DB = [
     "tags": [
       "銀羅"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "影族 (Shadowkin)"
   },
   {
@@ -8212,7 +8212,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "森林守望者 (Sylvan Watchers)"
   },
   {
@@ -8228,7 +8228,7 @@ const HEROES_DB = [
     "tags": [
       "喬吉德"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -8247,7 +8247,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "黑暗精靈 (Dark Elves)"
   },
   {
@@ -8261,7 +8261,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "黑暗精靈 (Dark Elves)"
   },
   {
@@ -8275,7 +8275,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "半獸人 (Orcs)"
   },
   {
@@ -8294,7 +8294,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -8308,7 +8308,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "高等精靈 (High Elves)"
   },
   {
@@ -8329,7 +8329,7 @@ const HEROES_DB = [
     "tags": [
       "昆圖斯"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -8348,7 +8348,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "森林守望者 (Sylvan Watchers)"
   },
   {
@@ -8369,7 +8369,7 @@ const HEROES_DB = [
     "tags": [
       "格拉祖爾"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "食人魔部落 (Ogryn Tribes)"
   },
   {
@@ -8388,7 +8388,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -8409,7 +8409,7 @@ const HEROES_DB = [
     "tags": [
       "艾米克"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "森林守望者 (Sylvan Watchers)"
   },
   {
@@ -8428,7 +8428,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "蜥蜴人 (Lizardmen)"
   },
   {
@@ -8449,7 +8449,7 @@ const HEROES_DB = [
     "tags": [
       "托格隆"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "食人魔部落 (Ogryn Tribes)"
   },
   {
@@ -8470,7 +8470,7 @@ const HEROES_DB = [
     "tags": [
       "維特里烏斯"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -8491,7 +8491,7 @@ const HEROES_DB = [
     "tags": [
       "舒貞"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "影族 (Shadowkin)"
   },
   {
@@ -8512,7 +8512,7 @@ const HEROES_DB = [
     "tags": [
       "貝勒塔"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "食人魔部落 (Ogryn Tribes)"
   },
   {
@@ -8533,7 +8533,7 @@ const HEROES_DB = [
     "tags": [
       "卡里隆"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -8547,7 +8547,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "黑暗精靈 (Dark Elves)"
   },
   {
@@ -8563,7 +8563,7 @@ const HEROES_DB = [
     "tags": [
       "納爾塞斯"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -8584,7 +8584,7 @@ const HEROES_DB = [
     "tags": [
       "森娜"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "矮人 (Dwarves)"
   },
   {
@@ -8605,7 +8605,7 @@ const HEROES_DB = [
     "tags": [
       "伊森薩"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "森林守望者 (Sylvan Watchers)"
   },
   {
@@ -8626,7 +8626,7 @@ const HEROES_DB = [
     "tags": [
       "迪亞曼特"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "食人魔部落 (Ogryn Tribes)"
   },
   {
@@ -8642,7 +8642,7 @@ const HEROES_DB = [
     "tags": [
       "拉馬蘇"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "惡魔之子 (Demonspawn)"
   },
   {
@@ -8663,7 +8663,7 @@ const HEROES_DB = [
     "tags": [
       "奧丁"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -8684,7 +8684,7 @@ const HEROES_DB = [
     "tags": [
       "家康"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "影族 (Shadowkin)"
   },
   {
@@ -8700,7 +8700,7 @@ const HEROES_DB = [
     "tags": [
       "阿諾恩"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "矮人 (Dwarves)"
   },
   {
@@ -8721,7 +8721,7 @@ const HEROES_DB = [
     "tags": [
       "菲迪"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "蜥蜴人 (Lizardmen)"
   },
   {
@@ -8743,7 +8743,7 @@ const HEROES_DB = [
       "諾艾爾",
       "聖誕老婆婆"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -8762,7 +8762,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -8783,7 +8783,7 @@ const HEROES_DB = [
     "tags": [
       "查爾科"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "惡魔之子 (Demonspawn)"
   },
   {
@@ -8804,7 +8804,7 @@ const HEROES_DB = [
     "tags": [
       "考恩"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "半獸人 (Orcs)"
   },
   {
@@ -8825,7 +8825,7 @@ const HEROES_DB = [
     "tags": [
       "阿拉西婭"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "森林守望者 (Sylvan Watchers)"
   },
   {
@@ -8846,7 +8846,7 @@ const HEROES_DB = [
     "tags": [
       "尼亞姆赫"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "森林守望者 (Sylvan Watchers)"
   },
   {
@@ -8868,7 +8868,7 @@ const HEROES_DB = [
       "提圖斯",
       "黑羽"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -8889,7 +8889,7 @@ const HEROES_DB = [
     "tags": [
       "李奧"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "影族 (Shadowkin)"
   },
   {
@@ -8908,7 +8908,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "影族 (Shadowkin)"
   },
   {
@@ -8929,7 +8929,7 @@ const HEROES_DB = [
     "tags": [
       "克拉扎格"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "食人魔部落 (Ogryn Tribes)"
   },
   {
@@ -8950,7 +8950,7 @@ const HEROES_DB = [
     "tags": [
       "奧古斯丁"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -8966,7 +8966,7 @@ const HEROES_DB = [
     "tags": [
       "加斯帕德"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -8987,7 +8987,7 @@ const HEROES_DB = [
     "tags": [
       "蓋魯特"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "半獸人 (Orcs)"
   },
   {
@@ -9008,7 +9008,7 @@ const HEROES_DB = [
     "tags": [
       "西西莉亞"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -9027,7 +9027,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -9048,7 +9048,7 @@ const HEROES_DB = [
     "tags": [
       "索拉納"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "高等精靈 (High Elves)"
   },
   {
@@ -9069,7 +9069,7 @@ const HEROES_DB = [
     "tags": [
       "赫卡頓"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "阿爾戈人 (Argonites)"
   },
   {
@@ -9090,7 +9090,7 @@ const HEROES_DB = [
     "tags": [
       "泰克提翁"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "阿爾戈人 (Argonites)"
   },
   {
@@ -9111,7 +9111,7 @@ const HEROES_DB = [
     "tags": [
       "蕾雅"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "森林守望者 (Sylvan Watchers)"
   },
   {
@@ -9127,7 +9127,7 @@ const HEROES_DB = [
     "tags": [
       "塞倫迪爾"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "高等精靈 (High Elves)"
   },
   {
@@ -9148,7 +9148,7 @@ const HEROES_DB = [
     "tags": [
       "奧茲爾達"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "黑暗精靈 (Dark Elves)"
   },
   {
@@ -9169,7 +9169,7 @@ const HEROES_DB = [
     "tags": [
       "美代子"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "影族 (Shadowkin)"
   },
   {
@@ -9190,7 +9190,7 @@ const HEROES_DB = [
     "tags": [
       "塔爾塔羅斯"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "阿爾戈人 (Argonites)"
   },
   {
@@ -9209,7 +9209,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -9228,7 +9228,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "高等精靈 (High Elves)"
   },
   {
@@ -9247,7 +9247,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -9266,7 +9266,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "惡魔之子 (Demonspawn)"
   },
   {
@@ -9285,7 +9285,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "蜥蜴人 (Lizardmen)"
   },
   {
@@ -9299,7 +9299,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "食人魔部落 (Ogryn Tribes)"
   },
   {
@@ -9318,7 +9318,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -9337,7 +9337,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -9356,7 +9356,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -9375,7 +9375,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -9394,7 +9394,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "皮行者 (Skinwalkers)"
   },
   {
@@ -9413,7 +9413,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -9432,7 +9432,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "皮行者 (Skinwalkers)"
   },
   {
@@ -9451,7 +9451,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -9470,7 +9470,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "蜥蜴人 (Lizardmen)"
   },
   {
@@ -9489,7 +9489,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -9503,7 +9503,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -9522,7 +9522,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -9541,7 +9541,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -9560,7 +9560,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -9574,7 +9574,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -9588,7 +9588,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -9607,7 +9607,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "黑暗精靈 (Dark Elves)"
   },
   {
@@ -9621,7 +9621,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "惡魔之子 (Demonspawn)"
   },
   {
@@ -9640,7 +9640,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -9659,7 +9659,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -9673,7 +9673,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "矮人 (Dwarves)"
   },
   {
@@ -9692,7 +9692,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -9706,7 +9706,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "半獸人 (Orcs)"
   },
   {
@@ -9720,7 +9720,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -9734,7 +9734,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -9753,7 +9753,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -9772,7 +9772,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "惡魔之子 (Demonspawn)"
   },
   {
@@ -9786,7 +9786,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "黑暗精靈 (Dark Elves)"
   },
   {
@@ -9807,7 +9807,7 @@ const HEROES_DB = [
     "tags": [
       "格哈德"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -9821,7 +9821,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -9837,7 +9837,7 @@ const HEROES_DB = [
     "tags": [
       "克洛德"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "食人魔部落 (Ogryn Tribes)"
   },
   {
@@ -9858,7 +9858,7 @@ const HEROES_DB = [
     "tags": [
       "杜克"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "半獸人 (Orcs)"
   },
   {
@@ -9877,7 +9877,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -9893,7 +9893,7 @@ const HEROES_DB = [
     "tags": [
       "喬格"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "半獸人 (Orcs)"
   },
   {
@@ -9914,7 +9914,7 @@ const HEROES_DB = [
     "tags": [
       "唐羅"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "影族 (Shadowkin)"
   },
   {
@@ -9933,7 +9933,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "影族 (Shadowkin)"
   },
   {
@@ -9952,7 +9952,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "影族 (Shadowkin)"
   },
   {
@@ -9971,7 +9971,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "食人魔部落 (Ogryn Tribes)"
   },
   {
@@ -9992,7 +9992,7 @@ const HEROES_DB = [
     "tags": [
       "法薩拉斯"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -10011,7 +10011,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "蜥蜴人 (Lizardmen)"
   },
   {
@@ -10025,7 +10025,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "黑暗精靈 (Dark Elves)"
   },
   {
@@ -10044,7 +10044,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "黑暗精靈 (Dark Elves)"
   },
   {
@@ -10063,7 +10063,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "矮人 (Dwarves)"
   },
   {
@@ -10077,7 +10077,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "皮行者 (Skinwalkers)"
   },
   {
@@ -10091,7 +10091,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -10105,7 +10105,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "影族 (Shadowkin)"
   },
   {
@@ -10124,7 +10124,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "惡魔之子 (Demonspawn)"
   },
   {
@@ -10143,7 +10143,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "惡魔之子 (Demonspawn)"
   },
   {
@@ -10162,7 +10162,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "影族 (Shadowkin)"
   },
   {
@@ -10176,7 +10176,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "矮人 (Dwarves)"
   },
   {
@@ -10192,7 +10192,7 @@ const HEROES_DB = [
     "tags": [
       "洛恩"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "食人魔部落 (Ogryn Tribes)"
   },
   {
@@ -10211,7 +10211,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "高等精靈 (High Elves)"
   },
   {
@@ -10230,7 +10230,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "半獸人 (Orcs)"
   },
   {
@@ -10251,7 +10251,7 @@ const HEROES_DB = [
     "tags": [
       "科馬克"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "森林守望者 (Sylvan Watchers)"
   },
   {
@@ -10265,7 +10265,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -10284,7 +10284,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "高等精靈 (High Elves)"
   },
   {
@@ -10300,7 +10300,7 @@ const HEROES_DB = [
     "tags": [
       "凱蘭"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "森林守望者 (Sylvan Watchers)"
   },
   {
@@ -10314,7 +10314,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "半獸人 (Orcs)"
   },
   {
@@ -10328,7 +10328,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "森林守望者 (Sylvan Watchers)"
   },
   {
@@ -10344,7 +10344,7 @@ const HEROES_DB = [
     "tags": [
       "克里奧丹"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "森林守望者 (Sylvan Watchers)"
   },
   {
@@ -10360,7 +10360,7 @@ const HEROES_DB = [
     "tags": [
       "西格尼"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -10381,7 +10381,7 @@ const HEROES_DB = [
     "tags": [
       "格納羅克斯"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "皮行者 (Skinwalkers)"
   },
   {
@@ -10402,7 +10402,7 @@ const HEROES_DB = [
     "tags": [
       "加拉波"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "蜥蜴人 (Lizardmen)"
   },
   {
@@ -10423,7 +10423,7 @@ const HEROES_DB = [
     "tags": [
       "瑪達克"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "矮人 (Dwarves)"
   },
   {
@@ -10444,7 +10444,7 @@ const HEROES_DB = [
     "tags": [
       "德克西科斯"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "阿爾戈人 (Argonites)"
   },
   {
@@ -10463,7 +10463,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "高等精靈 (High Elves)"
   },
   {
@@ -10477,7 +10477,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -10496,7 +10496,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -10515,7 +10515,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "黑暗精靈 (Dark Elves)"
   },
   {
@@ -10534,7 +10534,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "半獸人 (Orcs)"
   },
   {
@@ -10553,7 +10553,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "食人魔部落 (Ogryn Tribes)"
   },
   {
@@ -10572,7 +10572,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "食人魔部落 (Ogryn Tribes)"
   },
   {
@@ -10591,7 +10591,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "惡魔之子 (Demonspawn)"
   },
   {
@@ -10612,7 +10612,7 @@ const HEROES_DB = [
     "tags": [
       "剝皮者"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -10631,7 +10631,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -10645,7 +10645,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "惡魔之子 (Demonspawn)"
   },
   {
@@ -10664,7 +10664,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "惡魔之子 (Demonspawn)"
   },
   {
@@ -10683,7 +10683,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "高等精靈 (High Elves)"
   },
   {
@@ -10702,7 +10702,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "半獸人 (Orcs)"
   },
   {
@@ -10721,7 +10721,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -10740,7 +10740,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -10759,7 +10759,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "半獸人 (Orcs)"
   },
   {
@@ -10773,7 +10773,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "半獸人 (Orcs)"
   },
   {
@@ -10792,7 +10792,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -10806,7 +10806,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "惡魔之子 (Demonspawn)"
   },
   {
@@ -10825,7 +10825,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "半獸人 (Orcs)"
   },
   {
@@ -10844,7 +10844,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "皮行者 (Skinwalkers)"
   },
   {
@@ -10863,7 +10863,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -10882,7 +10882,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -10896,7 +10896,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "蜥蜴人 (Lizardmen)"
   },
   {
@@ -10910,7 +10910,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "皮行者 (Skinwalkers)"
   },
   {
@@ -10929,7 +10929,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -10943,7 +10943,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -10962,7 +10962,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -10976,7 +10976,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -10995,7 +10995,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -11014,7 +11014,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "皮行者 (Skinwalkers)"
   },
   {
@@ -11028,7 +11028,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -11042,7 +11042,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -11061,7 +11061,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -11080,7 +11080,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -11099,7 +11099,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -11118,7 +11118,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "皮行者 (Skinwalkers)"
   },
   {
@@ -11132,7 +11132,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -11146,7 +11146,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -11165,7 +11165,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "矮人 (Dwarves)"
   },
   {
@@ -11179,7 +11179,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -11198,7 +11198,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "皮行者 (Skinwalkers)"
   },
   {
@@ -11212,7 +11212,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "皮行者 (Skinwalkers)"
   },
   {
@@ -11231,7 +11231,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "蜥蜴人 (Lizardmen)"
   },
   {
@@ -11250,7 +11250,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "黑暗精靈 (Dark Elves)"
   },
   {
@@ -11269,7 +11269,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "影族 (Shadowkin)"
   },
   {
@@ -11288,7 +11288,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -11307,7 +11307,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "黑暗精靈 (Dark Elves)"
   },
   {
@@ -11328,7 +11328,7 @@ const HEROES_DB = [
     "tags": [
       "泰尼克斯"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "惡魔之子 (Demonspawn)"
   },
   {
@@ -11342,7 +11342,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -11361,7 +11361,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -11382,7 +11382,7 @@ const HEROES_DB = [
     "tags": [
       "格倫奇"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "食人魔部落 (Ogryn Tribes)"
   },
   {
@@ -11401,7 +11401,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "惡魔之子 (Demonspawn)"
   },
   {
@@ -11415,7 +11415,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "食人魔部落 (Ogryn Tribes)"
   },
   {
@@ -11429,7 +11429,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "影族 (Shadowkin)"
   },
   {
@@ -11443,7 +11443,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "影族 (Shadowkin)"
   },
   {
@@ -11462,7 +11462,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "影族 (Shadowkin)"
   },
   {
@@ -11483,7 +11483,7 @@ const HEROES_DB = [
     "tags": [
       "霍夫雷斯"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "皮行者 (Skinwalkers)"
   },
   {
@@ -11497,7 +11497,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -11511,7 +11511,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -11530,7 +11530,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "蜥蜴人 (Lizardmen)"
   },
   {
@@ -11544,7 +11544,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "影族 (Shadowkin)"
   },
   {
@@ -11565,7 +11565,7 @@ const HEROES_DB = [
     "tags": [
       "古魯庫斯"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "食人魔部落 (Ogryn Tribes)"
   },
   {
@@ -11579,7 +11579,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -11598,7 +11598,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -11617,7 +11617,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "黑暗精靈 (Dark Elves)"
   },
   {
@@ -11633,7 +11633,7 @@ const HEROES_DB = [
     "tags": [
       "澤一"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "蜥蜴人 (Lizardmen)"
   },
   {
@@ -11647,7 +11647,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "黑暗精靈 (Dark Elves)"
   },
   {
@@ -11666,7 +11666,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "影族 (Shadowkin)"
   },
   {
@@ -11685,7 +11685,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -11704,7 +11704,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "影族 (Shadowkin)"
   },
   {
@@ -11725,7 +11725,7 @@ const HEROES_DB = [
     "tags": [
       "杜爾丹"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "森林守望者 (Sylvan Watchers)"
   },
   {
@@ -11746,7 +11746,7 @@ const HEROES_DB = [
     "tags": [
       "戴提"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "森林守望者 (Sylvan Watchers)"
   },
   {
@@ -11760,7 +11760,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "高等精靈 (High Elves)"
   },
   {
@@ -11774,7 +11774,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "高等精靈 (High Elves)"
   },
   {
@@ -11795,7 +11795,7 @@ const HEROES_DB = [
     "tags": [
       "伊斯貝爾"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "矮人 (Dwarves)"
   },
   {
@@ -11816,7 +11816,7 @@ const HEROES_DB = [
     "tags": [
       "潘恩"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "森林守望者 (Sylvan Watchers)"
   },
   {
@@ -11832,7 +11832,7 @@ const HEROES_DB = [
     "tags": [
       "尼爾多"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "高等精靈 (High Elves)"
   },
   {
@@ -11853,7 +11853,7 @@ const HEROES_DB = [
     "tags": [
       "阿維德"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "森林守望者 (Sylvan Watchers)"
   },
   {
@@ -11874,7 +11874,7 @@ const HEROES_DB = [
     "tags": [
       "希爾達"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "矮人 (Dwarves)"
   },
   {
@@ -11895,7 +11895,7 @@ const HEROES_DB = [
     "tags": [
       "桑蒂"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "阿爾戈人 (Argonites)"
   },
   {
@@ -11914,7 +11914,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "高等精靈 (High Elves)"
   },
   {
@@ -11933,7 +11933,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "高等精靈 (High Elves)"
   },
   {
@@ -11947,7 +11947,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "黑暗精靈 (Dark Elves)"
   },
   {
@@ -11966,7 +11966,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -11985,7 +11985,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "黑暗精靈 (Dark Elves)"
   },
   {
@@ -12004,7 +12004,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -12023,7 +12023,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "黑暗精靈 (Dark Elves)"
   },
   {
@@ -12042,7 +12042,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "半獸人 (Orcs)"
   },
   {
@@ -12061,7 +12061,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "蜥蜴人 (Lizardmen)"
   },
   {
@@ -12080,7 +12080,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -12099,7 +12099,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -12118,7 +12118,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "半獸人 (Orcs)"
   },
   {
@@ -12137,7 +12137,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "皮行者 (Skinwalkers)"
   },
   {
@@ -12151,7 +12151,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -12170,7 +12170,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "惡魔之子 (Demonspawn)"
   },
   {
@@ -12189,7 +12189,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "食人魔部落 (Ogryn Tribes)"
   },
   {
@@ -12208,7 +12208,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -12227,7 +12227,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "黑暗精靈 (Dark Elves)"
   },
   {
@@ -12246,7 +12246,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "高等精靈 (High Elves)"
   },
   {
@@ -12265,7 +12265,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "食人魔部落 (Ogryn Tribes)"
   },
   {
@@ -12284,7 +12284,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "蜥蜴人 (Lizardmen)"
   },
   {
@@ -12298,7 +12298,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "食人魔部落 (Ogryn Tribes)"
   },
   {
@@ -12312,7 +12312,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -12331,7 +12331,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -12350,7 +12350,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -12369,7 +12369,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "半獸人 (Orcs)"
   },
   {
@@ -12383,7 +12383,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -12402,7 +12402,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "矮人 (Dwarves)"
   },
   {
@@ -12416,7 +12416,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -12435,7 +12435,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "黑暗精靈 (Dark Elves)"
   },
   {
@@ -12454,7 +12454,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -12468,7 +12468,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "蜥蜴人 (Lizardmen)"
   },
   {
@@ -12487,7 +12487,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -12506,7 +12506,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "食人魔部落 (Ogryn Tribes)"
   },
   {
@@ -12520,7 +12520,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -12541,7 +12541,7 @@ const HEROES_DB = [
     "tags": [
       "梅爾加"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "矮人 (Dwarves)"
   },
   {
@@ -12560,7 +12560,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -12581,7 +12581,7 @@ const HEROES_DB = [
     "tags": [
       "羅德里克"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -12597,7 +12597,7 @@ const HEROES_DB = [
     "tags": [
       "富德波"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "矮人 (Dwarves)"
   },
   {
@@ -12611,7 +12611,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -12625,7 +12625,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "惡魔之子 (Demonspawn)"
   },
   {
@@ -12644,7 +12644,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -12658,7 +12658,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "影族 (Shadowkin)"
   },
   {
@@ -12679,7 +12679,7 @@ const HEROES_DB = [
     "tags": [
       "吉斯卡德"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -12700,7 +12700,7 @@ const HEROES_DB = [
     "tags": [
       "戈洛斯"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "惡魔之子 (Demonspawn)"
   },
   {
@@ -12714,7 +12714,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "影族 (Shadowkin)"
   },
   {
@@ -12733,7 +12733,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "惡魔之子 (Demonspawn)"
   },
   {
@@ -12752,7 +12752,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "影族 (Shadowkin)"
   },
   {
@@ -12773,7 +12773,7 @@ const HEROES_DB = [
     "tags": [
       "杜爾"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "惡魔之子 (Demonspawn)"
   },
   {
@@ -12792,7 +12792,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "惡魔之子 (Demonspawn)"
   },
   {
@@ -12806,7 +12806,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "影族 (Shadowkin)"
   },
   {
@@ -12825,7 +12825,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -12839,7 +12839,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "影族 (Shadowkin)"
   },
   {
@@ -12858,7 +12858,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "黑暗精靈 (Dark Elves)"
   },
   {
@@ -12877,7 +12877,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -12896,7 +12896,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "半獸人 (Orcs)"
   },
   {
@@ -12910,7 +12910,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -12929,7 +12929,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -12948,7 +12948,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -12964,7 +12964,7 @@ const HEROES_DB = [
     "tags": [
       "奧恩"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "森林守望者 (Sylvan Watchers)"
   },
   {
@@ -12978,7 +12978,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -12997,7 +12997,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "森林守望者 (Sylvan Watchers)"
   },
   {
@@ -13013,7 +13013,7 @@ const HEROES_DB = [
     "tags": [
       "莫拉格"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "矮人 (Dwarves)"
   },
   {
@@ -13027,7 +13027,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "半獸人 (Orcs)"
   },
   {
@@ -13043,7 +13043,7 @@ const HEROES_DB = [
     "tags": [
       "恩達"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "森林守望者 (Sylvan Watchers)"
   },
   {
@@ -13064,7 +13064,7 @@ const HEROES_DB = [
     "tags": [
       "維倫農"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "森林守望者 (Sylvan Watchers)"
   },
   {
@@ -13083,7 +13083,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "蜥蜴人 (Lizardmen)"
   },
   {
@@ -13097,7 +13097,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "食人魔部落 (Ogryn Tribes)"
   },
   {
@@ -13118,7 +13118,7 @@ const HEROES_DB = [
     "tags": [
       "馬爾基斯"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -13134,7 +13134,7 @@ const HEROES_DB = [
     "tags": [
       "博沃斯"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "皮行者 (Skinwalkers)"
   },
   {
@@ -13155,7 +13155,7 @@ const HEROES_DB = [
     "tags": [
       "博夫"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "皮行者 (Skinwalkers)"
   },
   {
@@ -13171,7 +13171,7 @@ const HEROES_DB = [
     "tags": [
       "加拉蒂亞"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "阿爾戈人 (Argonites)"
   },
   {
@@ -13192,7 +13192,7 @@ const HEROES_DB = [
     "tags": [
       "提斯柏"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "阿爾戈人 (Argonites)"
   },
   {
@@ -13206,7 +13206,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "高等精靈 (High Elves)"
   },
   {
@@ -13225,7 +13225,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "高等精靈 (High Elves)"
   },
   {
@@ -13244,7 +13244,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -13263,7 +13263,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -13277,7 +13277,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "黑暗精靈 (Dark Elves)"
   },
   {
@@ -13296,7 +13296,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "蜥蜴人 (Lizardmen)"
   },
   {
@@ -13315,7 +13315,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -13334,7 +13334,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "半獸人 (Orcs)"
   },
   {
@@ -13353,7 +13353,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -13372,7 +13372,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "高等精靈 (High Elves)"
   },
   {
@@ -13391,7 +13391,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "黑暗精靈 (Dark Elves)"
   },
   {
@@ -13405,7 +13405,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -13419,7 +13419,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "惡魔之子 (Demonspawn)"
   },
   {
@@ -13438,7 +13438,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -13452,7 +13452,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -13471,7 +13471,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "皮行者 (Skinwalkers)"
   },
   {
@@ -13490,7 +13490,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "食人魔部落 (Ogryn Tribes)"
   },
   {
@@ -13509,7 +13509,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -13523,7 +13523,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "惡魔之子 (Demonspawn)"
   },
   {
@@ -13544,7 +13544,7 @@ const HEROES_DB = [
     "tags": [
       "哈爾肯"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -13560,7 +13560,7 @@ const HEROES_DB = [
     "tags": [
       "蘇崴"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -13581,7 +13581,7 @@ const HEROES_DB = [
     "tags": [
       "符文守護者達斯達克"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "矮人 (Dwarves)"
   },
   {
@@ -13600,7 +13600,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "矮人 (Dwarves)"
   },
   {
@@ -13619,7 +13619,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "矮人 (Dwarves)"
   },
   {
@@ -13638,7 +13638,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -13657,7 +13657,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -13671,7 +13671,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "黑暗精靈 (Dark Elves)"
   },
   {
@@ -13690,7 +13690,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -13704,7 +13704,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "食人魔部落 (Ogryn Tribes)"
   },
   {
@@ -13723,7 +13723,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "半獸人 (Orcs)"
   },
   {
@@ -13742,7 +13742,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "矮人 (Dwarves)"
   },
   {
@@ -13761,7 +13761,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "食人魔部落 (Ogryn Tribes)"
   },
   {
@@ -13782,7 +13782,7 @@ const HEROES_DB = [
     "tags": [
       "烏薩拉"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -13801,7 +13801,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "影族 (Shadowkin)"
   },
   {
@@ -13822,7 +13822,7 @@ const HEROES_DB = [
     "tags": [
       "辛默思"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "惡魔之子 (Demonspawn)"
   },
   {
@@ -13843,7 +13843,7 @@ const HEROES_DB = [
     "tags": [
       "元墓"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "影族 (Shadowkin)"
   },
   {
@@ -13862,7 +13862,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "影族 (Shadowkin)"
   },
   {
@@ -13881,7 +13881,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "蜥蜴人 (Lizardmen)"
   },
   {
@@ -13897,7 +13897,7 @@ const HEROES_DB = [
     "tags": [
       "托爾夫"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "半獸人 (Orcs)"
   },
   {
@@ -13916,7 +13916,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "食人魔部落 (Ogryn Tribes)"
   },
   {
@@ -13930,7 +13930,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "半獸人 (Orcs)"
   },
   {
@@ -13944,7 +13944,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "高等精靈 (High Elves)"
   },
   {
@@ -13960,7 +13960,7 @@ const HEROES_DB = [
     "tags": [
       "尼雅"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "森林守望者 (Sylvan Watchers)"
   },
   {
@@ -13979,7 +13979,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "皮行者 (Skinwalkers)"
   },
   {
@@ -13995,7 +13995,7 @@ const HEROES_DB = [
     "tags": [
       "狼人"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "皮行者 (Skinwalkers)"
   },
   {
@@ -14016,7 +14016,7 @@ const HEROES_DB = [
     "tags": [
       "埃特倫"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "高等精靈 (High Elves)"
   },
   {
@@ -14037,7 +14037,7 @@ const HEROES_DB = [
     "tags": [
       "弗倫茲"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "皮行者 (Skinwalkers)"
   },
   {
@@ -14053,7 +14053,7 @@ const HEROES_DB = [
     "tags": [
       "艾拉"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "森林守望者 (Sylvan Watchers)"
   },
   {
@@ -14074,7 +14074,7 @@ const HEROES_DB = [
     "tags": [
       "奧斯特克斯"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -14090,7 +14090,7 @@ const HEROES_DB = [
     "tags": [
       "卡夫魯"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -14111,7 +14111,7 @@ const HEROES_DB = [
     "tags": [
       "斯利克斯"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "蜥蜴人 (Lizardmen)"
   },
   {
@@ -14127,7 +14127,7 @@ const HEROES_DB = [
     "tags": [
       "戴安娜"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "森林守望者 (Sylvan Watchers)"
   },
   {
@@ -14148,7 +14148,7 @@ const HEROES_DB = [
     "tags": [
       "維斯特麗"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "森林守望者 (Sylvan Watchers)"
   },
   {
@@ -14169,7 +14169,7 @@ const HEROES_DB = [
     "tags": [
       "薩比莎"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -14190,7 +14190,7 @@ const HEROES_DB = [
     "tags": [
       "辛德拉"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "高等精靈 (High Elves)"
   },
   {
@@ -14206,7 +14206,7 @@ const HEROES_DB = [
     "tags": [
       "尤贊"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "皮行者 (Skinwalkers)"
   },
   {
@@ -14227,7 +14227,7 @@ const HEROES_DB = [
     "tags": [
       "戈姆"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "皮行者 (Skinwalkers)"
   },
   {
@@ -14248,7 +14248,7 @@ const HEROES_DB = [
     "tags": [
       "荊棘"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "森林守望者 (Sylvan Watchers)"
   },
   {
@@ -14264,7 +14264,7 @@ const HEROES_DB = [
     "tags": [
       "納吉斯"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "阿爾戈人 (Argonites)"
   },
   {
@@ -14285,7 +14285,7 @@ const HEROES_DB = [
     "tags": [
       "安提戈涅"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "阿爾戈人 (Argonites)"
   },
   {
@@ -14306,7 +14306,7 @@ const HEROES_DB = [
     "tags": [
       "阿塔拉克"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "蜥蜴人 (Lizardmen)"
   },
   {
@@ -14325,7 +14325,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -14339,7 +14339,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -14358,7 +14358,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "黑暗精靈 (Dark Elves)"
   },
   {
@@ -14377,7 +14377,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "高等精靈 (High Elves)"
   },
   {
@@ -14396,7 +14396,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -14415,7 +14415,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -14436,7 +14436,7 @@ const HEROES_DB = [
     "tags": [
       "大鬍子格雷"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "皮行者 (Skinwalkers)"
   },
   {
@@ -14455,7 +14455,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "蜥蜴人 (Lizardmen)"
   },
   {
@@ -14469,7 +14469,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "食人魔部落 (Ogryn Tribes)"
   },
   {
@@ -14488,7 +14488,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "半獸人 (Orcs)"
   },
   {
@@ -14507,7 +14507,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "半獸人 (Orcs)"
   },
   {
@@ -14526,7 +14526,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "半獸人 (Orcs)"
   },
   {
@@ -14545,7 +14545,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "高等精靈 (High Elves)"
   },
   {
@@ -14564,7 +14564,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -14583,7 +14583,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -14602,7 +14602,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -14616,7 +14616,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "惡魔之子 (Demonspawn)"
   },
   {
@@ -14635,7 +14635,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "半獸人 (Orcs)"
   },
   {
@@ -14654,7 +14654,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -14673,7 +14673,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -14692,7 +14692,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -14711,7 +14711,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "蜥蜴人 (Lizardmen)"
   },
   {
@@ -14730,7 +14730,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "蜥蜴人 (Lizardmen)"
   },
   {
@@ -14749,7 +14749,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "食人魔部落 (Ogryn Tribes)"
   },
   {
@@ -14768,7 +14768,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "蜥蜴人 (Lizardmen)"
   },
   {
@@ -14787,7 +14787,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -14806,7 +14806,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "食人魔部落 (Ogryn Tribes)"
   },
   {
@@ -14820,7 +14820,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "惡魔之子 (Demonspawn)"
   },
   {
@@ -14839,7 +14839,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "高等精靈 (High Elves)"
   },
   {
@@ -14853,7 +14853,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -14872,7 +14872,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -14886,7 +14886,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -14907,7 +14907,7 @@ const HEROES_DB = [
     "tags": [
       "豬豬獸人"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "半獸人 (Orcs)"
   },
   {
@@ -14926,7 +14926,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "矮人 (Dwarves)"
   },
   {
@@ -14940,7 +14940,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "矮人 (Dwarves)"
   },
   {
@@ -14954,7 +14954,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "矮人 (Dwarves)"
   },
   {
@@ -14968,7 +14968,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -14987,7 +14987,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -15006,7 +15006,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -15020,7 +15020,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "矮人 (Dwarves)"
   },
   {
@@ -15039,7 +15039,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "皮行者 (Skinwalkers)"
   },
   {
@@ -15053,7 +15053,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -15067,7 +15067,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -15081,7 +15081,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "食人魔部落 (Ogryn Tribes)"
   },
   {
@@ -15095,7 +15095,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -15109,7 +15109,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "矮人 (Dwarves)"
   },
   {
@@ -15128,7 +15128,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "矮人 (Dwarves)"
   },
   {
@@ -15142,7 +15142,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "影族 (Shadowkin)"
   },
   {
@@ -15161,7 +15161,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "影族 (Shadowkin)"
   },
   {
@@ -15175,7 +15175,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "矮人 (Dwarves)"
   },
   {
@@ -15189,7 +15189,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -15203,7 +15203,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -15217,7 +15217,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -15233,7 +15233,7 @@ const HEROES_DB = [
     "tags": [
       "凱特"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "森林守望者 (Sylvan Watchers)"
   },
   {
@@ -15254,7 +15254,7 @@ const HEROES_DB = [
     "tags": [
       "佩特里菲婭"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "惡魔之子 (Demonspawn)"
   },
   {
@@ -15270,7 +15270,7 @@ const HEROES_DB = [
     "tags": [
       "科爾文"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "森林守望者 (Sylvan Watchers)"
   },
   {
@@ -15286,7 +15286,7 @@ const HEROES_DB = [
     "tags": [
       "達妮柯"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "影族 (Shadowkin)"
   },
   {
@@ -15302,7 +15302,7 @@ const HEROES_DB = [
     "tags": [
       "博恩"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "皮行者 (Skinwalkers)"
   },
   {
@@ -15321,7 +15321,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "阿爾戈人 (Argonites)"
   },
   {
@@ -15340,7 +15340,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "黑暗精靈 (Dark Elves)"
   },
   {
@@ -15359,7 +15359,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -15378,7 +15378,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -15397,7 +15397,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "食人魔部落 (Ogryn Tribes)"
   },
   {
@@ -15416,7 +15416,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "半獸人 (Orcs)"
   },
   {
@@ -15430,7 +15430,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -15444,7 +15444,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -15463,7 +15463,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "蜥蜴人 (Lizardmen)"
   },
   {
@@ -15482,7 +15482,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "蜥蜴人 (Lizardmen)"
   },
   {
@@ -15501,7 +15501,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "蜥蜴人 (Lizardmen)"
   },
   {
@@ -15520,7 +15520,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -15539,7 +15539,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "半獸人 (Orcs)"
   },
   {
@@ -15553,7 +15553,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "皮行者 (Skinwalkers)"
   },
   {
@@ -15567,7 +15567,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "惡魔之子 (Demonspawn)"
   },
   {
@@ -15586,7 +15586,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -15600,7 +15600,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -15619,7 +15619,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -15638,7 +15638,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -15652,7 +15652,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -15671,7 +15671,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -15685,7 +15685,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -15704,7 +15704,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -15723,7 +15723,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -15742,7 +15742,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "高等精靈 (High Elves)"
   },
   {
@@ -15756,7 +15756,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "半獸人 (Orcs)"
   },
   {
@@ -15775,7 +15775,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "黑暗精靈 (Dark Elves)"
   },
   {
@@ -15794,7 +15794,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -15808,7 +15808,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "食人魔部落 (Ogryn Tribes)"
   },
   {
@@ -15827,7 +15827,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "食人魔部落 (Ogryn Tribes)"
   },
   {
@@ -15846,7 +15846,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "矮人 (Dwarves)"
   },
   {
@@ -15865,7 +15865,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "矮人 (Dwarves)"
   },
   {
@@ -15879,7 +15879,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "半獸人 (Orcs)"
   },
   {
@@ -15893,7 +15893,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "矮人 (Dwarves)"
   },
   {
@@ -15912,7 +15912,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "高等精靈 (High Elves)"
   },
   {
@@ -15931,7 +15931,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "矮人 (Dwarves)"
   },
   {
@@ -15947,7 +15947,7 @@ const HEROES_DB = [
     "tags": [
       "逐日聖使"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -15961,7 +15961,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -15977,7 +15977,7 @@ const HEROES_DB = [
     "tags": [
       "執法領主"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -15996,7 +15996,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "矮人 (Dwarves)"
   },
   {
@@ -16010,7 +16010,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "影族 (Shadowkin)"
   },
   {
@@ -16024,7 +16024,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "影族 (Shadowkin)"
   },
   {
@@ -16038,7 +16038,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "食人魔部落 (Ogryn Tribes)"
   },
   {
@@ -16052,7 +16052,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "影族 (Shadowkin)"
   },
   {
@@ -16066,7 +16066,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "黑暗精靈 (Dark Elves)"
   },
   {
@@ -16080,7 +16080,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -16096,7 +16096,7 @@ const HEROES_DB = [
     "tags": [
       "侯爵"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "森林守望者 (Sylvan Watchers)"
   },
   {
@@ -16112,7 +16112,7 @@ const HEROES_DB = [
     "tags": [
       "里亞布"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "森林守望者 (Sylvan Watchers)"
   },
   {
@@ -16128,7 +16128,7 @@ const HEROES_DB = [
     "tags": [
       "托洛格"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "皮行者 (Skinwalkers)"
   },
   {
@@ -16144,7 +16144,7 @@ const HEROES_DB = [
     "tags": [
       "弗蘭南"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "森林守望者 (Sylvan Watchers)"
   },
   {
@@ -16165,7 +16165,7 @@ const HEROES_DB = [
     "tags": [
       "佩加森"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "阿爾戈人 (Argonites)"
   },
   {
@@ -16184,7 +16184,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "高等精靈 (High Elves)"
   },
   {
@@ -16203,7 +16203,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -16222,7 +16222,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "半獸人 (Orcs)"
   },
   {
@@ -16241,7 +16241,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -16260,7 +16260,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "黑暗精靈 (Dark Elves)"
   },
   {
@@ -16274,7 +16274,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "食人魔部落 (Ogryn Tribes)"
   },
   {
@@ -16288,7 +16288,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -16307,7 +16307,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -16321,7 +16321,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -16342,7 +16342,7 @@ const HEROES_DB = [
     "tags": [
       "黑暗護衛"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -16361,7 +16361,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "皮行者 (Skinwalkers)"
   },
   {
@@ -16380,7 +16380,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "蜥蜴人 (Lizardmen)"
   },
   {
@@ -16399,7 +16399,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "惡魔之子 (Demonspawn)"
   },
   {
@@ -16413,7 +16413,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "食人魔部落 (Ogryn Tribes)"
   },
   {
@@ -16427,7 +16427,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -16446,7 +16446,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "皮行者 (Skinwalkers)"
   },
   {
@@ -16465,7 +16465,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "黑暗精靈 (Dark Elves)"
   },
   {
@@ -16479,7 +16479,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -16493,7 +16493,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -16507,7 +16507,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -16521,7 +16521,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -16540,7 +16540,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "蜥蜴人 (Lizardmen)"
   },
   {
@@ -16559,7 +16559,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "蜥蜴人 (Lizardmen)"
   },
   {
@@ -16578,7 +16578,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "食人魔部落 (Ogryn Tribes)"
   },
   {
@@ -16592,7 +16592,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "半獸人 (Orcs)"
   },
   {
@@ -16606,7 +16606,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -16625,7 +16625,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "皮行者 (Skinwalkers)"
   },
   {
@@ -16644,7 +16644,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "黑暗精靈 (Dark Elves)"
   },
   {
@@ -16663,7 +16663,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "惡魔之子 (Demonspawn)"
   },
   {
@@ -16682,7 +16682,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -16701,7 +16701,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -16715,7 +16715,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -16729,7 +16729,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "矮人 (Dwarves)"
   },
   {
@@ -16743,7 +16743,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "矮人 (Dwarves)"
   },
   {
@@ -16762,7 +16762,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -16781,7 +16781,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -16800,7 +16800,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -16814,7 +16814,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "矮人 (Dwarves)"
   },
   {
@@ -16828,7 +16828,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "高等精靈 (High Elves)"
   },
   {
@@ -16849,7 +16849,7 @@ const HEROES_DB = [
     "tags": [
       "格洛里爾"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "矮人 (Dwarves)"
   },
   {
@@ -16863,7 +16863,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "半獸人 (Orcs)"
   },
   {
@@ -16877,7 +16877,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -16891,7 +16891,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -16905,7 +16905,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -16924,7 +16924,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "惡魔之子 (Demonspawn)"
   },
   {
@@ -16943,7 +16943,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "影族 (Shadowkin)"
   },
   {
@@ -16962,7 +16962,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "影族 (Shadowkin)"
   },
   {
@@ -16976,7 +16976,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "惡魔之子 (Demonspawn)"
   },
   {
@@ -16995,7 +16995,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "惡魔之子 (Demonspawn)"
   },
   {
@@ -17009,7 +17009,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "高等精靈 (High Elves)"
   },
   {
@@ -17023,7 +17023,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "皮行者 (Skinwalkers)"
   },
   {
@@ -17042,7 +17042,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -17058,7 +17058,7 @@ const HEROES_DB = [
     "tags": [
       "蒂拉克"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "森林守望者 (Sylvan Watchers)"
   },
   {
@@ -17079,7 +17079,7 @@ const HEROES_DB = [
     "tags": [
       "托魯克斯"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -17100,7 +17100,7 @@ const HEROES_DB = [
     "tags": [
       "英吉德"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "森林守望者 (Sylvan Watchers)"
   },
   {
@@ -17121,7 +17121,7 @@ const HEROES_DB = [
     "tags": [
       "潛行者"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "阿爾戈人 (Argonites)"
   },
   {
@@ -17140,7 +17140,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -17154,7 +17154,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -17173,7 +17173,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "食人魔部落 (Ogryn Tribes)"
   },
   {
@@ -17192,7 +17192,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -17213,7 +17213,7 @@ const HEROES_DB = [
     "tags": [
       "老兵"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "半獸人 (Orcs)"
   },
   {
@@ -17227,7 +17227,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "半獸人 (Orcs)"
   },
   {
@@ -17241,7 +17241,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "黑暗精靈 (Dark Elves)"
   },
   {
@@ -17260,7 +17260,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -17279,7 +17279,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -17298,7 +17298,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -17312,7 +17312,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -17331,7 +17331,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -17350,7 +17350,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "惡魔之子 (Demonspawn)"
   },
   {
@@ -17369,7 +17369,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -17388,7 +17388,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "皮行者 (Skinwalkers)"
   },
   {
@@ -17407,7 +17407,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "惡魔之子 (Demonspawn)"
   },
   {
@@ -17426,7 +17426,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "惡魔之子 (Demonspawn)"
   },
   {
@@ -17445,7 +17445,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -17464,7 +17464,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "黑暗精靈 (Dark Elves)"
   },
   {
@@ -17483,7 +17483,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "黑暗精靈 (Dark Elves)"
   },
   {
@@ -17497,7 +17497,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "高等精靈 (High Elves)"
   },
   {
@@ -17516,7 +17516,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "惡魔之子 (Demonspawn)"
   },
   {
@@ -17530,7 +17530,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -17544,7 +17544,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "黑暗精靈 (Dark Elves)"
   },
   {
@@ -17563,7 +17563,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -17582,7 +17582,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -17596,7 +17596,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -17615,7 +17615,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "蜥蜴人 (Lizardmen)"
   },
   {
@@ -17629,7 +17629,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -17643,7 +17643,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -17662,7 +17662,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -17676,7 +17676,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -17695,7 +17695,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "矮人 (Dwarves)"
   },
   {
@@ -17714,7 +17714,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "矮人 (Dwarves)"
   },
   {
@@ -17728,7 +17728,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "矮人 (Dwarves)"
   },
   {
@@ -17742,7 +17742,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "半獸人 (Orcs)"
   },
   {
@@ -17756,7 +17756,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -17772,7 +17772,7 @@ const HEROES_DB = [
     "tags": [
       "天龍使者"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -17791,7 +17791,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "食人魔部落 (Ogryn Tribes)"
   },
   {
@@ -17810,7 +17810,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "皮行者 (Skinwalkers)"
   },
   {
@@ -17824,7 +17824,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "矮人 (Dwarves)"
   },
   {
@@ -17843,7 +17843,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -17862,7 +17862,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -17876,7 +17876,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "影族 (Shadowkin)"
   },
   {
@@ -17895,7 +17895,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "食人魔部落 (Ogryn Tribes)"
   },
   {
@@ -17914,7 +17914,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -17928,7 +17928,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "蜥蜴人 (Lizardmen)"
   },
   {
@@ -17949,7 +17949,7 @@ const HEROES_DB = [
     "tags": [
       "諾特"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "森林守望者 (Sylvan Watchers)"
   },
   {
@@ -17965,7 +17965,7 @@ const HEROES_DB = [
     "tags": [
       "塞琳尼亞"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "高等精靈 (High Elves)"
   },
   {
@@ -17981,7 +17981,7 @@ const HEROES_DB = [
     "tags": [
       "特里克斯"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "蜥蜴人 (Lizardmen)"
   },
   {
@@ -18002,7 +18002,7 @@ const HEROES_DB = [
     "tags": [
       "拉塞爾"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "森林守望者 (Sylvan Watchers)"
   },
   {
@@ -18018,7 +18018,7 @@ const HEROES_DB = [
     "tags": [
       "丹尼德"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗幟領主 (Banner Lords)"
   },
   {
@@ -18034,7 +18034,7 @@ const HEROES_DB = [
     "tags": [
       "西特雷爾"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "森林守望者 (Sylvan Watchers)"
   },
   {
@@ -18048,7 +18048,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "森林守望者 (Sylvan Watchers)"
   },
   {
@@ -18069,7 +18069,7 @@ const HEROES_DB = [
     "tags": [
       "哨兵"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "阿爾戈人 (Argonites)"
   },
   {
@@ -18085,7 +18085,7 @@ const HEROES_DB = [
     "tags": [
       "希爾凡"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -18104,7 +18104,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "阿爾戈人 (Argonites)"
   },
   {
@@ -18120,7 +18120,7 @@ const HEROES_DB = [
     "tags": [
       "芬恩"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "森林守望者 (Sylvan Watchers)"
   },
   {
@@ -18134,7 +18134,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -18148,7 +18148,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "食人魔部落 (Ogryn Tribes)"
   },
   {
@@ -18162,7 +18162,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "半獸人 (Orcs)"
   },
   {
@@ -18181,7 +18181,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -18195,7 +18195,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "蜥蜴人 (Lizardmen)"
   },
   {
@@ -18209,7 +18209,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "皮行者 (Skinwalkers)"
   },
   {
@@ -18223,7 +18223,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -18237,7 +18237,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -18251,7 +18251,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "蜥蜴人 (Lizardmen)"
   },
   {
@@ -18265,7 +18265,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "蜥蜴人 (Lizardmen)"
   },
   {
@@ -18284,7 +18284,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -18298,7 +18298,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "黑暗精靈 (Dark Elves)"
   },
   {
@@ -18312,7 +18312,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "惡魔之子 (Demonspawn)"
   },
   {
@@ -18326,7 +18326,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -18340,7 +18340,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "食人魔部落 (Ogryn Tribes)"
   },
   {
@@ -18354,7 +18354,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "高等精靈 (High Elves)"
   },
   {
@@ -18368,7 +18368,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -18382,7 +18382,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -18396,7 +18396,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "矮人 (Dwarves)"
   },
   {
@@ -18410,7 +18410,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "半獸人 (Orcs)"
   },
   {
@@ -18424,7 +18424,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "森林守望者 (Sylvan Watchers)"
   },
   {
@@ -18438,7 +18438,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -18452,7 +18452,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -18466,7 +18466,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -18485,7 +18485,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -18499,7 +18499,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -18513,7 +18513,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -18527,7 +18527,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -18541,7 +18541,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -18555,7 +18555,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "黑暗精靈 (Dark Elves)"
   },
   {
@@ -18569,7 +18569,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -18583,7 +18583,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -18597,7 +18597,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -18611,7 +18611,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "惡魔之子 (Demonspawn)"
   },
   {
@@ -18625,7 +18625,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -18639,7 +18639,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -18653,7 +18653,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -18667,7 +18667,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -18681,7 +18681,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "食人魔部落 (Ogryn Tribes)"
   },
   {
@@ -18695,7 +18695,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "黑暗精靈 (Dark Elves)"
   },
   {
@@ -18709,7 +18709,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "惡魔之子 (Demonspawn)"
   },
   {
@@ -18728,7 +18728,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "食人魔部落 (Ogryn Tribes)"
   },
   {
@@ -18742,7 +18742,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "半獸人 (Orcs)"
   },
   {
@@ -18756,7 +18756,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -18770,7 +18770,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "矮人 (Dwarves)"
   },
   {
@@ -18784,7 +18784,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "矮人 (Dwarves)"
   },
   {
@@ -18798,7 +18798,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "影族 (Shadowkin)"
   },
   {
@@ -18812,7 +18812,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -18826,7 +18826,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -18840,7 +18840,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -18854,7 +18854,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "皮行者 (Skinwalkers)"
   },
   {
@@ -18868,7 +18868,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -18882,7 +18882,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -18896,7 +18896,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -18910,7 +18910,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "蜥蜴人 (Lizardmen)"
   },
   {
@@ -18924,7 +18924,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "高等精靈 (High Elves)"
   },
   {
@@ -18943,7 +18943,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -18957,7 +18957,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "半獸人 (Orcs)"
   },
   {
@@ -18971,7 +18971,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "高等精靈 (High Elves)"
   },
   {
@@ -18985,7 +18985,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -18999,7 +18999,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -19013,7 +19013,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -19027,7 +19027,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "惡魔之子 (Demonspawn)"
   },
   {
@@ -19041,7 +19041,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -19055,7 +19055,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "食人魔部落 (Ogryn Tribes)"
   },
   {
@@ -19069,7 +19069,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -19083,7 +19083,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   },
   {
@@ -19097,7 +19097,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "矮人 (Dwarves)"
   },
   {
@@ -19111,7 +19111,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "矮人 (Dwarves)"
   },
   {
@@ -19125,7 +19125,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "惡魔之子 (Demonspawn)"
   },
   {
@@ -19139,7 +19139,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "影族 (Shadowkin)"
   },
   {
@@ -19153,7 +19153,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "森林守望者 (Sylvan Watchers)"
   },
   {
@@ -19172,7 +19172,7 @@ const HEROES_DB = [
     },
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -19186,7 +19186,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -19202,7 +19202,7 @@ const HEROES_DB = [
     "tags": [
       "箭弩手"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -19216,7 +19216,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "半獸人 (Orcs)"
   },
   {
@@ -19230,7 +19230,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -19244,7 +19244,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -19260,7 +19260,7 @@ const HEROES_DB = [
     "tags": [
       "索爾"
     ],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "亡靈騎士 (Knight Revenant)"
   },
   {
@@ -19274,7 +19274,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "黑暗精靈 (Dark Elves)"
   },
   {
@@ -19288,7 +19288,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "黑暗精靈 (Dark Elves)"
   },
   {
@@ -19302,7 +19302,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -19316,7 +19316,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -19330,7 +19330,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -19344,7 +19344,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "旗主 (Banner Lords)"
   },
   {
@@ -19358,7 +19358,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "黑暗精靈 (Dark Elves)"
   },
   {
@@ -19372,7 +19372,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -19386,7 +19386,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "蜥蜴人 (Lizardmen)"
   },
   {
@@ -19400,7 +19400,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "神聖秩序 (Sacred Order)"
   },
   {
@@ -19414,7 +19414,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "不死族 (Undead Hordes)"
   },
   {
@@ -19428,7 +19428,7 @@ const HEROES_DB = [
     "aura": null,
     "warnings": [],
     "tags": [],
-    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註親和力。",
+    "noteZh": "來自中文名稱對照全圖鑑；選用後可於槽位直接標註屬性。",
     "faction": "野蠻人 (Barbarians)"
   }
 ];

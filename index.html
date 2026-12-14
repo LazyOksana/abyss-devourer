@@ -83,6 +83,7 @@
       </div>
 
       <div class="lobby-actions">
+        <button class="btn btn-primary" id="autoJoinSeatBtn" type="button">🙋 加入隊伍（自動入座）</button>
         <button class="btn btn-primary" id="copyDiscordBtn" type="button">📋 複製 Discord 揪團文案</button>
         <button class="btn" id="copyRoomUrlBtn" type="button">🔗 複製房間網址</button>
         <button class="btn" id="newRoomBtn" type="button">🎲 建立新房間</button>
@@ -107,7 +108,7 @@
         </div>
 
         <div class="affinity-radar" id="affinityRadar">
-          <!-- 親和力 4 色統計 -->
+          <!-- 屬性 4 色統計 -->
         </div>
 
         <div class="check-list" id="checkupList">
@@ -169,9 +170,9 @@
           </select>
         </div>
         <div class="field-group" style="min-width:150px;">
-          <label class="field-label" for="lbAffinityFilter">親和力篩選</label>
+          <label class="field-label" for="lbAffinityFilter">屬性篩選</label>
           <select class="select" id="lbAffinityFilter">
-            <option value="all">全部親和力</option>
+            <option value="all">全部屬性</option>
             <option value="force">🔴 力量 (Force)</option>
             <option value="magic">🔵 魔法 (Magic)</option>
             <option value="spirit">🟢 精神 (Spirit)</option>
@@ -205,11 +206,14 @@
           <option value="common">普通 (Common)</option>
         </select>
         <select class="select" id="heroAffinityFilter">
-          <option value="all">全部親和力</option>
+          <option value="all">全部屬性</option>
           <option value="force">🔴 力量 (Force)</option>
           <option value="magic">🔵 魔法 (Magic)</option>
           <option value="spirit">🟢 精神 (Spirit)</option>
           <option value="void">🟣 虛空 (Void)</option>
+        </select>
+        <select class="select" id="heroFactionFilter">
+          <option value="all">全部陣營</option>
         </select>
         <select class="select" id="heroAuraFilter">
           <option value="all">全部靈氣類型</option>
@@ -311,7 +315,7 @@
           <option value="common">普通 (Common)</option>
         </select>
         <select class="select" id="rosterAffinityFilter">
-          <option value="all">全部親和力</option>
+          <option value="all">全部屬性</option>
           <option value="force">🔴 力量 (Force)</option>
           <option value="magic">🔵 魔法 (Magic)</option>
           <option value="spirit">🟢 精神 (Spirit)</option>
@@ -357,7 +361,7 @@
           <option value="common">普通 (Common)</option>
         </select>
         <select class="select" id="lockedAffinityFilter">
-          <option value="all">全部親和力</option>
+          <option value="all">全部屬性</option>
           <option value="force">🔴 力量 (Force)</option>
           <option value="magic">🔵 魔法 (Magic)</option>
           <option value="spirit">🟢 精神 (Spirit)</option>
